@@ -215,6 +215,9 @@ main section + section { margin-top: 32px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
 
+/* Lab 2 */
+main section + section { margin-top: 40px; }
+
 /* Giới hạn số hãng và số xe đang hiển thị; toàn bộ dữ liệu vẫn có thể cuộn tới. */
 .rail-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
 .rail-count { flex: none; color: var(--text); background: #171819; border: 1px solid var(--edge); border-radius: .43rem; padding: .2rem .55rem; font-size: .85rem; font-weight: 700; font-variant-numeric: tabular-nums; }

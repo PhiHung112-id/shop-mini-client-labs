@@ -1,10 +1,12 @@
-# Đường Đua — Lab 1
+# Đường Đua — Lab 2
 
 Môn Công nghệ lập trình hiện đại. React + TypeScript + Vite.
 
 ```powershell
 npm ci
 npm run dev
+node playground/es6.ts
+node playground/test-cart.ts
 npm run lint
 npm run build
 ```
@@ -13,4 +15,4 @@ Dữ liệu 198 bản ghi xe demo thuộc 33 hãng và toàn bộ ảnh xe, logo
 
 Giỏ hàng trên giao diện chỉ là nút hiển thị theo Lab 1–2. Chức năng tương tác giỏ hàng thuộc Lab 3.
 
-Nộp: link repository GitHub shop-mini-client (Public) và ảnh trang chủ chạy ở localhost:5173.
+Nộp: link commit GitHub và ảnh kết quả node playground/test-cart.ts.
