@@ -16,11 +16,9 @@ console.log(cart.map(item => `${item.product.name} x${item.quantity}`))
 console.log('Danh mục:', getCategories(products))
 console.log('Porsche, giá tăng dần:', filterProducts(products, { category: 'Porsche', sort: 'asc' }).map(p => p.name))
 console.log("Tìm 'Toyota', tối đa 1 tỷ:", filterProducts(products, { keyword: 'Toyota', maxPrice: 1000000000 }).map(p => p.name))
-// Bài tập về nhà
 console.log('Tìm theo khoảng giá:', searchByPriceRange(products, 500000000, 1000000000).map(p => p.name))
 console.log('Số sản phẩm theo danh mục:', groupByCategory(products))
 
-// Kiểm tra bài tập về nhà
 const rangeProducts = searchByPriceRange(
   products,
   500000000,
