@@ -19,3 +19,31 @@ console.log("Tìm 'Toyota', tối đa 1 tỷ:", filterProducts(products, { keywo
 // Bài tập về nhà
 console.log('Tìm theo khoảng giá:', searchByPriceRange(products, 500000000, 1000000000).map(p => p.name))
 console.log('Số sản phẩm theo danh mục:', groupByCategory(products))
+
+// Kiểm tra bài tập về nhà
+const rangeProducts = searchByPriceRange(
+  products,
+  500000000,
+  1000000000
+);
+
+console.log(
+  "Kiểm tra khoảng giá:",
+  rangeProducts.every(
+    (p) => p.price >= 500000000 && p.price <= 1000000000
+  )
+);
+
+const grouped = groupByCategory(products);
+
+console.log(
+  "Kiểm tra nhóm danh mục:",
+  Object.values(grouped).reduce((sum, count) => sum + count, 0)
+    === products.length
+);
+
+const lowStock = products.filter(
+  (p) => p.stock >= 1 && p.stock <= 5
+);
+
+console.log("Sản phẩm sắp hết hàng:", lowStock.length);
