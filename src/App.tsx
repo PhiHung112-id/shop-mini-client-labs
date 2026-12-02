@@ -20,13 +20,15 @@ export default function App() {
   const [category, setCategory] = useState('')
   const [sort, setSort] = useState<SortOrder | ''>('')
   const [showCart, setShowCart] = useState(false)
+  const [inStockOnly, setInStockOnly] = useState(false)
 
-  const visibleProducts = filterProducts(products, {
+  const filteredProducts = filterProducts(products, {
     keyword,
     category: category || undefined,
     sort: sort || undefined
   })
-  const hasFilter = Boolean(keyword.trim() || category || sort)
+  const visibleProducts = inStockOnly ? filteredProducts.filter(product => product.stock > 0) : filteredProducts
+  const hasFilter = Boolean(keyword.trim() || category || sort || inStockOnly)
   const cheapProducts = filterProducts(products, { maxPrice: 1000000000, sort: 'asc' })
   const porscheProducts = filterProducts(products, { category: 'Porsche' })
   const lowStock = products.filter(product => product.stock >= 1 && product.stock <= 5)
@@ -60,9 +62,10 @@ export default function App() {
         <CategoryList />
         <SearchBar keyword={keyword} category={category} sort={sort}
           categories={getCategories(products)} onKeywordChange={setKeyword}
-          onCategoryChange={setCategory} onSortChange={setSort} />
+          onCategoryChange={setCategory} onSortChange={setSort}
+          inStockOnly={inStockOnly} onInStockChange={setInStockOnly} />
         {hasFilter ? (
-          <ProductList key={JSON.stringify([keyword, category, sort])} id="products"
+          <ProductList key={JSON.stringify([keyword, category, sort, inStockOnly])} id="products"
             title="Kết quả tìm kiếm" items={visibleProducts} onAdd={handleAdd} />
         ) : (
           <>
@@ -74,7 +77,7 @@ export default function App() {
         )}
       </main>
       {showCart && <CartPanel items={cart} onChangeQuantity={handleChangeQuantity}
-        onRemove={handleRemove} onClose={() => setShowCart(false)} />}
+        onRemove={handleRemove} onClear={() => setCart([])} onClose={() => setShowCart(false)} />}
       <Footer />
     </div>
   )

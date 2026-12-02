@@ -7,9 +7,10 @@ type Props = {
   onChangeQuantity: (productId: number, quantity: number) => void
   onRemove: (productId: number) => void
   onClose: () => void
+  onClear: () => void
 }
 
-export default function CartPanel({ items, onChangeQuantity, onRemove, onClose }: Props) {
+export default function CartPanel({ items, onChangeQuantity, onRemove, onClose, onClear }: Props) {
   return (
     <aside className="cart-panel" aria-label="Giỏ hàng">
       <div className="cart-head">
@@ -17,7 +18,10 @@ export default function CartPanel({ items, onChangeQuantity, onRemove, onClose }
         <button type="button" className="icon-btn" onClick={onClose} aria-label="Đóng giỏ hàng">×</button>
       </div>
       {items.length === 0 ? (
-        <div className="cart-empty"><p>Giỏ hàng đang trống.</p></div>
+        <div className="cart-empty">
+          <p>Giỏ hàng đang trống.</p>
+          <button type="button" className="btn" onClick={onClose}>Tiếp tục mua sắm</button>
+        </div>
       ) : (
         <ul className="cart-list">
           {items.map(({ product, quantity }) => (
@@ -46,6 +50,7 @@ export default function CartPanel({ items, onChangeQuantity, onRemove, onClose }
         <span>Tổng cộng</span>
         <strong>{formatPrice(calcTotal(items))}</strong>
       </div>
+      {items.length > 0 && <button type="button" className="clear-cart" onClick={onClear}>Xóa hết</button>}
     </aside>
   )
 }

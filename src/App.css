@@ -347,3 +347,19 @@ main section + section { margin-top: 40px; }
   .search-bar { grid-template-columns: minmax(0, 1fr); }
   .cart-item img { width: 76px; flex-basis: 76px; }
 }
+
+.stock-filter { grid-column: 1 / -1; display: flex; align-items: center; gap: 9px; cursor: pointer; font-size: 14px; }
+.search-bar .stock-filter input { width: 17px; height: 17px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+.cart-empty .btn { justify-self: center; }
+.clear-cart {
+  flex-shrink: 0;
+  margin: 0 20px 20px;
+  padding: 10px;
+  border: 1px solid var(--accent-border);
+  border-radius: 5px;
+  background: transparent;
+  color: var(--accent);
+  font-weight: 650;
+  cursor: pointer;
+}
+.clear-cart:hover { background: var(--accent-wash); }

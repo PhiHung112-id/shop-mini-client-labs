@@ -5,6 +5,8 @@ type Props = {
   category: string
   sort: SortOrder | ''
   categories: string[]
+  inStockOnly: boolean
+  onInStockChange: (value: boolean) => void
   onKeywordChange: (value: string) => void
   onCategoryChange: (value: string) => void
   onSortChange: (value: SortOrder | '') => void
@@ -12,7 +14,7 @@ type Props = {
 
 export default function SearchBar({
   keyword, category, sort, categories,
-  onKeywordChange, onCategoryChange, onSortChange
+  onKeywordChange, onCategoryChange, onSortChange, inStockOnly, onInStockChange
 }: Props) {
   return (
     <section className="container" aria-label="Tìm kiếm xe">
@@ -36,6 +38,11 @@ export default function SearchBar({
           <option value="asc">Giá tăng dần</option>
           <option value="desc">Giá giảm dần</option>
         </select>
+        <label className="stock-filter">
+          <input type="checkbox" checked={inStockOnly}
+            onChange={event => onInStockChange(event.target.checked)} />
+          Chỉ hiện xe còn hàng
+        </label>
       </div>
     </section>
   )
