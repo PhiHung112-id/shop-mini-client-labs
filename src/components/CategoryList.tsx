@@ -2,7 +2,9 @@ import { products } from '../data/products'
 import { useCarousel } from '../hooks/useCarousel'
 import type { CSSProperties } from 'react'
 
-export default function CategoryList() {
+type Props = { selected: string; onSelect: (brand: string) => void }
+
+export default function CategoryList({ selected, onSelect }: Props) {
   const categories = [...new Set(products.map(product => product.category))]
   const { size, pages, page, track, onScroll, step } = useCarousel(categories, 'brand')
 
@@ -21,13 +23,14 @@ export default function CategoryList() {
             <div className="brand-page lab-page" key={group[0]} role="group" aria-label={`Nhóm hãng ${index + 1}`}>
               {group.map(category => {
                 const slug = category.toLowerCase().replace(/\s+/g, '-')
-                return <article className="brand-card" data-brand={slug} key={category}>
+                return <button type="button" className={`brand-card${selected === category ? ' is-featured' : ''}`}
+                  data-brand={slug} key={category} aria-pressed={selected === category} onClick={() => onSelect(category)}>
                   <span className="brand-card-reflection" aria-hidden="true" />
-                  <div className="brand-card-content">
-                    <img className="brand-logo" src={`/images/brands/${slug}.png`} alt={category} loading="lazy" decoding="async" />
+                  <span className="brand-card-content">
+                    <img className="brand-logo" src={`/images/brands/${slug}.png`} alt="" loading="lazy" decoding="async" draggable={false} />
                     <strong>{category}</strong>
-                  </div>
-                </article>
+                  </span>
+                </button>
               })}
             </div>
           ))}

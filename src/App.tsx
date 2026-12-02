@@ -29,9 +29,10 @@ export default function App() {
   })
   const visibleProducts = inStockOnly ? filteredProducts.filter(product => product.stock > 0) : filteredProducts
   const hasFilter = Boolean(keyword.trim() || category || sort || inStockOnly)
-  const cheapProducts = filterProducts(products, { maxPrice: 1000000000, sort: 'asc' })
-  const porscheProducts = filterProducts(products, { category: 'Porsche' })
-  const lowStock = products.filter(product => product.stock >= 1 && product.stock <= 5)
+  const filterKey = JSON.stringify([keyword, category, sort, inStockOnly])
+  const cheapProducts = filterProducts(visibleProducts, { maxPrice: 1000000000, sort: sort || 'asc' })
+  const porscheProducts = filterProducts(visibleProducts, { category: 'Porsche' })
+  const lowStock = visibleProducts.filter(product => product.stock >= 1 && product.stock <= 5)
 
   function handleAdd(product: Product) {
     if (product.stock <= 0) return
@@ -65,19 +66,13 @@ export default function App() {
               onCategoryChange={setCategory} onSortChange={setSort}
               inStockOnly={inStockOnly} onInStockChange={setInStockOnly} />
           </Banner>
-          <CategoryList />
+          <CategoryList selected={category} onSelect={brand => setCategory(current => current === brand ? '' : brand)} />
         </div>
-        {hasFilter ? (
-          <ProductList key={JSON.stringify([keyword, category, sort, inStockOnly])} id="products"
-            title="Kết quả tìm kiếm" items={visibleProducts} onAdd={handleAdd} />
-        ) : (
-          <>
-            <ProductList id="products" title="Sản phẩm nổi bật" items={visibleProducts} onAdd={handleAdd} />
-            <ProductList title="Xe dưới 1 tỷ đồng" items={cheapProducts} onAdd={handleAdd} />
-            <ProductList title="Xe Porsche" items={porscheProducts} onAdd={handleAdd} />
-            <ProductList title="Sản phẩm sắp hết hàng" items={lowStock} onAdd={handleAdd} />
-          </>
-        )}
+        <ProductList key={'all' + filterKey} id="products"
+          title={hasFilter ? 'Kết quả tìm kiếm' : 'Sản phẩm nổi bật'} items={visibleProducts} onAdd={handleAdd} />
+        <ProductList key={'cheap' + filterKey} title="Xe dưới 1 tỷ đồng" items={cheapProducts} onAdd={handleAdd} />
+        <ProductList key={'porsche' + filterKey} title="Xe Porsche" items={porscheProducts} onAdd={handleAdd} />
+        <ProductList key={'stock' + filterKey} title="Sản phẩm sắp hết hàng" items={lowStock} onAdd={handleAdd} />
       </main>
       {showCart && <CartPanel items={cart} onChangeQuantity={handleChangeQuantity}
         onRemove={handleRemove} onClear={() => setCart([])} onClose={() => setShowCart(false)} />}
