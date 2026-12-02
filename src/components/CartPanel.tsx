@@ -15,7 +15,11 @@ export default function CartPanel({ items, onChangeQuantity, onRemove, onClose, 
     <aside className="cart-panel" aria-label="Giỏ hàng">
       <div className="cart-head">
         <h2>Giỏ hàng</h2>
-        <button type="button" className="icon-btn" onClick={onClose} aria-label="Đóng giỏ hàng">×</button>
+        <button type="button" className="icon-btn" onClick={onClose} aria-label="Đóng giỏ hàng">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
       </div>
       {items.length === 0 ? (
         <div className="cart-empty">
