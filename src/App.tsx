@@ -1,26 +1,81 @@
+import { useState } from 'react'
 import Header from './components/Header'
 import Banner from './components/Banner'
 import CategoryList from './components/CategoryList'
+import SearchBar from './components/SearchBar'
 import ProductList from './components/ProductList'
+import CartPanel from './components/CartPanel'
 import Footer from './components/Footer'
 import { products } from './data/products'
-import { filterProducts } from './utils/product'
+import type { Product } from './data/products'
+import { filterProducts, getCategories } from './utils/product'
+import type { SortOrder } from './utils/product'
+import { addToCart, countItems, removeFromCart, updateQuantity } from './utils/cart'
+import type { CartItem } from './utils/cart'
 import './App.css'
 
 export default function App() {
+  const [cart, setCart] = useState<CartItem[]>([])
+  const [keyword, setKeyword] = useState('')
+  const [category, setCategory] = useState('')
+  const [sort, setSort] = useState<SortOrder | ''>('')
+  const [showCart, setShowCart] = useState(false)
+
+  const visibleProducts = filterProducts(products, {
+    keyword,
+    category: category || undefined,
+    sort: sort || undefined
+  })
+  const hasFilter = Boolean(keyword.trim() || category || sort)
   const cheapProducts = filterProducts(products, { maxPrice: 1000000000, sort: 'asc' })
   const porscheProducts = filterProducts(products, { category: 'Porsche' })
   const lowStock = products.filter(product => product.stock >= 1 && product.stock <= 5)
-  return <div id="top" style={{display:'flex', flexDirection:'column', minHeight:'100vh'}}>
-    <Header />
-    <main>
-      <Banner />
-      <CategoryList />
-      <ProductList id="products" title="Sản phẩm nổi bật" items={products} />
-      <ProductList title="Xe dưới 1 tỷ đồng" items={cheapProducts} />
-      <ProductList title="Xe Porsche" items={porscheProducts} />
-      <ProductList title="Sản phẩm sắp hết hàng" items={lowStock} />
-    </main>
-    <Footer />
-  </div>
+
+  function handleAdd(product: Product) {
+    if (product.stock <= 0) return
+    // Kiểm tra tồn kho khi thêm từ danh sách xe.
+    setCart(prev => {
+      const quantity = prev.find(item => item.product.id === product.id)?.quantity ?? 0
+      return quantity < product.stock ? addToCart(prev, product) : prev
+    })
+    setShowCart(true)
+  }
+
+  function handleChangeQuantity(productId: number, quantity: number) {
+    setCart(prev => {
+      const item = prev.find(item => item.product.id === productId)
+      return item ? updateQuantity(prev, productId, Math.min(quantity, item.product.stock)) : prev
+    })
+  }
+
+  function handleRemove(productId: number) {
+    setCart(prev => removeFromCart(prev, productId))
+  }
+
+  return (
+    <div id="top">
+      <Header cartCount={countItems(cart)} onCartClick={() => setShowCart(prev => !prev)} />
+      <main>
+        <Banner />
+        <CategoryList />
+        <SearchBar keyword={keyword} category={category} sort={sort}
+          categories={getCategories(products)} onKeywordChange={setKeyword}
+          onCategoryChange={setCategory} onSortChange={setSort} />
+        {hasFilter ? (
+          <ProductList key={JSON.stringify([keyword, category, sort])} id="products"
+            title="Kết quả tìm kiếm" items={visibleProducts} onAdd={handleAdd} />
+        ) : (
+          <>
+            <ProductList id="products" title="Sản phẩm nổi bật" items={visibleProducts} onAdd={handleAdd} />
+            <ProductList title="Xe dưới 1 tỷ đồng" items={cheapProducts} onAdd={handleAdd} />
+            <ProductList title="Xe Porsche" items={porscheProducts} onAdd={handleAdd} />
+            <ProductList title="Sản phẩm sắp hết hàng" items={lowStock} onAdd={handleAdd} />
+          </>
+        )}
+      </main>
+      {showCart && <CartPanel items={cart} onChangeQuantity={handleChangeQuantity}
+        onRemove={handleRemove} onClose={() => setShowCart(false)} />}
+      <Footer />
+    </div>
+  )
 }
