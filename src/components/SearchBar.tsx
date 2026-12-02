@@ -17,9 +17,7 @@ export default function SearchBar({
   onKeywordChange, onCategoryChange, onSortChange, inStockOnly, onInStockChange
 }: Props) {
   return (
-    <section className="container" aria-label="Tìm kiếm xe">
-      <h2 className="section-title">Tìm kiếm xe</h2>
-      <div className="search-bar">
+    <div className="search-bar" role="search" aria-label="Tìm kiếm xe">
         <div className="search-field">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
             <circle cx="10.5" cy="10.5" r="6.5" />
@@ -43,7 +41,6 @@ export default function SearchBar({
             onChange={event => onInStockChange(event.target.checked)} />
           Chỉ hiện xe còn hàng
         </label>
-      </div>
-    </section>
+    </div>
   )
 }

@@ -363,3 +363,15 @@ main section + section { margin-top: 40px; }
   cursor: pointer;
 }
 .clear-cart:hover { background: var(--accent-wash); }
+
+.banner-copy { width: min(100%, 490px); }
+.banner .search-bar {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: #101112df;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+.banner .search-field { grid-column: 1 / -1; }
+@media (max-width: 400px) {
+  .banner .search-bar { grid-template-columns: minmax(0, 1fr); }
+}
