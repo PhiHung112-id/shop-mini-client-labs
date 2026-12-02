@@ -92,7 +92,7 @@ section, footer { scroll-margin-top: 84px; }
 @media (max-width: 360px) { .cart-label { display: none; } }
 
 
-/* Banner tĩnh, sử dụng ảnh showroom gốc. */
+/* Banner */
 main { flex: 1; padding: 28px 0 44px; }
 main section + section { margin-top: 32px; }
 .banner { min-height: 290px; border: 1px solid var(--edge); border-radius: 10px; padding: 36px; display: flex; align-items: center; overflow: hidden; background: linear-gradient(90deg,#0c0d0ff0,#0c0d0f70 52%,#0c0d0f10), url('/images/backgrounds/showroom-lineup.jpg') center 54% / cover no-repeat; }
@@ -104,8 +104,7 @@ main section + section { margin-top: 32px; }
 .btn:not(:disabled):hover { background: var(--primary-hover); box-shadow: 0 0 12px #ed203735; }
 .btn:disabled { background: #36383b; border-color: #36383b; color: #dedee0; cursor: not-allowed; }
 
-/* Danh mục hãng xe: giữ CSS thẻ vát chéo, logo và ánh sáng từ source gốc.
-   Giữ khung vát chéo, cuộn theo nhóm giống source gốc. */
+/* Danh mục hãng xe */
 .section-title { font-size: 24px; margin: 0 0 16px; line-height: 1.25; }
 .brand-track {
   --rail-skew: -24deg;
@@ -177,7 +176,7 @@ main section + section { margin-top: 32px; }
   to { transform: translateX(365%) skewX(-9deg); }
 }
 
-/* Lưới sản phẩm và hover theo template gốc. */
+/* Sản phẩm */
 .product-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .product-card { background: var(--raised-surface); border: 1px solid var(--edge); border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; transition: transform .2s, border-color .2s, box-shadow .2s; }
 .product-card:hover, .product-card:focus-within { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 6px 20px #0006; }
@@ -192,7 +191,7 @@ main section + section { margin-top: 32px; }
 .product-body .btn { margin-top: auto; }
 .empty { color: var(--muted); }
 
-/* Footer: nội dung đúng mục 4.5 của Lab 1. */
+/* Footer */
 .footer { background: var(--metal-grain), #151617; color: #c9d6e3; padding: 24px 0; font-size: 14px; line-height: 1.8; border-top: 1px solid var(--edge); }
 .footer { text-align: center; }
 .footer p { margin: 0; }
@@ -218,7 +217,7 @@ main section + section { margin-top: 32px; }
 /* Lab 2 */
 main section + section { margin-top: 40px; }
 
-/* Giới hạn số hãng và số xe đang hiển thị; toàn bộ dữ liệu vẫn có thể cuộn tới. */
+/* Carousel */
 .rail-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
 .rail-count { flex: none; color: var(--text); background: #171819; border: 1px solid var(--edge); border-radius: .43rem; padding: .2rem .55rem; font-size: .85rem; font-weight: 700; font-variant-numeric: tabular-nums; }
 .lab-carousel { position: relative; display: grid; grid-template-columns: 2.25rem minmax(0,1fr) 2.25rem; align-items: center; gap: .45rem; }
@@ -364,14 +363,138 @@ main section + section { margin-top: 40px; }
 }
 .clear-cart:hover { background: var(--accent-wash); }
 
-.banner-copy { width: min(100%, 490px); }
-.banner .search-bar {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  background: #101112df;
-  padding: 12px;
-  margin-bottom: 16px;
+
+
+/* Showroom */
+.header-inner { width: calc(100% - clamp(32px, 6vw, 112px)); max-width: none; }
+.header .logo { text-transform: uppercase; font-weight: 950; }
+.header .nav { justify-content: center; flex: 1; gap: clamp(12px, 3vw, 55px); }
+.header .nav a { font-weight: 850; text-transform: uppercase; letter-spacing: .035em; }
+main { padding-top: 0; }
+.showroom-hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: clamp(650px, calc(100svh - 65px), 1000px);
+  background:
+    linear-gradient(180deg, transparent 65%, #10111240 80%, #101112d9 100%),
+    linear-gradient(90deg, #090a0bc4 0%, #090a0b64 32%, transparent 68%),
+    url('/images/backgrounds/showroom-lineup.jpg') center center / cover no-repeat;
+  border-bottom: 1px solid var(--edge);
 }
-.banner .search-field { grid-column: 1 / -1; }
+.showroom-hero .banner {
+  width: 100%;
+  min-height: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  padding: clamp(36px, 4.5vw, 86px) clamp(28px, 4.5vw, 86px) 32px;
+  overflow: visible;
+  align-items: flex-start;
+}
+.banner-copy { width: min(100%, 540px); max-width: none; }
+.banner h1 {
+  width: fit-content;
+  margin-bottom: 18px;
+  font-family: Impact, 'Arial Narrow', system-ui, sans-serif;
+  font-size: clamp(38px, 4.1vw, 78px);
+  font-style: italic;
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: .005em;
+  text-shadow: 0 3px 14px #0009;
+}
+.banner h1 span { display: block; }
+.banner h1::after {
+  content: '';
+  display: block;
+  width: 75%;
+  height: 5px;
+  margin: 18px 0 0;
+  background: linear-gradient(90deg, var(--accent), #ff384e00);
+  transform: skewX(-24deg);
+}
+.banner p { margin-bottom: 14px; max-width: 420px; font-size: 14px; text-shadow: 0 1px 6px #000; }
+.banner .search-bar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border: 0;
+  border-radius: 0;
+  background: none;
+  gap: 10px;
+  padding: 0;
+  margin: 0 0 10px;
+}
+.hero-search-row {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  margin-inline: 8px;
+}
+.banner .search-field {
+  grid-column: auto;
+  isolation: isolate;
+}
+.banner .search-field::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  transform: skewX(-24deg);
+  background: #1c1d1fed;
+  border: 1px solid var(--accent-border);
+}
+.banner .search-field input { border: 0; background: transparent; height: 48px; }
+.banner .search-field svg { top: 14px; color: var(--text); }
+.banner .search-field input:focus-visible { outline-offset: -3px; }
+.hero-search-button {
+  border: 1px solid var(--accent-border);
+  background: var(--primary);
+  color: white;
+  transform: skewX(-24deg);
+  padding: 0 23px;
+  min-height: 48px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 850;
+  font-style: italic;
+}
+.hero-search-button span { display: block; transform: skewX(24deg); }
+.hero-search-button:hover { background: var(--primary-hover); box-shadow: 0 0 16px var(--accent-wash); }
+.banner .search-bar select { background: #151618e8; border-radius: 3px; }
+.banner .stock-filter { color: var(--text); text-shadow: 0 1px 4px #000; }
+.hero-buy-link { display: inline-block; font-size: 13px; font-weight: 700; color: var(--text); text-shadow: 0 1px 4px #000; }
+.hero-buy-link:hover { color: var(--accent); }
+.hero-brands.container { width: calc(100% - clamp(24px, 3vw, 64px)); max-width: none; padding-bottom: clamp(14px, 2vw, 30px); }
+.hero-brands .rail-heading {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.hero-brands .brand-card { min-height: clamp(82px, 7vw, 122px); }
+.hero-brands .brand-card::before { background: linear-gradient(150deg, #2c2d2ff5, #1d1e20ed); }
+.hero-brands .brand-page { padding-block: .45rem; }
+.showroom-hero + section { margin-top: 40px; }
+@media (max-width: 767px) {
+  .showroom-hero { min-height: 610px; background-position: center, center, 62% center; }
+  .showroom-hero .banner { padding: 30px 22px 22px; }
+  .banner-copy { max-width: 440px; }
+  .header .nav { gap: 0; }
+  .hero-search-button { padding-inline: 15px; }
+  .hero-search-row { gap: 8px; }
+  .hero-brands .brand-card { min-height: 80px; }
+}
 @media (max-width: 400px) {
   .banner .search-bar { grid-template-columns: minmax(0, 1fr); }
+  .hero-search-row { margin-inline: 6px; }
+  .hero-search-button { font-size: 14px; padding-inline: 12px; }
+  .banner .search-field input { font-size: 13px; padding-left: 34px; }
+  .banner .search-field svg { left: 9px; width: 17px; }
+  .showroom-hero { min-height: 650px; }
 }

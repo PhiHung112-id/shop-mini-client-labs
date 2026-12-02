@@ -7,7 +7,7 @@ export default function CategoryList() {
   const { size, pages, page, track, onScroll, step } = useCarousel(categories, 'brand')
 
   return (
-    <section className="container" aria-label="Danh mục hãng xe">
+    <section className="container hero-brands" aria-label="Danh mục hãng xe">
       <div className="rail-heading">
         <h2 className="section-title">Danh mục hãng xe</h2>
         <span className="rail-count" aria-live="polite">{page + 1}/{pages.length}</span>

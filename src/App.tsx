@@ -58,13 +58,15 @@ export default function App() {
     <div id="top">
       <Header cartCount={countItems(cart)} onCartClick={() => setShowCart(prev => !prev)} />
       <main>
-        <Banner>
-          <SearchBar keyword={keyword} category={category} sort={sort}
-          categories={getCategories(products)} onKeywordChange={setKeyword}
-          onCategoryChange={setCategory} onSortChange={setSort}
-          inStockOnly={inStockOnly} onInStockChange={setInStockOnly} />
-        </Banner>
-        <CategoryList />
+        <div className="showroom-hero">
+          <Banner>
+            <SearchBar keyword={keyword} category={category} sort={sort}
+              categories={getCategories(products)} onKeywordChange={setKeyword}
+              onCategoryChange={setCategory} onSortChange={setSort}
+              inStockOnly={inStockOnly} onInStockChange={setInStockOnly} />
+          </Banner>
+          <CategoryList />
+        </div>
         {hasFilter ? (
           <ProductList key={JSON.stringify([keyword, category, sort, inStockOnly])} id="products"
             title="Kết quả tìm kiếm" items={visibleProducts} onAdd={handleAdd} />
