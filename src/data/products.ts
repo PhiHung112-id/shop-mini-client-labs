@@ -5,6 +5,13 @@ export type Product = {
   image: string
   category: string
   stock: number
+  description?: string
+  year?: number
+  odo?: number
+  fuel?: string
+  stockCode?: string
+  photos?: { rear?: string; interior?: string }
+  specs?: Record<string, string>
 }
 
 // Dữ liệu xe minh họa từ template Đường Đua; stock là số lượng mẫu dùng cho Lab.

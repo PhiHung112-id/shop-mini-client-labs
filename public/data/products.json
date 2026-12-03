@@ -1,0 +1,5546 @@
+[
+  {
+    "id": 1,
+    "name": "Porsche 911 GT3",
+    "price": 15900000000,
+    "image": "/images/cars/porsche-911-gt3-exterior.jpg",
+    "category": "Porsche",
+    "stock": 12,
+    "description": "Động cơ boxer hút khí tự nhiên đạt 9.000 vòng/phút. Bản PDK đưa sức mạnh tới cầu sau, kết hợp cánh gió kiểu cổ thiên nga đặc trưng của 992 GT3.",
+    "photos": {
+      "rear": "/images/cars/porsche-911-gt3-rear.jpg",
+      "interior": "/images/cars/porsche-911-gt3-interior.jpg"
+    },
+    "year": 2022,
+    "odo": 9650,
+    "fuel": "Xăng",
+    "stockCode": "VT-0201",
+    "specs": {
+      "Phiên bản": "992 · PDK",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "Boxer 6 xi-lanh 4,0 L hút khí tự nhiên",
+      "Hộp số": "PDK 7 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Xanh ô liu ánh kim",
+      "Công suất": "510 PS / 375 kW",
+      "Mô-men": "470 Nm"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Porsche Taycan Turbo S",
+    "price": 6490000000,
+    "image": "/images/cars/porsche-taycan-turbo-s-exterior.jpg",
+    "category": "Porsche",
+    "stock": 5,
+    "description": "Sedan điện với kiến trúc 800 V và hộp số hai cấp ở cầu sau. Công suất, mô-men và thời gian tăng tốc hiển thị áp dụng khi kích hoạt Launch Control.",
+    "photos": {
+      "rear": "/images/cars/porsche-taycan-turbo-s-rear.jpg",
+      "interior": "/images/cars/porsche-taycan-turbo-s-interior.jpg"
+    },
+    "year": 2021,
+    "odo": 27800,
+    "fuel": "Điện",
+    "stockCode": "VT-0202",
+    "specs": {
+      "Phiên bản": "Performance Battery Plus",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin 93,4 kWh",
+      "Hộp số": "Một cấp trước, hai cấp sau",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xám băng",
+      "Công suất": "761 PS / 560 kW",
+      "Mô-men": "1050 Nm"
+    }
+  },
+  {
+    "id": 3,
+    "name": "BMW M4 Competition",
+    "price": 5290000000,
+    "image": "/images/cars/bmw-m4-silver-exterior.jpg",
+    "category": "BMW",
+    "stock": 0,
+    "description": "Coupé hai cửa với động cơ sáu xi-lanh thẳng hàng và hệ dẫn động M xDrive. Hộp số M Steptronic tám cấp kết hợp khả năng tăng tốc 0–100 km/h trong 3,5 giây.",
+    "photos": {
+      "rear": "/images/cars/bmw-m4-silver-rear.jpg",
+      "interior": "/images/cars/bmw-m4-silver-interior.jpg"
+    },
+    "year": 2022,
+    "odo": 18240,
+    "fuel": "Xăng",
+    "stockCode": "VT-0101",
+    "specs": {
+      "Phiên bản": "Coupé · M xDrive",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I6 3,0 L tăng áp kép",
+      "Hộp số": "M Steptronic 8 cấp",
+      "Dẫn động": "M xDrive · Hai cầu",
+      "Màu minh họa": "Bạc ánh kim",
+      "Công suất": "510 PS / 375 kW",
+      "Mô-men": "650 Nm"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Toyota Corolla Cross Hybrid",
+    "price": 799000000,
+    "image": "/images/cars/toyota-corolla-cross-exterior.jpg",
+    "category": "Toyota",
+    "stock": 20,
+    "description": "SUV đô thị năm chỗ bản nâng cấp, dùng hệ hybrid tự sạc. Bản Việt Nam có gói hỗ trợ lái Toyota Safety Sense và camera toàn cảnh.",
+    "photos": {
+      "rear": "/images/cars/toyota-corolla-cross-rear.jpg",
+      "interior": "/images/cars/toyota-corolla-cross-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 11370,
+    "fuel": "Hybrid",
+    "stockCode": "VT-0702",
+    "specs": {
+      "Phiên bản": "1.8 HEV · Việt Nam",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 1,8 L 2ZR-FXE 72 kW + mô-tơ điện 53 kW",
+      "Hộp số": "Vô cấp e-CVT",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh dương ánh kim",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 5,
+    "name": "VinFast VF 6",
+    "price": 669000000,
+    "image": "/images/cars/vinfast-vf-6-exterior.jpg",
+    "category": "VinFast",
+    "stock": 8,
+    "description": "SUV điện cỡ nhỏ dành cho di chuyển hằng ngày. Bản Plus ở Việt Nam có điều hòa tự động hai vùng và ba chế độ lái.",
+    "photos": {
+      "rear": "/images/cars/vinfast-vf-6-rear.jpg",
+      "interior": "/images/cars/vinfast-vf-6-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 11920,
+    "fuel": "Điện",
+    "stockCode": "VT-2102",
+    "specs": {
+      "Phiên bản": "Plus · FWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Mô-tơ điện, pin 59,6 kWh khả dụng",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh bạc hà",
+      "Công suất": "150 kW",
+      "Mô-men": "310 Nm"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Mazda 3 Sedan",
+    "price": 715000000,
+    "image": "/images/cars/mazda-3-exterior.jpg",
+    "category": "Mazda",
+    "stock": 15,
+    "description": "Sedan 2.5 S tại Mỹ dùng động cơ hút khí tự nhiên. Công suất công bố giữ nguyên với xăng thường hoặc xăng cao cấp.",
+    "photos": {
+      "rear": "/images/cars/mazda-3-rear.jpg",
+      "interior": "/images/cars/mazda-3-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 17450,
+    "fuel": "Xăng",
+    "stockCode": "VT-0903",
+    "specs": {
+      "Phiên bản": "2.5 S · FWD",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 2,5 L Skyactiv-G hút khí tự nhiên",
+      "Hộp số": "Skyactiv-Drive tự động 6 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xám máy",
+      "Công suất": "",
+      "Mô-men": "252 Nm"
+    }
+  },
+  {
+    "id": 7,
+    "name": "BMW X5 M Competition",
+    "price": 7390000000,
+    "image": "/images/cars/bmw-x5-m-exterior.jpg",
+    "category": "BMW",
+    "stock": 5,
+    "description": "SUV hiệu năng cao với động cơ V8 4,4 L, hệ điện hỗ trợ 48 V và dẫn động M xDrive. Thiết kế nâng cấp dùng cụm đèn trước mảnh hơn và màn hình cong trong cabin.",
+    "photos": {
+      "rear": "/images/cars/bmw-x5-m-rear.jpg",
+      "interior": "/images/cars/bmw-x5-m-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 15650,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-0102",
+    "specs": {
+      "Phiên bản": "G05 · 48 V",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "V8 4,4 L tăng áp kép · Mild hybrid 48 V",
+      "Hộp số": "M Steptronic 8 cấp",
+      "Dẫn động": "M xDrive · Hai cầu",
+      "Màu minh họa": "Xám graphite",
+      "Công suất": "625 PS / 460 kW",
+      "Mô-men": "750 Nm"
+    }
+  },
+  {
+    "id": 8,
+    "name": "BMW M340i xDrive",
+    "price": 3250000000,
+    "image": "/images/cars/bmw-m340i-exterior.jpg",
+    "category": "BMW",
+    "stock": 3,
+    "description": "Bản sedan M Performance kết hợp động cơ sáu xi-lanh thẳng hàng, hệ điện hỗ trợ 48 V và dẫn động xDrive.",
+    "photos": {
+      "rear": "/images/cars/bmw-m340i-rear.jpg",
+      "interior": "/images/cars/bmw-m340i-interior.jpg"
+    },
+    "year": 2023,
+    "odo": 22315,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-0103",
+    "specs": {
+      "Phiên bản": "G20 LCI · Sedan",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "I6 3,0 L TwinScroll · Mild hybrid 48 V",
+      "Hộp số": "Steptronic 8 cấp",
+      "Dẫn động": "xDrive · Hai cầu",
+      "Màu minh họa": "Xanh dương ánh kim",
+      "Công suất": "374 PS / 275 kW",
+      "Mô-men": "500 Nm"
+    }
+  },
+  {
+    "id": 9,
+    "name": "Mercedes-AMG GT 63 4MATIC+",
+    "price": 12900000000,
+    "image": "/images/cars/amg-gt-63-exterior.jpg",
+    "category": "Mercedes-AMG",
+    "stock": 0,
+    "description": "GT Coupé thế hệ thứ hai kết hợp V8 biturbo, dẫn động hai cầu biến thiên và đánh lái bánh sau. Bản GT 63 đạt 100 km/h từ trạng thái đứng yên trong 3,2 giây.",
+    "photos": {
+      "rear": "/images/cars/amg-gt-63-rear.jpg",
+      "interior": "/images/cars/amg-gt-63-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 4800,
+    "fuel": "Xăng",
+    "stockCode": "VT-0301",
+    "specs": {
+      "Phiên bản": "C192 · Coupé",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 4,0 L biturbo",
+      "Hộp số": "AMG SPEEDSHIFT MCT 9G",
+      "Dẫn động": "AMG Performance 4MATIC+",
+      "Màu minh họa": "Vàng hổ phách satin",
+      "Công suất": "585 PS / 430 kW",
+      "Mô-men": "800 Nm"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Mercedes-AMG C 63 S E PERFORMANCE",
+    "price": 5190000000,
+    "image": "/images/cars/amg-c-63-exterior.jpg",
+    "category": "Mercedes-AMG",
+    "stock": 2,
+    "description": "Sedan hybrid sạc ngoài với động cơ tăng áp phía trước và mô-tơ điện cầu sau. Công suất và mô-men hiển thị là giá trị kết hợp của hệ truyền động.",
+    "photos": {
+      "rear": "/images/cars/amg-c-63-rear.jpg",
+      "interior": "/images/cars/amg-c-63-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 12600,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-0302",
+    "specs": {
+      "Phiên bản": "W206 · Sedan",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "I4 2,0 L tăng áp + mô-tơ điện cầu sau",
+      "Hộp số": "AMG SPEEDSHIFT MCT 9G",
+      "Dẫn động": "AMG Performance 4MATIC+",
+      "Màu minh họa": "Bạc ánh ngọc trai",
+      "Công suất": "680 PS / 500 kW",
+      "Mô-men": "1020 Nm"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Audi RS 5 Sportback",
+    "price": 4620000000,
+    "image": "/images/cars/audi-rs-5-exterior.jpg",
+    "category": "Audi",
+    "stock": 1,
+    "description": "Sportback năm cửa dùng động cơ V6 2,9 L tăng áp kép, hộp số tiptronic và hệ dẫn động quattro toàn thời gian.",
+    "photos": {
+      "rear": "/images/cars/audi-rs-5-rear.jpg",
+      "interior": "/images/cars/audi-rs-5-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 13950,
+    "fuel": "Xăng",
+    "stockCode": "VT-0401",
+    "specs": {
+      "Phiên bản": "B9.5 · Sportback",
+      "Dáng xe": "Sportback",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V6 2,9 L TFSI tăng áp kép",
+      "Hộp số": "Tiptronic 8 cấp",
+      "Dẫn động": "Quattro · Hai cầu",
+      "Màu minh họa": "Xám Daytona ánh kim",
+      "Công suất": "450 PS / 331 kW",
+      "Mô-men": "600 Nm"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Lexus LC 500",
+    "price": 8290000000,
+    "image": "/images/cars/lexus-lc-500-exterior.jpg",
+    "category": "Lexus",
+    "stock": 4,
+    "description": "Coupé grand tourer dùng động cơ V8 hút khí tự nhiên, hộp số tự động 10 cấp và dẫn động cầu sau. Thông số thuộc bản châu Âu.",
+    "photos": {
+      "rear": "/images/cars/lexus-lc-500-rear.jpg",
+      "interior": "/images/cars/lexus-lc-500-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 7850,
+    "fuel": "Xăng",
+    "stockCode": "VT-0501",
+    "specs": {
+      "Phiên bản": "Coupé · V8",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 5,0 L hút khí tự nhiên",
+      "Hộp số": "Direct Shift 10 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Đỏ ánh kim",
+      "Công suất": "464 PS / 341 kW",
+      "Mô-men": "530 Nm"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Ford Mustang GT",
+    "price": 2890000000,
+    "image": "/images/cars/ford-mustang-gt-exterior.jpg",
+    "category": "Ford",
+    "stock": 5,
+    "description": "Fastback thế hệ S650 với V8 5,0 L, hộp số tự động 10 cấp và dẫn động cầu sau. Thông số thuộc bản châu Âu.",
+    "photos": {
+      "rear": "/images/cars/ford-mustang-gt-rear.jpg",
+      "interior": "/images/cars/ford-mustang-gt-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 15900,
+    "fuel": "Xăng",
+    "stockCode": "VT-0601",
+    "specs": {
+      "Phiên bản": "S650 · Fastback",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 5,0 L Ti-VCT hút khí tự nhiên",
+      "Hộp số": "Tự động 10 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Xanh dương ánh kim",
+      "Công suất": "446 PS / 328 kW",
+      "Mô-men": "540 Nm"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Toyota Camry Hybrid",
+    "price": 1560000000,
+    "image": "/images/cars/toyota-camry-hybrid-exterior.jpg",
+    "category": "Toyota",
+    "stock": 3,
+    "description": "Sedan thế hệ thứ chín với hệ hybrid 2,5 L. Thông số công suất thuộc bản XLE dẫn động cầu trước tại Mỹ.",
+    "photos": {
+      "rear": "/images/cars/toyota-camry-hybrid-rear.jpg",
+      "interior": "/images/cars/toyota-camry-hybrid-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 8240,
+    "fuel": "Hybrid",
+    "stockCode": "VT-0701",
+    "specs": {
+      "Phiên bản": "XLE · 2.5 HEV",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 2,5 L và mô-tơ điện · Hybrid THS 5",
+      "Hộp số": "Vô cấp e-CVT",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh dương ánh kim",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 15,
+    "name": "Honda Civic Type R",
+    "price": 2420000000,
+    "image": "/images/cars/honda-civic-type-r-exterior.jpg",
+    "category": "Honda",
+    "stock": 0,
+    "description": "Hatchback hiệu năng với động cơ VTEC Turbo và hộp số sàn 6 cấp. Thông số theo cấu hình châu Âu.",
+    "photos": {
+      "rear": "/images/cars/honda-civic-type-r-rear.jpg",
+      "interior": "/images/cars/honda-civic-type-r-interior.jpg"
+    },
+    "year": 2023,
+    "odo": 12440,
+    "fuel": "Xăng",
+    "stockCode": "VT-0801",
+    "specs": {
+      "Phiên bản": "FL5 · 6MT",
+      "Dáng xe": "Hatchback",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 2,0 L VTEC Turbo",
+      "Hộp số": "Số sàn 6 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Trắng Championship",
+      "Công suất": "329 PS / 242 kW",
+      "Mô-men": "420 Nm"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Mazda MX-5 RF",
+    "price": 1590000000,
+    "image": "/images/cars/mazda-mx-5-exterior.jpg",
+    "category": "Mazda",
+    "stock": 2,
+    "description": "Roadster hai chỗ có mui cứng thu gọn. Bản 2,0 L châu Âu dùng động cơ hút khí tự nhiên và dẫn động cầu sau.",
+    "photos": {
+      "rear": "/images/cars/mazda-mx-5-rear.jpg",
+      "interior": "/images/cars/mazda-mx-5-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 6950,
+    "fuel": "Xăng",
+    "stockCode": "VT-0901",
+    "specs": {
+      "Phiên bản": "ND3 · Skyactiv-G 2.0",
+      "Dáng xe": "Roadster",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 2,0 L Skyactiv-G hút khí tự nhiên",
+      "Hộp số": "Số sàn Skyactiv-MT 6 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Đỏ Soul Red",
+      "Công suất": "184 PS / 135 kW",
+      "Mô-men": "205 Nm"
+    }
+  },
+  {
+    "id": 17,
+    "name": "Hyundai IONIQ 5 N",
+    "price": 2790000000,
+    "image": "/images/cars/hyundai-ioniq-5-exterior.jpg",
+    "category": "Hyundai",
+    "stock": 1,
+    "description": "Hai mô-tơ điện lấy năng lượng từ pin 84 kWh. Công suất, mô-men và thời gian tăng tốc hiển thị với chế độ N Grin Boost.",
+    "photos": {
+      "rear": "/images/cars/hyundai-ioniq-5-rear.jpg",
+      "interior": "/images/cars/hyundai-ioniq-5-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 11050,
+    "fuel": "Điện",
+    "stockCode": "VT-1001",
+    "specs": {
+      "Phiên bản": "84 kWh · N Grin Boost",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện · Pin 84 kWh",
+      "Hộp số": "Bộ giảm tốc một cấp",
+      "Dẫn động": "Hai cầu AWD",
+      "Màu minh họa": "Xanh Performance Blue",
+      "Công suất": "650 PS / 478 kW",
+      "Mô-men": "770 Nm"
+    }
+  },
+  {
+    "id": 18,
+    "name": "Kia EV6 GT",
+    "price": 2530000000,
+    "image": "/images/cars/kia-ev6-exterior.jpg",
+    "category": "Kia",
+    "stock": 4,
+    "description": "Bản GT dùng hai mô-tơ điện và nền tảng E-GMP. Cấu hình minh họa là thế hệ pin 77,4 kWh.",
+    "photos": {
+      "rear": "/images/cars/kia-ev6-rear.jpg",
+      "interior": "/images/cars/kia-ev6-interior.jpg"
+    },
+    "year": 2023,
+    "odo": 14680,
+    "fuel": "Điện",
+    "stockCode": "VT-1101",
+    "specs": {
+      "Phiên bản": "77,4 kWh · AWD",
+      "Dáng xe": "Sportback",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện · Pin 77,4 kWh",
+      "Hộp số": "Bộ giảm tốc một cấp",
+      "Dẫn động": "Hai cầu AWD",
+      "Màu minh họa": "Xám graphite",
+      "Công suất": "585 PS / 430 kW",
+      "Mô-men": "740 Nm"
+    }
+  },
+  {
+    "id": 19,
+    "name": "Nissan Z Performance",
+    "price": 2950000000,
+    "image": "/images/cars/nissan-z-exterior.jpg",
+    "category": "Nissan",
+    "stock": 5,
+    "description": "Coupé hai chỗ lấy cảm hứng từ dòng Z cổ điển. Bản Performance kết hợp V6 tăng áp kép, số sàn và cầu sau.",
+    "photos": {
+      "rear": "/images/cars/nissan-z-rear.jpg",
+      "interior": "/images/cars/nissan-z-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 8450,
+    "fuel": "Xăng",
+    "stockCode": "VT-1201",
+    "specs": {
+      "Phiên bản": "RZ34 · 6MT",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V6 3,0 L tăng áp kép VR30DDTT",
+      "Hộp số": "Số sàn 6 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Vàng ánh kim",
+      "Công suất": "298 kW",
+      "Mô-men": "475 Nm"
+    }
+  },
+  {
+    "id": 20,
+    "name": "Mitsubishi Outlander PHEV",
+    "price": 1390000000,
+    "image": "/images/cars/mitsubishi-outlander-exterior.jpg",
+    "category": "Mitsubishi",
+    "stock": 3,
+    "description": "SUV hybrid sạc ngoài, dùng động cơ xăng và mô-tơ điện ở hai cầu. Hệ thống S-AWC phối hợp lực kéo để hỗ trợ bám đường.",
+    "photos": {
+      "rear": "/images/cars/mitsubishi-outlander-rear.jpg",
+      "interior": "/images/cars/mitsubishi-outlander-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 23820,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-1301",
+    "specs": {
+      "Phiên bản": "2.4 · S-AWC",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "I4 2,4 L MIVEC và hai mô-tơ điện · PHEV",
+      "Hộp số": "Truyền động một cấp",
+      "Dẫn động": "Hai cầu S-AWC",
+      "Màu minh họa": "Đỏ phối mui đen",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 21,
+    "name": "Subaru WRX",
+    "price": 1980000000,
+    "image": "/images/cars/subaru-wrx-exterior.jpg",
+    "category": "Subaru",
+    "stock": 0,
+    "description": "Sedan thể thao có động cơ boxer tăng áp, số sàn và dẫn động hai cầu. Thông số theo cấu hình Úc.",
+    "photos": {
+      "rear": "/images/cars/subaru-wrx-rear.jpg",
+      "interior": "/images/cars/subaru-wrx-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 15890,
+    "fuel": "Xăng",
+    "stockCode": "VT-1401",
+    "specs": {
+      "Phiên bản": "VB · 2.4 Turbo",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "Boxer 4 xi-lanh 2,4 L tăng áp",
+      "Hộp số": "Số sàn 6 cấp",
+      "Dẫn động": "Hai cầu Symmetrical AWD",
+      "Màu minh họa": "Xanh WR Blue",
+      "Công suất": "202 kW",
+      "Mô-men": "350 Nm"
+    }
+  },
+  {
+    "id": 22,
+    "name": "Suzuki Jimny",
+    "price": 790000000,
+    "image": "/images/cars/suzuki-jimny-exterior.jpg",
+    "category": "Suzuki",
+    "stock": 2,
+    "description": "SUV địa hình cỡ nhỏ với khung rời, hộp số sàn và dẫn động hai cầu bán thời gian.",
+    "photos": {
+      "rear": "/images/cars/suzuki-jimny-rear.jpg",
+      "interior": "/images/cars/suzuki-jimny-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 7850,
+    "fuel": "Xăng",
+    "stockCode": "VT-1501",
+    "specs": {
+      "Phiên bản": "JB74 · 3 cửa",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 1,5 L VVT hút khí tự nhiên",
+      "Hộp số": "Số sàn 5 cấp",
+      "Dẫn động": "Hai cầu bán thời gian (4WD)",
+      "Màu minh họa": "Xanh ô liu phối mui đen",
+      "Công suất": "75 kW",
+      "Mô-men": "130 Nm"
+    }
+  },
+  {
+    "id": 23,
+    "name": "Volkswagen Golf R",
+    "price": 2190000000,
+    "image": "/images/cars/volkswagen-golf-r-exterior.jpg",
+    "category": "Volkswagen",
+    "stock": 1,
+    "description": "Hatchback hiệu năng dùng động cơ TSI 2,0 L và dẫn động 4MOTION. Đây là cấu hình Mk8 320 PS trước bản nâng cấp.",
+    "photos": {
+      "rear": "/images/cars/volkswagen-golf-r-rear.jpg",
+      "interior": "/images/cars/volkswagen-golf-r-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 10800,
+    "fuel": "Xăng",
+    "stockCode": "VT-1601",
+    "specs": {
+      "Phiên bản": "Mk8 · 4MOTION",
+      "Dáng xe": "Hatchback",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 2,0 L TSI tăng áp",
+      "Hộp số": "DSG 7 cấp",
+      "Dẫn động": "4MOTION · Hai cầu",
+      "Màu minh họa": "Xanh Lapiz",
+      "Công suất": "320 PS / 235 kW",
+      "Mô-men": "420 Nm"
+    }
+  },
+  {
+    "id": 24,
+    "name": "Volvo EX30",
+    "price": 1420000000,
+    "image": "/images/cars/volvo-ex30-exterior.jpg",
+    "category": "Volvo",
+    "stock": 4,
+    "description": "SUV điện nhỏ gọn với hai mô-tơ và dẫn động hai cầu. Thông số là của bản Twin Motor Performance.",
+    "photos": {
+      "rear": "/images/cars/volvo-ex30-rear.jpg",
+      "interior": "/images/cars/volvo-ex30-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 4450,
+    "fuel": "Điện",
+    "stockCode": "VT-1701",
+    "specs": {
+      "Phiên bản": "Twin Motor Performance",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin 69 kWh",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xanh mây",
+      "Công suất": "428 PS / 315 kW",
+      "Mô-men": "543 Nm"
+    }
+  },
+  {
+    "id": 25,
+    "name": "Land Rover Defender 110 P400",
+    "price": 5190000000,
+    "image": "/images/cars/land-rover-defender-exterior.jpg",
+    "category": "Land Rover",
+    "stock": 5,
+    "description": "SUV năm cửa kết hợp động cơ sáu xi-lanh thẳng hàng, hệ mild hybrid và dẫn động hai cầu.",
+    "photos": {
+      "rear": "/images/cars/land-rover-defender-rear.jpg",
+      "interior": "/images/cars/land-rover-defender-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 18120,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-1801",
+    "specs": {
+      "Phiên bản": "L663 · 110",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "I6 3,0 L xăng · Mild hybrid",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xanh Pangea",
+      "Công suất": "400 PS / 294 kW",
+      "Mô-men": "550 Nm"
+    }
+  },
+  {
+    "id": 26,
+    "name": "Peugeot 408 GT",
+    "price": 1190000000,
+    "image": "/images/cars/peugeot-408-exterior.jpg",
+    "category": "Peugeot",
+    "stock": 3,
+    "description": "Fastback gầm cao với hệ hybrid sạc ngoài, hộp số e-EAT8 và dẫn động cầu trước. Thông số theo bản châu Âu.",
+    "photos": {
+      "rear": "/images/cars/peugeot-408-rear.jpg",
+      "interior": "/images/cars/peugeot-408-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 14170,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-1901",
+    "specs": {
+      "Phiên bản": "Plug-in Hybrid 225",
+      "Dáng xe": "Sportback",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "Xăng 1,6 L PureTech và mô-tơ điện",
+      "Hộp số": "e-EAT8 tự động 8 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh Obsession",
+      "Công suất": "225 PS / 165 kW",
+      "Mô-men": "360 Nm"
+    }
+  },
+  {
+    "id": 27,
+    "name": "MG Cyberster GT",
+    "price": 2670000000,
+    "image": "/images/cars/mg-cyberster-exterior.jpg",
+    "category": "MG",
+    "stock": 0,
+    "description": "Roadster điện hai chỗ với mui mềm. Bản GT dùng hai mô-tơ điện và dẫn động hai cầu.",
+    "photos": {
+      "rear": "/images/cars/mg-cyberster-rear.jpg",
+      "interior": "/images/cars/mg-cyberster-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 3650,
+    "fuel": "Điện",
+    "stockCode": "VT-2001",
+    "specs": {
+      "Phiên bản": "77 kWh · AWD",
+      "Dáng xe": "Roadster",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin 77 kWh",
+      "Hộp số": "Tự động 1 cấp",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Đỏ rượu vang",
+      "Công suất": "510 PS / 375 kW",
+      "Mô-men": "725 Nm"
+    }
+  },
+  {
+    "id": 28,
+    "name": "VinFast VF 8 Plus",
+    "price": 1099000000,
+    "image": "/images/cars/vinfast-vf-8-exterior.jpg",
+    "category": "VinFast",
+    "stock": 2,
+    "description": "SUV điện hai hàng ghế dùng hai mô-tơ. Thông số theo tài liệu VF 8 Plus của VinFast Việt Nam.",
+    "photos": {
+      "rear": "/images/cars/vinfast-vf-8-rear.jpg",
+      "interior": "/images/cars/vinfast-vf-8-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 5360,
+    "fuel": "Điện",
+    "stockCode": "VT-2101",
+    "specs": {
+      "Phiên bản": "Plus · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin 87,7 kWh khả dụng",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu toàn thời gian",
+      "Màu minh họa": "Trắng ngọc trai",
+      "Công suất": "300 kW",
+      "Mô-men": "620 Nm"
+    }
+  },
+  {
+    "id": 29,
+    "name": "BYD SEAL",
+    "price": 1360000000,
+    "image": "/images/cars/byd-seal-exterior.jpg",
+    "category": "BYD",
+    "stock": 1,
+    "description": "Sedan điện bản Excellence kết hợp hai mô-tơ và pin Blade 82,5 kWh. Thông số theo cấu hình châu Âu.",
+    "photos": {
+      "rear": "/images/cars/byd-seal-rear.jpg",
+      "interior": "/images/cars/byd-seal-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 8930,
+    "fuel": "Điện",
+    "stockCode": "VT-2201",
+    "specs": {
+      "Phiên bản": "Excellence · AWD",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin Blade 82,5 kWh",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xám titan",
+      "Công suất": "530 PS / 390 kW",
+      "Mô-men": "670 Nm"
+    }
+  },
+  {
+    "id": 30,
+    "name": "Tesla Model 3 Performance",
+    "price": 2450000000,
+    "image": "/images/cars/tesla-model-3-exterior.jpg",
+    "category": "Tesla",
+    "stock": 4,
+    "description": "Bản Performance thế hệ Highland dùng hai mô-tơ và bộ truyền động 4DU. Trang chi tiết dùng thông tin từ công bố năm 2024.",
+    "photos": {
+      "rear": "/images/cars/tesla-model-3-rear.jpg",
+      "interior": "/images/cars/tesla-model-3-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 9280,
+    "fuel": "Điện",
+    "stockCode": "VT-2301",
+    "specs": {
+      "Phiên bản": "Highland · AWD",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, bộ truyền động Performance 4DU",
+      "Hộp số": "Tự động 1 cấp",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Đỏ Ultra Red",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 31,
+    "name": "Jeep Wrangler Rubicon 4xe",
+    "price": 3790000000,
+    "image": "/images/cars/jeep-wrangler-exterior.jpg",
+    "category": "Jeep",
+    "stock": 5,
+    "description": "Wrangler bản Rubicon 4xe kết hợp hệ hybrid sạc ngoài và hệ dẫn động Rock-Trac. Thông số theo bản MY24 châu Âu.",
+    "photos": {
+      "rear": "/images/cars/jeep-wrangler-rear.jpg",
+      "interior": "/images/cars/jeep-wrangler-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 15200,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2401",
+    "specs": {
+      "Phiên bản": "JL · PHEV",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "Xăng I4 2,0 L tăng áp và hai mô-tơ điện",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "4×4 Rock-Trac",
+      "Màu minh họa": "Xám Anvil",
+      "Công suất": "380 PS / 280 kW",
+      "Mô-men": "637 Nm"
+    }
+  },
+  {
+    "id": 32,
+    "name": "Ferrari 296 GTB",
+    "price": 20900000000,
+    "image": "/images/cars/ferrari-296-gtb-exterior.jpg",
+    "category": "Ferrari",
+    "stock": 3,
+    "description": "Xe thể thao hai chỗ với V6 đặt giữa và hệ hybrid sạc ngoài. Công suất hệ thống hiển thị ở chế độ Qualify.",
+    "photos": {
+      "rear": "/images/cars/ferrari-296-gtb-rear.jpg",
+      "interior": "/images/cars/ferrari-296-gtb-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 3150,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2501",
+    "specs": {
+      "Phiên bản": "6 xi-lanh · PHEV",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "V6 3,0 L tăng áp kép và mô-tơ điện",
+      "Hộp số": "F1 DCT 8 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Đỏ Rosso Corsa",
+      "Công suất": "830 PS / 610 kW",
+      "Mô-men": "740 Nm"
+    }
+  },
+  {
+    "id": 33,
+    "name": "Lamborghini Revuelto",
+    "price": 35600000000,
+    "image": "/images/cars/lamborghini-revuelto-exterior.jpg",
+    "category": "Lamborghini",
+    "stock": 0,
+    "description": "Coupé động cơ đặt giữa với V12 hút khí tự nhiên, ba mô-tơ điện và dẫn động hai cầu.",
+    "photos": {
+      "rear": "/images/cars/lamborghini-revuelto-rear.jpg",
+      "interior": "/images/cars/lamborghini-revuelto-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 2480,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2601",
+    "specs": {
+      "Phiên bản": "V12 · HPEV",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "V12 6,5 L hút khí tự nhiên và ba mô-tơ điện",
+      "Hộp số": "Ly hợp kép 8 cấp",
+      "Dẫn động": "Hai cầu AWD",
+      "Màu minh họa": "Cam ánh kim",
+      "Công suất": "1015 PS / 747 kW",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 34,
+    "name": "McLaren 750S",
+    "price": 29500000000,
+    "image": "/images/cars/mclaren-750s-exterior.jpg",
+    "category": "McLaren",
+    "stock": 2,
+    "description": "Coupé động cơ đặt giữa với V8 4,0 L tăng áp kép, truyền động cầu sau và kết cấu sợi carbon.",
+    "photos": {
+      "rear": "/images/cars/mclaren-750s-rear.jpg",
+      "interior": "/images/cars/mclaren-750s-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 3650,
+    "fuel": "Xăng",
+    "stockCode": "VT-2701",
+    "specs": {
+      "Phiên bản": "Coupé · V8",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 4,0 L tăng áp kép",
+      "Hộp số": "SSG 7 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Xanh lam ngọc",
+      "Công suất": "750 PS / 552 kW",
+      "Mô-men": "800 Nm"
+    }
+  },
+  {
+    "id": 35,
+    "name": "Aston Martin DB12",
+    "price": 19500000000,
+    "image": "/images/cars/aston-martin-db12-exterior.jpg",
+    "category": "Aston Martin",
+    "stock": 1,
+    "description": "Grand tourer động cơ trước với V8 tăng áp kép, hộp số tự động và dẫn động cầu sau.",
+    "photos": {
+      "rear": "/images/cars/aston-martin-db12-rear.jpg",
+      "interior": "/images/cars/aston-martin-db12-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 7200,
+    "fuel": "Xăng",
+    "stockCode": "VT-2801",
+    "specs": {
+      "Phiên bản": "Coupé · V8",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 4,0 L tăng áp kép",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Xanh British Racing",
+      "Công suất": "680 PS / 500 kW",
+      "Mô-men": "800 Nm"
+    }
+  },
+  {
+    "id": 36,
+    "name": "Bentley Continental GT Speed",
+    "price": 26900000000,
+    "image": "/images/cars/bentley-continental-gt-exterior.jpg",
+    "category": "Bentley",
+    "stock": 4,
+    "description": "Grand tourer thế hệ thứ tư dùng V8 tăng áp kép kết hợp mô-tơ điện. Công suất và mô-men là giá trị của cả hệ thống.",
+    "photos": {
+      "rear": "/images/cars/bentley-continental-gt-rear.jpg",
+      "interior": "/images/cars/bentley-continental-gt-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 2860,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2901",
+    "specs": {
+      "Phiên bản": "Thế hệ 4 · Ultra Performance Hybrid",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "V8 4,0 L tăng áp kép và mô-tơ điện",
+      "Hộp số": "Ly hợp kép 8 cấp",
+      "Dẫn động": "Hai cầu chủ động",
+      "Màu minh họa": "Bạc champagne",
+      "Công suất": "782 PS / 575 kW",
+      "Mô-men": "1000 Nm"
+    }
+  },
+  {
+    "id": 37,
+    "name": "Rolls-Royce Spectre",
+    "price": 42900000000,
+    "image": "/images/cars/rolls-royce-spectre-exterior.jpg",
+    "category": "Rolls-Royce",
+    "stock": 5,
+    "description": "Coupé thuần điện hai cửa với dẫn động hai cầu. Lưới tản nhiệt Pantheon và các cửa mở ngược là dấu hiệu nhận biết.",
+    "photos": {
+      "rear": "/images/cars/rolls-royce-spectre-rear.jpg",
+      "interior": "/images/cars/rolls-royce-spectre-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 3840,
+    "fuel": "Điện",
+    "stockCode": "VT-3001",
+    "specs": {
+      "Phiên bản": "Coupé điện · AWD",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xanh đêm phối nắp ca-pô bạc",
+      "Công suất": "584 PS / 430 kW",
+      "Mô-men": "900 Nm"
+    }
+  },
+  {
+    "id": 38,
+    "name": "Chevrolet Corvette Stingray",
+    "price": 5890000000,
+    "image": "/images/cars/chevrolet-corvette-exterior.jpg",
+    "category": "Chevrolet",
+    "stock": 3,
+    "description": "Corvette C8 với V8 đặt giữa và hộp số ly hợp kép. Công suất hiển thị thuộc cấu hình có gói Z51.",
+    "photos": {
+      "rear": "/images/cars/chevrolet-corvette-rear.jpg",
+      "interior": "/images/cars/chevrolet-corvette-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 7630,
+    "fuel": "Xăng",
+    "stockCode": "VT-3101",
+    "specs": {
+      "Phiên bản": "C8 · Gói Z51",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 6,2 L LT2 hút khí tự nhiên",
+      "Hộp số": "Ly hợp kép 8 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Xanh Rapid Blue",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 39,
+    "name": "MINI Cooper S",
+    "price": 2390000000,
+    "image": "/images/cars/mini-cooper-exterior.jpg",
+    "category": "MINI",
+    "stock": 0,
+    "description": "Hatchback ba cửa dùng động cơ TwinPower Turbo 2,0 L và dẫn động cầu trước.",
+    "photos": {
+      "rear": "/images/cars/mini-cooper-rear.jpg",
+      "interior": "/images/cars/mini-cooper-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 6320,
+    "fuel": "Xăng",
+    "stockCode": "VT-3201",
+    "specs": {
+      "Phiên bản": "F66 · 3 cửa",
+      "Dáng xe": "Hatchback",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 2,0 L TwinPower Turbo",
+      "Hộp số": "Steptronic 7 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh bạc hà phối mui trắng",
+      "Công suất": "204 PS / 150 kW",
+      "Mô-men": "300 Nm"
+    }
+  },
+  {
+    "id": 40,
+    "name": "Maserati MC20",
+    "price": 13900000000,
+    "image": "/images/cars/maserati-mc20-exterior.jpg",
+    "category": "Maserati",
+    "stock": 2,
+    "description": "Coupé động cơ đặt giữa với V6 Nettuno tăng áp kép. Maserati công bố khả năng tăng tốc 0–100 km/h dưới 2,9 giây.",
+    "photos": {
+      "rear": "/images/cars/maserati-mc20-rear.jpg",
+      "interior": "/images/cars/maserati-mc20-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 4810,
+    "fuel": "Xăng",
+    "stockCode": "VT-3301",
+    "specs": {
+      "Phiên bản": "Coupé · Nettuno",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V6 3,0 L Nettuno tăng áp kép",
+      "Hộp số": "Ly hợp kép 8 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Trắng ánh ngọc trai",
+      "Công suất": "630 PS",
+      "Mô-men": "730 Nm"
+    }
+  },
+  {
+    "id": 41,
+    "name": "Lexus RX 350h",
+    "price": 3470000000,
+    "image": "/images/cars/lexus-rx-350h-exterior.jpg",
+    "category": "Lexus",
+    "stock": 1,
+    "description": "SUV cỡ trung dùng hệ hybrid tự sạc và dẫn động bốn bánh. Bản 350h cho công suất kết hợp 246 hp theo Lexus Mỹ.",
+    "photos": {
+      "rear": "/images/cars/lexus-rx-350h-rear.jpg",
+      "interior": "/images/cars/lexus-rx-350h-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 12860,
+    "fuel": "Hybrid",
+    "stockCode": "VT-0502",
+    "specs": {
+      "Phiên bản": "Premium · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 2,5 L chu trình Atkinson với mô-tơ điện",
+      "Hộp số": "Vô cấp e-CVT",
+      "Dẫn động": "Hai cầu điện tử AWD",
+      "Màu minh họa": "Xanh navy ánh kim",
+      "Công suất": "",
+      "Mô-men": "316 Nm"
+    }
+  },
+  {
+    "id": 42,
+    "name": "Lexus NX 350h",
+    "price": 2630000000,
+    "image": "/images/cars/lexus-nx-350h-exterior.jpg",
+    "category": "Lexus",
+    "stock": 4,
+    "description": "SUV hạng sang cỡ nhỏ. Cầu sau dùng mô-tơ điện độc lập để bổ sung lực kéo khi cần. Công suất là số liệu kết hợp của bản Mỹ.",
+    "photos": {
+      "rear": "/images/cars/lexus-nx-350h-rear.jpg",
+      "interior": "/images/cars/lexus-nx-350h-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 16340,
+    "fuel": "Hybrid",
+    "stockCode": "VT-0503",
+    "specs": {
+      "Phiên bản": "Premium · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 2,5 L D-4S với mô-tơ điện",
+      "Hộp số": "Vô cấp e-CVT",
+      "Dẫn động": "Hai cầu điện tử AWD",
+      "Màu minh họa": "Trắng ngọc trai",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 43,
+    "name": "Lexus ES 300h",
+    "price": 2570000000,
+    "image": "/images/cars/lexus-es-300h-exterior.jpg",
+    "category": "Lexus",
+    "stock": 5,
+    "description": "Sedan bốn cửa dùng hệ hybrid tự sạc, bố trí dẫn động cầu trước. Thông số công suất kết hợp theo bản Mỹ đời 2025.",
+    "photos": {
+      "rear": "/images/cars/lexus-es-300h-rear.jpg",
+      "interior": "/images/cars/lexus-es-300h-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 14150,
+    "fuel": "Hybrid",
+    "stockCode": "VT-0504",
+    "specs": {
+      "Phiên bản": "Luxury · FWD",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 2,5 L chu trình Atkinson với mô-tơ điện",
+      "Hộp số": "Vô cấp e-CVT",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Bạc ánh champagne",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 44,
+    "name": "Lexus GX 550",
+    "price": 6850000000,
+    "image": "/images/cars/lexus-gx-550-exterior.jpg",
+    "category": "Lexus",
+    "stock": 3,
+    "description": "SUV khung gầm rời với khóa vi sai cầu sau trên bản Overtrail+. Đời 2025 của bản này có hệ treo nâng thêm một inch theo công bố Lexus Mỹ.",
+    "photos": {
+      "rear": "/images/cars/lexus-gx-550-rear.jpg",
+      "interior": "/images/cars/lexus-gx-550-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 8720,
+    "fuel": "Xăng",
+    "stockCode": "VT-0505",
+    "specs": {
+      "Phiên bản": "Overtrail+ · 4WD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V6 3,4 L tăng áp kép",
+      "Hộp số": "Direct Shift tự động 10 cấp",
+      "Dẫn động": "Hai cầu toàn thời gian",
+      "Màu minh họa": "Xanh rêu",
+      "Công suất": "",
+      "Mô-men": "649 Nm"
+    }
+  },
+  {
+    "id": 45,
+    "name": "Lexus RZ 450e",
+    "price": 2390000000,
+    "image": "/images/cars/lexus-rz-450e-exterior.jpg",
+    "category": "Lexus",
+    "stock": 0,
+    "description": "SUV điện dùng hai cụm mô-tơ eAxle. Hệ DIRECT4 phân bổ lực kéo giữa hai cầu theo điều kiện vận hành. Thông số theo bản Mỹ đời 2025.",
+    "photos": {
+      "rear": "/images/cars/lexus-rz-450e-rear.jpg",
+      "interior": "/images/cars/lexus-rz-450e-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 10530,
+    "fuel": "Điện",
+    "stockCode": "VT-0506",
+    "specs": {
+      "Phiên bản": "Premium · DIRECT4",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin 71,4 kWh",
+      "Hộp số": "Truyền động một cấp",
+      "Dẫn động": "Hai cầu điện DIRECT4",
+      "Màu minh họa": "Đồng ánh kim",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 46,
+    "name": "Toyota RAV4 Hybrid",
+    "price": 1730000000,
+    "image": "/images/cars/toyota-rav4-exterior.jpg",
+    "category": "Toyota",
+    "stock": 2,
+    "description": "SUV năm chỗ đời 2025 tại Mỹ. Bản XSE có hệ dẫn động cầu sau bằng mô-tơ điện và công suất kết hợp 219 hp.",
+    "photos": {
+      "rear": "/images/cars/toyota-rav4-rear.jpg",
+      "interior": "/images/cars/toyota-rav4-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 16860,
+    "fuel": "Hybrid",
+    "stockCode": "VT-0703",
+    "specs": {
+      "Phiên bản": "XSE · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 2,5 L Dynamic Force với mô-tơ điện",
+      "Hộp số": "Vô cấp e-CVT",
+      "Dẫn động": "Hai cầu điện tử AWD",
+      "Màu minh họa": "Trắng nóc đen",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 47,
+    "name": "Toyota Land Cruiser 250",
+    "price": 3490000000,
+    "image": "/images/cars/toyota-land-cruiser-250-exterior.jpg",
+    "category": "Toyota",
+    "stock": 1,
+    "description": "SUV khung gầm TNGA-F. Bản Land Cruiser tại Mỹ dùng cụm đèn chữ nhật, hệ hybrid i-FORCE MAX và hộp phân phối hai dải số.",
+    "photos": {
+      "rear": "/images/cars/toyota-land-cruiser-250-rear.jpg",
+      "interior": "/images/cars/toyota-land-cruiser-250-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 15280,
+    "fuel": "Hybrid",
+    "stockCode": "VT-0704",
+    "specs": {
+      "Phiên bản": "Land Cruiser · i-FORCE MAX",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 2,4 L tăng áp với mô-tơ điện",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu toàn thời gian",
+      "Màu minh họa": "Xanh lam xám",
+      "Công suất": "",
+      "Mô-men": "630 Nm"
+    }
+  },
+  {
+    "id": 48,
+    "name": "Mitsubishi Xpander Cross",
+    "price": 599000000,
+    "image": "/images/cars/mitsubishi-xpander-cross-exterior.jpg",
+    "category": "Mitsubishi",
+    "stock": 4,
+    "description": "MPV bảy chỗ với thiết kế ốp gầm và vòm bánh kiểu SUV. Bản Việt Nam có hệ thống hỗ trợ kiểm soát vào cua AYC.",
+    "photos": {
+      "rear": "/images/cars/mitsubishi-xpander-cross-rear.jpg",
+      "interior": "/images/cars/mitsubishi-xpander-cross-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 21360,
+    "fuel": "Xăng",
+    "stockCode": "VT-1302",
+    "specs": {
+      "Phiên bản": "1.5 MIVEC · 4AT",
+      "Dáng xe": "MPV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 1,5 L MIVEC",
+      "Hộp số": "Tự động 4 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Đồng cam",
+      "Công suất": "104 PS",
+      "Mô-men": "141 Nm"
+    }
+  },
+  {
+    "id": 49,
+    "name": "Mitsubishi Triton",
+    "price": 849000000,
+    "image": "/images/cars/mitsubishi-triton-exterior.jpg",
+    "category": "Mitsubishi",
+    "stock": 5,
+    "description": "Bán tải cabin kép. Bản Athlete tại Việt Nam kết hợp hệ dẫn động Super Select 4WD-II với các chế độ lái địa hình.",
+    "photos": {
+      "rear": "/images/cars/mitsubishi-triton-rear.jpg",
+      "interior": "/images/cars/mitsubishi-triton-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 14820,
+    "fuel": "Dầu",
+    "stockCode": "VT-1303",
+    "specs": {
+      "Phiên bản": "Athlete · 4WD AT",
+      "Dáng xe": "Bán tải",
+      "Nhiên liệu": "Dầu",
+      "Động cơ": "I4 diesel 2,4 L MIVEC tăng áp kép",
+      "Hộp số": "Tự động 6 cấp",
+      "Dẫn động": "Super Select 4WD-II",
+      "Màu minh họa": "Cam ánh kim",
+      "Công suất": "204 PS",
+      "Mô-men": "470 Nm"
+    }
+  },
+  {
+    "id": 50,
+    "name": "Mitsubishi Xforce",
+    "price": 639000000,
+    "image": "/images/cars/mitsubishi-xforce-exterior.jpg",
+    "category": "Mitsubishi",
+    "stock": 3,
+    "description": "SUV đô thị năm chỗ. Bản Ultimate cho thị trường Việt Nam có bốn chế độ lái, gồm chế độ Đường ướt.",
+    "photos": {
+      "rear": "/images/cars/mitsubishi-xforce-rear.jpg",
+      "interior": "/images/cars/mitsubishi-xforce-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 9700,
+    "fuel": "Xăng",
+    "stockCode": "VT-1304",
+    "specs": {
+      "Phiên bản": "Ultimate · 1.5 CVT",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 1,5 L MIVEC",
+      "Hộp số": "Vô cấp CVT",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Trắng ngọc trai",
+      "Công suất": "105 PS",
+      "Mô-men": "141 Nm"
+    }
+  },
+  {
+    "id": 51,
+    "name": "Ford Ranger Raptor",
+    "price": 1209000000,
+    "image": "/images/cars/ford-ranger-raptor-exterior.jpg",
+    "category": "Ford",
+    "stock": 0,
+    "description": "Bán tải cabin kép bản hiệu năng địa hình. Cấu hình demo dùng động cơ diesel 2,0 L từng phân phối tại Việt Nam.",
+    "photos": {
+      "rear": "/images/cars/ford-ranger-raptor-rear.jpg",
+      "interior": "/images/cars/ford-ranger-raptor-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 12570,
+    "fuel": "Dầu",
+    "stockCode": "VT-0602",
+    "specs": {
+      "Phiên bản": "2.0 Bi-Turbo · 4WD",
+      "Dáng xe": "Bán tải",
+      "Nhiên liệu": "Dầu",
+      "Động cơ": "I4 diesel 2,0 L tăng áp kép",
+      "Hộp số": "Tự động 10 cấp",
+      "Dẫn động": "Hai cầu 4WD, có khóa vi sai sau",
+      "Màu minh họa": "Xám xi măng",
+      "Công suất": "210 PS / 154.5 kW",
+      "Mô-men": "500 Nm"
+    }
+  },
+  {
+    "id": 52,
+    "name": "Ford Everest",
+    "price": 1349000000,
+    "image": "/images/cars/ford-everest-exterior.jpg",
+    "category": "Ford",
+    "stock": 2,
+    "description": "SUV ba hàng ghế. Bản Titanium+ 4×4 tại Việt Nam đi cùng máy dầu 2,0 L tăng áp kép và hộp số tự động 10 cấp.",
+    "photos": {
+      "rear": "/images/cars/ford-everest-rear.jpg",
+      "interior": "/images/cars/ford-everest-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 10510,
+    "fuel": "Dầu",
+    "stockCode": "VT-0603",
+    "specs": {
+      "Phiên bản": "Titanium+ · 2.0 AT 4×4",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Dầu",
+      "Động cơ": "I4 diesel 2,0 L tăng áp kép",
+      "Hộp số": "Tự động 10 cấp",
+      "Dẫn động": "Hai cầu 4×4",
+      "Màu minh họa": "Xám ánh kim",
+      "Công suất": "209.8 PS / 154.3 kW",
+      "Mô-men": "500 Nm"
+    }
+  },
+  {
+    "id": 53,
+    "name": "Ford Mustang Mach-E",
+    "price": 1770000000,
+    "image": "/images/cars/ford-mustang-mach-e-exterior.jpg",
+    "category": "Ford",
+    "stock": 1,
+    "description": "SUV điện dáng fastback. Cấu hình demo theo bản Premium eAWD pin dung lượng mở rộng tại Mỹ đời 2025.",
+    "photos": {
+      "rear": "/images/cars/ford-mustang-mach-e-rear.jpg",
+      "interior": "/images/cars/ford-mustang-mach-e-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 9460,
+    "fuel": "Điện",
+    "stockCode": "VT-0604",
+    "specs": {
+      "Phiên bản": "Premium · Extended Range eAWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin 88 kWh khả dụng",
+      "Hộp số": "Truyền động một cấp",
+      "Dẫn động": "Hai cầu điện eAWD",
+      "Màu minh họa": "Xanh lam đậm",
+      "Công suất": "",
+      "Mô-men": "678 Nm"
+    }
+  },
+  {
+    "id": 54,
+    "name": "Porsche Macan 4 Electric",
+    "price": 3660000000,
+    "image": "/images/cars/porsche-macan-4-exterior.jpg",
+    "category": "Porsche",
+    "stock": 4,
+    "description": "Kiến trúc điện 800 V hỗ trợ sạc nhanh DC. Công suất, mô-men và thời gian tăng tốc hiển thị khi dùng Launch Control.",
+    "photos": {
+      "rear": "/images/cars/porsche-macan-4-rear.jpg",
+      "interior": "/images/cars/porsche-macan-4-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 7690,
+    "fuel": "Điện",
+    "stockCode": "VT-0203",
+    "specs": {
+      "Phiên bản": "100 kWh · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện · Pin 100 kWh tổng",
+      "Hộp số": "Bộ giảm tốc một cấp mỗi cầu",
+      "Dẫn động": "Hai cầu · ePTM",
+      "Màu minh họa": "Xanh băng",
+      "Công suất": "408 PS / 300 kW",
+      "Mô-men": "650 Nm"
+    }
+  },
+  {
+    "id": 55,
+    "name": "Mercedes-AMG G 63",
+    "price": 10990000000,
+    "image": "/images/cars/amg-g-63-exterior.jpg",
+    "category": "Mercedes-AMG",
+    "stock": 5,
+    "description": "Khung rời, ba khóa vi sai và dải số chậm hỗ trợ di chuyển trên địa hình khó. Máy phát kiêm bộ đề hỗ trợ động cơ V8.",
+    "photos": {
+      "rear": "/images/cars/amg-g-63-rear.jpg",
+      "interior": "/images/cars/amg-g-63-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 6870,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-0303",
+    "specs": {
+      "Phiên bản": "AMG · 48 V",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "V8 4,0 L tăng áp kép · Mild hybrid 48 V",
+      "Hộp số": "AMG SPEEDSHIFT TCT 9G",
+      "Dẫn động": "Hai cầu · Ba khóa vi sai",
+      "Màu minh họa": "Xanh lục đậm",
+      "Công suất": "585 PS / 430 kW",
+      "Mô-men": "850 Nm"
+    }
+  },
+  {
+    "id": 56,
+    "name": "Audi RS 6 Avant performance",
+    "price": 5650000000,
+    "image": "/images/cars/audi-rs-6-exterior.jpg",
+    "category": "Audi",
+    "stock": 3,
+    "description": "Bản performance kết hợp thân wagon với hệ quattro toàn thời gian. Vi sai trung tâm tự khóa phân phối lực kéo giữa hai cầu.",
+    "photos": {
+      "rear": "/images/cars/audi-rs-6-rear.jpg",
+      "interior": "/images/cars/audi-rs-6-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 8620,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-0402",
+    "specs": {
+      "Phiên bản": "C8 · 4.0 TFSI",
+      "Dáng xe": "Wagon",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "V8 4,0 L tăng áp kép · Mild hybrid 48 V",
+      "Hộp số": "Tiptronic 8 cấp",
+      "Dẫn động": "Quattro · Hai cầu toàn thời gian",
+      "Màu minh họa": "Xanh xám ánh kim",
+      "Công suất": "630 PS / 463 kW",
+      "Mô-men": "850 Nm"
+    }
+  },
+  {
+    "id": 57,
+    "name": "Audi Q7 55 TFSI",
+    "price": 3040000000,
+    "image": "/images/cars/audi-q7-exterior.jpg",
+    "category": "Audi",
+    "stock": 0,
+    "description": "Cấu hình bảy chỗ dành cho thị trường Đức. Có thể gập các hàng ghế sau để mở rộng khoang hành lý.",
+    "photos": {
+      "rear": "/images/cars/audi-q7-rear.jpg",
+      "interior": "/images/cars/audi-q7-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 14750,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-0403",
+    "specs": {
+      "Phiên bản": "Quattro · 7 chỗ",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "V6 3,0 L TFSI · Mild hybrid 48 V",
+      "Hộp số": "Tiptronic 8 cấp",
+      "Dẫn động": "Quattro · Hai cầu toàn thời gian",
+      "Màu minh họa": "Bạc kim loại",
+      "Công suất": "340 PS / 250 kW",
+      "Mô-men": "500 Nm"
+    }
+  },
+  {
+    "id": 58,
+    "name": "Honda CR-V Hybrid",
+    "price": 1190000000,
+    "image": "/images/cars/honda-cr-v-exterior.jpg",
+    "category": "Honda",
+    "stock": 2,
+    "description": "Bản Sport Touring tại Mỹ có dẫn động hai cầu và mâm 19 inch. Hàng ghế sau gập để tăng chỗ để hành lý.",
+    "photos": {
+      "rear": "/images/cars/honda-cr-v-rear.jpg",
+      "interior": "/images/cars/honda-cr-v-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 13230,
+    "fuel": "Hybrid",
+    "stockCode": "VT-0802",
+    "specs": {
+      "Phiên bản": "Sport Touring · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 2,0 L Atkinson · Hybrid hai mô-tơ",
+      "Hộp số": "Truyền động hybrid trực tiếp",
+      "Dẫn động": "Real-Time AWD · Hai cầu",
+      "Màu minh họa": "Xám xanh",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 59,
+    "name": "Honda Accord Hybrid",
+    "price": 1450000000,
+    "image": "/images/cars/honda-accord-exterior.jpg",
+    "category": "Honda",
+    "stock": 1,
+    "description": "Bản Sport tại Mỹ dùng hệ hybrid hai mô-tơ. Lẫy trên vô-lăng cho phép điều chỉnh mức giảm tốc khi nhả ga.",
+    "photos": {
+      "rear": "/images/cars/honda-accord-rear.jpg",
+      "interior": "/images/cars/honda-accord-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 15550,
+    "fuel": "Hybrid",
+    "stockCode": "VT-0803",
+    "specs": {
+      "Phiên bản": "Sport · 2.0 HEV",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 2,0 L Atkinson · Hybrid hai mô-tơ",
+      "Hộp số": "Truyền động hybrid trực tiếp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh lam ánh kim",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 60,
+    "name": "Mazda CX-5 2.5 Turbo",
+    "price": 985000000,
+    "image": "/images/cars/mazda-cx-5-exterior.jpg",
+    "category": "Mazda",
+    "stock": 4,
+    "description": "Bản Turbo Premium có sưởi hàng ghế sau. Công suất và mô-men hiển thị khi dùng xăng 93 AKI theo chuẩn Mỹ.",
+    "photos": {
+      "rear": "/images/cars/mazda-cx-5-rear.jpg",
+      "interior": "/images/cars/mazda-cx-5-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 15440,
+    "fuel": "Xăng",
+    "stockCode": "VT-0902",
+    "specs": {
+      "Phiên bản": "Turbo Premium · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 2,5 L Skyactiv-G tăng áp",
+      "Hộp số": "Skyactiv-Drive tự động 6 cấp",
+      "Dẫn động": "i-Activ AWD · Hai cầu",
+      "Màu minh họa": "Đỏ pha lê",
+      "Công suất": "",
+      "Mô-men": "434 Nm"
+    }
+  },
+  {
+    "id": 61,
+    "name": "Hyundai Tucson Hybrid",
+    "price": 1040000000,
+    "image": "/images/cars/hyundai-tucson-exterior.jpg",
+    "category": "Hyundai",
+    "stock": 5,
+    "description": "Bản Blue tại Mỹ có dẫn động HTRAC tiêu chuẩn. Lẫy vô-lăng điều chỉnh mức phanh tái sinh trong chế độ Eco hoặc Smart.",
+    "photos": {
+      "rear": "/images/cars/hyundai-tucson-rear.jpg",
+      "interior": "/images/cars/hyundai-tucson-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 12380,
+    "fuel": "Hybrid",
+    "stockCode": "VT-1002",
+    "specs": {
+      "Phiên bản": "Blue · HTRAC AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 1,6 L tăng áp và mô-tơ điện",
+      "Hộp số": "Shiftronic tự động 6 cấp",
+      "Dẫn động": "HTRAC AWD · Hai cầu",
+      "Màu minh họa": "Xanh rêu ánh kim",
+      "Công suất": "",
+      "Mô-men": "367 Nm"
+    }
+  },
+  {
+    "id": 62,
+    "name": "Hyundai Santa Fe Hybrid",
+    "price": 1335000000,
+    "image": "/images/cars/hyundai-santa-fe-exterior.jpg",
+    "category": "Hyundai",
+    "stock": 3,
+    "description": "SUV ba hàng ghế dùng động cơ tăng áp 1,6 L kết hợp mô-tơ điện. Cấu hình minh họa là bản Limited tại Mỹ với tùy chọn HTRAC.",
+    "photos": {
+      "rear": "/images/cars/hyundai-santa-fe-rear.jpg",
+      "interior": "/images/cars/hyundai-santa-fe-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 11250,
+    "fuel": "Hybrid",
+    "stockCode": "VT-1003",
+    "specs": {
+      "Phiên bản": "Limited · HTRAC AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 1,6 L tăng áp và mô-tơ điện",
+      "Hộp số": "Shiftronic tự động 6 cấp",
+      "Dẫn động": "HTRAC AWD · Hai cầu",
+      "Màu minh họa": "Đồng nâu",
+      "Công suất": "",
+      "Mô-men": "367 Nm"
+    }
+  },
+  {
+    "id": 63,
+    "name": "Kia Sportage Hybrid",
+    "price": 970000000,
+    "image": "/images/cars/kia-sportage-exterior.jpg",
+    "category": "Kia",
+    "stock": 0,
+    "description": "Bản EX tại Mỹ có dẫn động hai cầu tiêu chuẩn và thêm chế độ Snow cho đường trơn. Mô-tơ điện được tích hợp với hộp số.",
+    "photos": {
+      "rear": "/images/cars/kia-sportage-rear.jpg",
+      "interior": "/images/cars/kia-sportage-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 18200,
+    "fuel": "Hybrid",
+    "stockCode": "VT-1102",
+    "specs": {
+      "Phiên bản": "EX · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 1,6 L tăng áp và mô-tơ điện",
+      "Hộp số": "Tự động 6 cấp",
+      "Dẫn động": "Hai cầu AWD",
+      "Màu minh họa": "Xanh lục xám",
+      "Công suất": "",
+      "Mô-men": "350 Nm"
+    }
+  },
+  {
+    "id": 64,
+    "name": "Kia Carnival Hybrid",
+    "price": 1490000000,
+    "image": "/images/cars/kia-carnival-exterior.jpg",
+    "category": "Kia",
+    "stock": 2,
+    "description": "MPV ba hàng ghế với cửa trượt hai bên. Phiên bản Hybrid có ba mức phanh tái sinh để điều chỉnh độ giảm tốc.",
+    "photos": {
+      "rear": "/images/cars/kia-carnival-rear.jpg",
+      "interior": "/images/cars/kia-carnival-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 12790,
+    "fuel": "Hybrid",
+    "stockCode": "VT-1103",
+    "specs": {
+      "Phiên bản": "EX · 1.6 HEV",
+      "Dáng xe": "MPV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 1,6 L tăng áp và mô-tơ điện",
+      "Hộp số": "Tự động 6 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Bạc xám",
+      "Công suất": "",
+      "Mô-men": "367 Nm"
+    }
+  },
+  {
+    "id": 65,
+    "name": "Nissan Rogue",
+    "price": 1095000000,
+    "image": "/images/cars/nissan-rogue-exterior.jpg",
+    "category": "Nissan",
+    "stock": 1,
+    "description": "Động cơ VC-Turbo thay đổi tỷ số nén theo tải để cân bằng sức kéo và mức tiêu thụ nhiên liệu. Cấu hình minh họa là SV AWD tại Mỹ.",
+    "photos": {
+      "rear": "/images/cars/nissan-rogue-rear.jpg",
+      "interior": "/images/cars/nissan-rogue-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 16820,
+    "fuel": "Xăng",
+    "stockCode": "VT-1202",
+    "specs": {
+      "Phiên bản": "SV · VC-Turbo AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I3 1,5 L VC-Turbo",
+      "Hộp số": "Vô cấp Xtronic CVT",
+      "Dẫn động": "Hai cầu AWD",
+      "Màu minh họa": "Xanh lam ngọc",
+      "Công suất": "",
+      "Mô-men": "305 Nm"
+    }
+  },
+  {
+    "id": 66,
+    "name": "Nissan Ariya",
+    "price": 1380000000,
+    "image": "/images/cars/nissan-ariya-exterior.jpg",
+    "category": "Nissan",
+    "stock": 4,
+    "description": "Bản Evolve+ dẫn động cầu trước dùng pin 91 kWh tổng, trong đó 87 kWh là dung lượng hữu dụng. Pin làm mát bằng chất lỏng đặt dưới sàn.",
+    "photos": {
+      "rear": "/images/cars/nissan-ariya-rear.jpg",
+      "interior": "/images/cars/nissan-ariya-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 13710,
+    "fuel": "Điện",
+    "stockCode": "VT-1203",
+    "specs": {
+      "Phiên bản": "Evolve+ · FWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Một mô-tơ điện · Pin 87 kWh hữu dụng",
+      "Hộp số": "Bộ giảm tốc một cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Đồng nóc đen",
+      "Công suất": "178 kW",
+      "Mô-men": "300 Nm"
+    }
+  },
+  {
+    "id": 67,
+    "name": "Subaru Forester Sport",
+    "price": 1135000000,
+    "image": "/images/cars/subaru-forester-exterior.jpg",
+    "category": "Subaru",
+    "stock": 5,
+    "description": "Bản Sport máy xăng tại Mỹ có mâm 19 inch. X-MODE hai chế độ hỗ trợ khi đi qua tuyết sâu hoặc bùn.",
+    "photos": {
+      "rear": "/images/cars/subaru-forester-rear.jpg",
+      "interior": "/images/cars/subaru-forester-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 16480,
+    "fuel": "Xăng",
+    "stockCode": "VT-1402",
+    "specs": {
+      "Phiên bản": "2.5 Boxer · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "Boxer 4 xi-lanh 2,5 L hút khí tự nhiên",
+      "Hộp số": "Vô cấp Lineartronic CVT",
+      "Dẫn động": "Hai cầu Symmetrical AWD",
+      "Màu minh họa": "Xanh xám",
+      "Công suất": "",
+      "Mô-men": "241 Nm"
+    }
+  },
+  {
+    "id": 68,
+    "name": "Subaru Outback Wilderness",
+    "price": 1780000000,
+    "image": "/images/cars/subaru-outback-exterior.jpg",
+    "category": "Subaru",
+    "stock": 3,
+    "description": "Wilderness có khoảng sáng gầm 241 mm và lốp địa hình. Tỷ số truyền cuối ngắn hơn giúp xe leo dốc ở tốc độ thấp.",
+    "photos": {
+      "rear": "/images/cars/subaru-outback-rear.jpg",
+      "interior": "/images/cars/subaru-outback-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 15850,
+    "fuel": "Xăng",
+    "stockCode": "VT-1403",
+    "specs": {
+      "Phiên bản": "2.4 Turbo · AWD",
+      "Dáng xe": "Wagon",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "Boxer 4 xi-lanh 2,4 L tăng áp",
+      "Hộp số": "Vô cấp Lineartronic CVT",
+      "Dẫn động": "Hai cầu Symmetrical AWD",
+      "Màu minh họa": "Xanh geyser",
+      "Công suất": "",
+      "Mô-men": "376 Nm"
+    }
+  },
+  {
+    "id": 69,
+    "name": "Suzuki Swift Hybrid",
+    "price": 505000000,
+    "image": "/images/cars/suzuki-swift-exterior.jpg",
+    "category": "Suzuki",
+    "stock": 0,
+    "description": "Hatchback năm chỗ, chiều dài dưới 3,9 m. Bản Motion số sàn tại Anh có bán kính quay đầu nhỏ, tiện di chuyển trong phố.",
+    "photos": {
+      "rear": "/images/cars/suzuki-swift-rear.jpg",
+      "interior": "/images/cars/suzuki-swift-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 10150,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-1502",
+    "specs": {
+      "Phiên bản": "Motion · 5MT",
+      "Dáng xe": "Hatchback",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "I3 1,2 L · Mild hybrid",
+      "Hộp số": "Số sàn 5 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Vàng chanh ánh kim",
+      "Công suất": "82 PS / 61 kW",
+      "Mô-men": "112 Nm"
+    }
+  },
+  {
+    "id": 70,
+    "name": "Suzuki XL7 Hybrid",
+    "price": 549000000,
+    "image": "/images/cars/suzuki-xl7-exterior.jpg",
+    "category": "Suzuki",
+    "stock": 2,
+    "description": "MPV bảy chỗ có hệ Smart Hybrid hỗ trợ động cơ xăng. Hàng ghế thứ ba gập để tăng chỗ cho hành lý.",
+    "photos": {
+      "rear": "/images/cars/suzuki-xl7-rear.jpg",
+      "interior": "/images/cars/suzuki-xl7-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 16990,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-1503",
+    "specs": {
+      "Phiên bản": "1.5 SHVS · 4AT",
+      "Dáng xe": "MPV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "I4 1,5 L K15B · Mild hybrid SHVS",
+      "Hộp số": "Tự động 4 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Trắng nóc đen",
+      "Công suất": "",
+      "Mô-men": "138 Nm"
+    }
+  },
+  {
+    "id": 71,
+    "name": "Volkswagen Tiguan",
+    "price": 1460000000,
+    "image": "/images/cars/volkswagen-tiguan-exterior.jpg",
+    "category": "Volkswagen",
+    "stock": 1,
+    "description": "SUV năm chỗ cấu hình Mỹ, trang bị hệ dẫn động 4MOTION và màn hình trung tâm 15 inch trên bản SEL R-Line.",
+    "photos": {
+      "rear": "/images/cars/volkswagen-tiguan-rear.jpg",
+      "interior": "/images/cars/volkswagen-tiguan-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 9740,
+    "fuel": "Xăng",
+    "stockCode": "VT-1602",
+    "specs": {
+      "Phiên bản": "SEL R-Line · 4MOTION",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 2,0 L TSI tăng áp",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu (4MOTION)",
+      "Màu minh họa": "Xám ánh bạc",
+      "Công suất": "",
+      "Mô-men": "300 Nm"
+    }
+  },
+  {
+    "id": 72,
+    "name": "Volkswagen ID.4",
+    "price": 1220000000,
+    "image": "/images/cars/volkswagen-id-4-exterior.jpg",
+    "category": "Volkswagen",
+    "stock": 4,
+    "description": "SUV điện cấu hình Canada. Bản Pro dẫn động cầu sau có pin 77 kWh khả dụng và hỗ trợ sạc nhanh DC tới 175 kW.",
+    "photos": {
+      "rear": "/images/cars/volkswagen-id-4-rear.jpg",
+      "interior": "/images/cars/volkswagen-id-4-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 10330,
+    "fuel": "Điện",
+    "stockCode": "VT-1603",
+    "specs": {
+      "Phiên bản": "Pro · RWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Mô-tơ điện, pin 82 kWh (danh định)",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Xanh lam băng",
+      "Công suất": "210 kW",
+      "Mô-men": "545 Nm"
+    }
+  },
+  {
+    "id": 73,
+    "name": "Volvo XC60",
+    "price": 2490000000,
+    "image": "/images/cars/volvo-xc60-exterior.jpg",
+    "category": "Volvo",
+    "stock": 5,
+    "description": "SUV hai hàng ghế với hệ T8 sạc ngoài. Có thể chạy điện cho các chuyến đi ngắn và dùng động cơ xăng khi cần đi xa hơn.",
+    "photos": {
+      "rear": "/images/cars/volvo-xc60-rear.jpg",
+      "interior": "/images/cars/volvo-xc60-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 13630,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-1702",
+    "specs": {
+      "Phiên bản": "T8 AWD Plug-in Hybrid",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "I4 2,0 L xăng tăng áp và mô-tơ điện",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xanh lục khói",
+      "Công suất": "455 PS / 335 kW",
+      "Mô-men": "709 Nm"
+    }
+  },
+  {
+    "id": 74,
+    "name": "Volvo XC90",
+    "price": 3290000000,
+    "image": "/images/cars/volvo-xc90-exterior.jpg",
+    "category": "Volvo",
+    "stock": 3,
+    "description": "SUV bảy chỗ dành cho gia đình cần ba hàng ghế. Hệ T8 sạc ngoài cho phép chọn chạy thuần điện khi điều kiện phù hợp.",
+    "photos": {
+      "rear": "/images/cars/volvo-xc90-rear.jpg",
+      "interior": "/images/cars/volvo-xc90-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 10940,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-1703",
+    "specs": {
+      "Phiên bản": "T8 AWD Plug-in Hybrid",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "I4 2,0 L xăng tăng áp và mô-tơ điện",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xám sáng",
+      "Công suất": "455 PS / 335 kW",
+      "Mô-men": "709 Nm"
+    }
+  },
+  {
+    "id": 75,
+    "name": "Land Rover Range Rover Sport",
+    "price": 6540000000,
+    "image": "/images/cars/land-rover-range-rover-sport-exterior.jpg",
+    "category": "Land Rover",
+    "stock": 0,
+    "description": "SUV thể thao với động cơ sáu xi-lanh thẳng hàng và dẫn động hai cầu. Thời gian tăng tốc hãng công bố được đo với chế độ Dynamic Launch.",
+    "photos": {
+      "rear": "/images/cars/land-rover-range-rover-sport-rear.jpg",
+      "interior": "/images/cars/land-rover-range-rover-sport-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 7930,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-1802",
+    "specs": {
+      "Phiên bản": "P400 · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "I6 3,0 L xăng · Mild hybrid",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Đỏ burgundy",
+      "Công suất": "400 PS / 294 kW",
+      "Mô-men": "550 Nm"
+    }
+  },
+  {
+    "id": 76,
+    "name": "Land Rover Discovery",
+    "price": 3890000000,
+    "image": "/images/cars/land-rover-discovery-exterior.jpg",
+    "category": "Land Rover",
+    "stock": 2,
+    "description": "SUV ba hàng ghế với bản P360 xăng mild hybrid. Có thể linh hoạt giữa cấu hình chở người và chở hành lý cho các chuyến đi dài.",
+    "photos": {
+      "rear": "/images/cars/land-rover-discovery-rear.jpg",
+      "interior": "/images/cars/land-rover-discovery-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 14280,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-1803",
+    "specs": {
+      "Phiên bản": "P360 · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "I6 3,0 L xăng · Mild hybrid",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xanh lục ánh kim",
+      "Công suất": "360 PS / 265 kW",
+      "Mô-men": "500 Nm"
+    }
+  },
+  {
+    "id": 77,
+    "name": "Peugeot 3008",
+    "price": 1160000000,
+    "image": "/images/cars/peugeot-3008-exterior.jpg",
+    "category": "Peugeot",
+    "stock": 1,
+    "description": "SUV năm chỗ với đuôi fastback. Hệ hybrid tự nạp khi vận hành, phù hợp cho người dùng chưa có chỗ cắm sạc tại nhà.",
+    "photos": {
+      "rear": "/images/cars/peugeot-3008-rear.jpg",
+      "interior": "/images/cars/peugeot-3008-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 10390,
+    "fuel": "Hybrid",
+    "stockCode": "VT-1902",
+    "specs": {
+      "Phiên bản": "Hybrid 145 · e-DCS6",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I3 1,2 L xăng tăng áp và mô-tơ điện",
+      "Hộp số": "Ly hợp kép e-DCS6 6 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh lam đậm",
+      "Công suất": "145 PS / 107 kW",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 78,
+    "name": "Peugeot 5008",
+    "price": 1240000000,
+    "image": "/images/cars/peugeot-5008-exterior.jpg",
+    "category": "Peugeot",
+    "stock": 4,
+    "description": "SUV bảy chỗ với hàng ghế thứ ba có thể gập để mở rộng khoang hành lý. Bản Hybrid 145 tự nạp pin khi vận hành.",
+    "photos": {
+      "rear": "/images/cars/peugeot-5008-rear.jpg",
+      "interior": "/images/cars/peugeot-5008-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 11840,
+    "fuel": "Hybrid",
+    "stockCode": "VT-1903",
+    "specs": {
+      "Phiên bản": "Hybrid 145 · e-DCS6",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I3 1,2 L xăng tăng áp và mô-tơ điện",
+      "Hộp số": "Ly hợp kép e-DCS6 6 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xám ngọc trai",
+      "Công suất": "145 PS / 107 kW",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 79,
+    "name": "MG MG4 EV",
+    "price": 805000000,
+    "image": "/images/cars/mg-4-exterior.jpg",
+    "category": "MG",
+    "stock": 5,
+    "description": "Hatchback điện năm cửa. Bản XPOWER dùng hai mô-tơ và bộ phân bổ mô-men xoắn để cải thiện độ bám khi tăng tốc.",
+    "photos": {
+      "rear": "/images/cars/mg-4-rear.jpg",
+      "interior": "/images/cars/mg-4-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 11730,
+    "fuel": "Điện",
+    "stockCode": "VT-2002",
+    "specs": {
+      "Phiên bản": "XPOWER · AWD",
+      "Dáng xe": "Hatchback",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin 64 kWh",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xanh lục mờ",
+      "Công suất": "435 PS / 320 kW",
+      "Mô-men": "600 Nm"
+    }
+  },
+  {
+    "id": 80,
+    "name": "MG HS",
+    "price": 688000000,
+    "image": "/images/cars/mg-hs-exterior.jpg",
+    "category": "MG",
+    "stock": 3,
+    "description": "SUV xăng hai hàng ghế. Bản Trophy tại Anh có camera 360° và hộp số ly hợp kép bảy cấp.",
+    "photos": {
+      "rear": "/images/cars/mg-hs-rear.jpg",
+      "interior": "/images/cars/mg-hs-interior.jpg"
+    },
+    "year": 2026,
+    "odo": 14240,
+    "fuel": "Xăng",
+    "stockCode": "VT-2003",
+    "specs": {
+      "Phiên bản": "Trophy · 1.5T DCT",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 1,5 L xăng tăng áp",
+      "Hộp số": "Ly hợp kép DCT 7 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Đỏ ruby",
+      "Công suất": "169 PS / 125 kW",
+      "Mô-men": "275 Nm"
+    }
+  },
+  {
+    "id": 81,
+    "name": "VinFast VF 7",
+    "price": 859000000,
+    "image": "/images/cars/vinfast-vf-7-exterior.jpg",
+    "category": "VinFast",
+    "stock": 0,
+    "description": "SUV điện với tùy chọn dẫn động hai cầu của bản Plus tại Việt Nam. Cấu hình này có hai mô-tơ và pin 75,6 kWh khả dụng.",
+    "photos": {
+      "rear": "/images/cars/vinfast-vf-7-rear.jpg",
+      "interior": "/images/cars/vinfast-vf-7-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 7840,
+    "fuel": "Điện",
+    "stockCode": "VT-2103",
+    "specs": {
+      "Phiên bản": "Plus · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin 75,6 kWh khả dụng",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu toàn thời gian",
+      "Màu minh họa": "Xám chì",
+      "Công suất": "260 kW",
+      "Mô-men": "500 Nm"
+    }
+  },
+  {
+    "id": 82,
+    "name": "BYD ATTO 3",
+    "price": 805000000,
+    "image": "/images/cars/byd-atto-3-exterior.jpg",
+    "category": "BYD",
+    "stock": 2,
+    "description": "SUV điện năm chỗ với pin Blade LFP 60,48 kWh. Bản Premium tại Việt Nam có camera 360° để quan sát khi đỗ xe.",
+    "photos": {
+      "rear": "/images/cars/byd-atto-3-rear.jpg",
+      "interior": "/images/cars/byd-atto-3-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 11540,
+    "fuel": "Điện",
+    "stockCode": "VT-2202",
+    "specs": {
+      "Phiên bản": "Premium · 60,48 kWh",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Mô-tơ điện đồng bộ, pin Blade 60,48 kWh",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh lam nhạt",
+      "Công suất": "150 kW",
+      "Mô-men": "310 Nm"
+    }
+  },
+  {
+    "id": 83,
+    "name": "BYD DOLPHIN",
+    "price": 595000000,
+    "image": "/images/cars/byd-dolphin-exterior.jpg",
+    "category": "BYD",
+    "stock": 1,
+    "description": "Hatchback điện cỡ nhỏ nhập khẩu Thái Lan cho thị trường Việt Nam. Hàng ghế sau gập 60/40 để chừa chỗ cho đồ dài.",
+    "photos": {
+      "rear": "/images/cars/byd-dolphin-rear.jpg",
+      "interior": "/images/cars/byd-dolphin-interior.jpg"
+    },
+    "year": 2026,
+    "odo": 14230,
+    "fuel": "Điện",
+    "stockCode": "VT-2203",
+    "specs": {
+      "Phiên bản": "50,25 kWh · FWD",
+      "Dáng xe": "Hatchback",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Mô-tơ điện đồng bộ, pin Blade 50,25 kWh",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Hồng nhạt nóc trắng",
+      "Công suất": "70 kW",
+      "Mô-men": "180 Nm"
+    }
+  },
+  {
+    "id": 84,
+    "name": "Tesla Model Y",
+    "price": 1870000000,
+    "image": "/images/cars/tesla-model-y-exterior.jpg",
+    "category": "Tesla",
+    "stock": 4,
+    "description": "SUV điện bản nâng cấp với khoang hành lý trước và sau. Bản Premium Long Range dùng hai mô-tơ, theo cấu hình hãng công bố tại châu Âu.",
+    "photos": {
+      "rear": "/images/cars/tesla-model-y-rear.jpg",
+      "interior": "/images/cars/tesla-model-y-interior.jpg"
+    },
+    "year": 2026,
+    "odo": 8260,
+    "fuel": "Điện",
+    "stockCode": "VT-2302",
+    "specs": {
+      "Phiên bản": "Premium Long Range · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện",
+      "Hộp số": "Tự động 1 cấp",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Đỏ mica",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 85,
+    "name": "Tesla Model S",
+    "price": 3160000000,
+    "image": "/images/cars/tesla-model-s-exterior.jpg",
+    "category": "Tesla",
+    "stock": 5,
+    "description": "Sedan điện hiệu năng cao với ba mô-tơ và phân bổ mô-men xoắn chủ động. Thông số tăng tốc 0–100 km/h theo phép đo hãng công bố tại Canada.",
+    "photos": {
+      "rear": "/images/cars/tesla-model-s-rear.jpg",
+      "interior": "/images/cars/tesla-model-s-interior.jpg"
+    },
+    "year": 2026,
+    "odo": 9390,
+    "fuel": "Điện",
+    "stockCode": "VT-2303",
+    "specs": {
+      "Phiên bản": "Plaid · Tri Motor",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Ba mô-tơ điện",
+      "Hộp số": "Tự động 1 cấp",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xám đậm",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 86,
+    "name": "Jeep Grand Cherokee",
+    "price": 5990000000,
+    "image": "/images/cars/jeep-grand-cherokee-exterior.jpg",
+    "category": "Jeep",
+    "stock": 3,
+    "description": "SUV plug-in hybrid bản Trailhawk với hộp phân phối hai cấp và lốp địa hình. Chế độ chạy điện hữu ích cho các chuyến đi ngắn khi pin đủ.",
+    "photos": {
+      "rear": "/images/cars/jeep-grand-cherokee-rear.jpg",
+      "interior": "/images/cars/jeep-grand-cherokee-interior.jpg"
+    },
+    "year": 2023,
+    "odo": 9370,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2402",
+    "specs": {
+      "Phiên bản": "Trailhawk 4xe",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "I4 2,0 L xăng tăng áp và hai mô-tơ điện",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu (4WD)",
+      "Màu minh họa": "Xám ánh kim",
+      "Công suất": "280 kW",
+      "Mô-men": "637 Nm"
+    }
+  },
+  {
+    "id": 87,
+    "name": "Jeep Gladiator",
+    "price": 3380000000,
+    "image": "/images/cars/jeep-gladiator-exterior.jpg",
+    "category": "Jeep",
+    "stock": 0,
+    "description": "Bán tải cabin kép với thùng hàng riêng. Bản Rubicon có hộp phân phối Rock-Trac và dải số chậm dành cho đường địa hình.",
+    "photos": {
+      "rear": "/images/cars/jeep-gladiator-rear.jpg",
+      "interior": "/images/cars/jeep-gladiator-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 13460,
+    "fuel": "Xăng",
+    "stockCode": "VT-2403",
+    "specs": {
+      "Phiên bản": "Rubicon · 3.6 V6",
+      "Dáng xe": "Bán tải",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V6 3,6 L Pentastar",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu (Rock-Trac 4WD)",
+      "Màu minh họa": "Xanh lục quân đội",
+      "Công suất": "209 kW",
+      "Mô-men": "353 Nm"
+    }
+  },
+  {
+    "id": 88,
+    "name": "Ferrari Roma",
+    "price": 14860000000,
+    "image": "/images/cars/ferrari-roma-exterior.jpg",
+    "category": "Ferrari",
+    "stock": 2,
+    "description": "Roma đặt động cơ V8 sau trục bánh trước và dùng hộp số ly hợp kép cùng dòng với SF90 Stradale. Dáng coupé 2+ với ca-pô dài phù hợp với vai trò một chiếc grand tourer.",
+    "photos": {
+      "rear": "/images/cars/ferrari-roma-rear.jpg",
+      "interior": "/images/cars/ferrari-roma-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 7940,
+    "fuel": "Xăng",
+    "stockCode": "VT-2502",
+    "specs": {
+      "Phiên bản": "Coupé 2+ · V8",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 3,9 L tăng áp kép",
+      "Hộp số": "Ly hợp kép 8 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Bạc xám xanh",
+      "Công suất": "620 PS / 456 kW",
+      "Mô-men": "760 Nm"
+    }
+  },
+  {
+    "id": 89,
+    "name": "Ferrari Purosangue",
+    "price": 31800000000,
+    "image": "/images/cars/ferrari-purosangue-exterior.jpg",
+    "category": "Ferrari",
+    "stock": 1,
+    "description": "Purosangue có bốn ghế riêng và cửa sau bản lề ngược. Động cơ V12 hút khí tự nhiên kết hợp hệ treo chủ động để kiểm soát chuyển động thân xe.",
+    "photos": {
+      "rear": "/images/cars/ferrari-purosangue-rear.jpg",
+      "interior": "/images/cars/ferrari-purosangue-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 4230,
+    "fuel": "Xăng",
+    "stockCode": "VT-2503",
+    "specs": {
+      "Phiên bản": "V12 · 4RM-S evo",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V12 6,5 L hút khí tự nhiên",
+      "Hộp số": "F1 ly hợp kép 8 cấp",
+      "Dẫn động": "Hai cầu 4RM-S evo",
+      "Màu minh họa": "Đỏ rượu",
+      "Công suất": "725 PS",
+      "Mô-men": "716 Nm"
+    }
+  },
+  {
+    "id": 90,
+    "name": "Lamborghini Urus SE",
+    "price": 20690000000,
+    "image": "/images/cars/lamborghini-urus-se-exterior.jpg",
+    "category": "Lamborghini",
+    "stock": 4,
+    "description": "Bản SE dùng mô-tơ điện tích hợp trước hộp số và ly hợp điều khiển điện tử để phân bổ lực kéo giữa hai cầu. Công suất và mô-men là số liệu kết hợp của hệ truyền động.",
+    "photos": {
+      "rear": "/images/cars/lamborghini-urus-se-rear.jpg",
+      "interior": "/images/cars/lamborghini-urus-se-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 5380,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2602",
+    "specs": {
+      "Phiên bản": "V8 · Plug-in Hybrid",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "V8 4,0 L tăng áp kép + mô-tơ điện",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu biến thiên",
+      "Màu minh họa": "Vàng mật ong",
+      "Công suất": "800 PS / 588 kW",
+      "Mô-men": "950 Nm"
+    }
+  },
+  {
+    "id": 91,
+    "name": "Lamborghini Temerario",
+    "price": 22150000000,
+    "image": "/images/cars/lamborghini-temerario-exterior.jpg",
+    "category": "Lamborghini",
+    "stock": 5,
+    "description": "Động cơ V8 có thể đạt 10.000 vòng/phút. Hai mô-tơ điện ở cầu trước hỗ trợ phân bổ lực kéo theo từng bánh, còn mô-tơ thứ ba phối hợp với động cơ xăng.",
+    "photos": {
+      "rear": "/images/cars/lamborghini-temerario-rear.jpg",
+      "interior": "/images/cars/lamborghini-temerario-interior.jpg"
+    },
+    "year": 2026,
+    "odo": 1820,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2603",
+    "specs": {
+      "Phiên bản": "Coupé · HPEV",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "V8 4,0 L tăng áp kép + ba mô-tơ điện",
+      "Hộp số": "Ly hợp kép 8 cấp",
+      "Dẫn động": "Hai cầu điện hóa",
+      "Màu minh họa": "Xanh ngọc lam",
+      "Công suất": "920 PS / 676.7 kW",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 92,
+    "name": "McLaren Artura",
+    "price": 14250000000,
+    "image": "/images/cars/mclaren-artura-exterior.jpg",
+    "category": "McLaren",
+    "stock": 3,
+    "description": "Artura Coupé bản nâng cấp dùng khung carbon MCLA và động cơ V6 đặt giữa. Mô-tơ điện vừa hỗ trợ tăng tốc, vừa đảm nhiệm chuyển động lùi.",
+    "photos": {
+      "rear": "/images/cars/mclaren-artura-rear.jpg",
+      "interior": "/images/cars/mclaren-artura-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 4890,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2702",
+    "specs": {
+      "Phiên bản": "Coupé · Bản nâng cấp 700 PS",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "V6 3,0 L tăng áp kép + mô-tơ điện",
+      "Hộp số": "SSG 8 cấp · lùi bằng điện",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Cam quýt ánh kim",
+      "Công suất": "700 PS / 515 kW",
+      "Mô-men": "720 Nm"
+    }
+  },
+  {
+    "id": 93,
+    "name": "McLaren GTS",
+    "price": 11790000000,
+    "image": "/images/cars/mclaren-gts-exterior.jpg",
+    "category": "McLaren",
+    "stock": 0,
+    "description": "GTS dùng khung liền khối carbon MonoCell II-T và giảm chấn thích ứng với các chế độ Comfort, Sport và Track. Khoang hành lý được bố trí cả trước và sau cabin.",
+    "photos": {
+      "rear": "/images/cars/mclaren-gts-rear.jpg",
+      "interior": "/images/cars/mclaren-gts-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 6710,
+    "fuel": "Xăng",
+    "stockCode": "VT-2703",
+    "specs": {
+      "Phiên bản": "Grand Tourer · V8",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 4,0 L tăng áp kép",
+      "Hộp số": "SSG 7 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Bạc ánh xanh",
+      "Công suất": "635 PS",
+      "Mô-men": "630 Nm"
+    }
+  },
+  {
+    "id": 94,
+    "name": "Aston Martin Vantage",
+    "price": 13490000000,
+    "image": "/images/cars/aston-martin-vantage-exterior.jpg",
+    "category": "Aston Martin",
+    "stock": 2,
+    "description": "Vantage đời 2025 có hai ghế, động cơ đặt trước và bộ vi sai điện tử ở cầu sau. Cách bố trí hộp số ở cầu sau giúp cân bằng trọng lượng giữa hai trục.",
+    "photos": {
+      "rear": "/images/cars/aston-martin-vantage-rear.jpg",
+      "interior": "/images/cars/aston-martin-vantage-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 6320,
+    "fuel": "Xăng",
+    "stockCode": "VT-2802",
+    "specs": {
+      "Phiên bản": "Coupé · V8",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 4,0 L tăng áp kép",
+      "Hộp số": "ZF tự động 8 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Xanh đua ánh kim",
+      "Công suất": "665 PS",
+      "Mô-men": "800 Nm"
+    }
+  },
+  {
+    "id": 95,
+    "name": "Aston Martin DBX707",
+    "price": 21750000000,
+    "image": "/images/cars/aston-martin-dbx707-exterior.jpg",
+    "category": "Aston Martin",
+    "stock": 1,
+    "description": "DBX707 đời mới có bảng táp-lô được thiết kế lại và hệ thông tin giải trí của Aston Martin. Hệ dẫn động có thể đưa toàn bộ mô-men về cầu sau khi điều kiện vận hành phù hợp.",
+    "photos": {
+      "rear": "/images/cars/aston-martin-dbx707-rear.jpg",
+      "interior": "/images/cars/aston-martin-dbx707-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 7050,
+    "fuel": "Xăng",
+    "stockCode": "VT-2803",
+    "specs": {
+      "Phiên bản": "V8 · Nội thất cập nhật",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 4,0 L tăng áp kép",
+      "Hộp số": "Tự động 9 cấp · ly hợp ướt",
+      "Dẫn động": "Hai cầu chủ động",
+      "Màu minh họa": "Đồng ánh kim",
+      "Công suất": "707 PS / 520 kW",
+      "Mô-men": "900 Nm"
+    }
+  },
+  {
+    "id": 96,
+    "name": "Bentley Bentayga EWB",
+    "price": 18190000000,
+    "image": "/images/cars/bentley-bentayga-exterior.jpg",
+    "category": "Bentley",
+    "stock": 4,
+    "description": "Bản EWB Azure kéo dài chiều dài cơ sở để tăng không gian hàng ghế sau. Hệ thống đánh lái cả hai cầu giúp xe xoay xở dễ hơn ở tốc độ thấp.",
+    "photos": {
+      "rear": "/images/cars/bentley-bentayga-rear.jpg",
+      "interior": "/images/cars/bentley-bentayga-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 6850,
+    "fuel": "Xăng",
+    "stockCode": "VT-2902",
+    "specs": {
+      "Phiên bản": "Azure · V8",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 4,0 L tăng áp kép",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu toàn thời gian",
+      "Màu minh họa": "Xanh lam đậm",
+      "Công suất": "550 PS / 404 kW",
+      "Mô-men": "770 Nm"
+    }
+  },
+  {
+    "id": 97,
+    "name": "Bentley Flying Spur Speed",
+    "price": 20350000000,
+    "image": "/images/cars/bentley-flying-spur-exterior.jpg",
+    "category": "Bentley",
+    "stock": 5,
+    "description": "Flying Spur Speed kết hợp hệ truyền động plug-in hybrid với đánh lái bốn bánh và công nghệ chống nghiêng Bentley Dynamic Ride. Số liệu công suất và mô-men là mức kết hợp của hệ thống.",
+    "photos": {
+      "rear": "/images/cars/bentley-flying-spur-rear.jpg",
+      "interior": "/images/cars/bentley-flying-spur-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 5830,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2903",
+    "specs": {
+      "Phiên bản": "Ultra Performance Hybrid",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "V8 4,0 L tăng áp kép + mô-tơ điện",
+      "Hộp số": "Ly hợp kép 8 cấp",
+      "Dẫn động": "Hai cầu chủ động",
+      "Màu minh họa": "Xám khói",
+      "Công suất": "782 PS / 575 kW",
+      "Mô-men": "1000 Nm"
+    }
+  },
+  {
+    "id": 98,
+    "name": "Rolls-Royce Ghost",
+    "price": 36790000000,
+    "image": "/images/cars/rolls-royce-ghost-exterior.jpg",
+    "category": "Rolls-Royce",
+    "stock": 3,
+    "description": "Ghost Series II giữ hệ treo Planar và dùng camera đọc mặt đường để chuẩn bị cho các thay đổi phía trước. Bảng điều khiển cập nhật tích hợp phần mềm SPIRIT.",
+    "photos": {
+      "rear": "/images/cars/rolls-royce-ghost-rear.jpg",
+      "interior": "/images/cars/rolls-royce-ghost-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 5110,
+    "fuel": "Xăng",
+    "stockCode": "VT-3002",
+    "specs": {
+      "Phiên bản": "Series II · V12",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V12 6,75 L tăng áp kép",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu (AWD)",
+      "Màu minh họa": "Bạc ngọc trai",
+      "Công suất": "571 PS / 420 kW",
+      "Mô-men": "850 Nm"
+    }
+  },
+  {
+    "id": 99,
+    "name": "Rolls-Royce Cullinan",
+    "price": 42590000000,
+    "image": "/images/cars/rolls-royce-cullinan-exterior.jpg",
+    "category": "Rolls-Royce",
+    "stock": 0,
+    "description": "Cullinan Series II nhận diện bằng dải đèn ban ngày kéo dọc và lưới tản nhiệt Pantheon phát sáng. Cabin có mặt kính trải ngang táp-lô và giao diện SPIRIT.",
+    "photos": {
+      "rear": "/images/cars/rolls-royce-cullinan-rear.jpg",
+      "interior": "/images/cars/rolls-royce-cullinan-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 4390,
+    "fuel": "Xăng",
+    "stockCode": "VT-3003",
+    "specs": {
+      "Phiên bản": "Series II · V12",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V12 6,75 L tăng áp kép",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu (AWD)",
+      "Màu minh họa": "Xanh lục tối",
+      "Công suất": "571 PS / 420 kW",
+      "Mô-men": "850 Nm"
+    }
+  },
+  {
+    "id": 100,
+    "name": "Chevrolet Tahoe",
+    "price": 3380000000,
+    "image": "/images/cars/chevrolet-tahoe-exterior.jpg",
+    "category": "Chevrolet",
+    "stock": 2,
+    "description": "Tahoe Z71 dùng cản trước tạo góc tới lớn hơn và khung gầm phù hợp đường xấu. Cấu hình minh họa ghép động cơ EcoTec3 5,3 L với hộp số tự động 10 cấp.",
+    "photos": {
+      "rear": "/images/cars/chevrolet-tahoe-rear.jpg",
+      "interior": "/images/cars/chevrolet-tahoe-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 8740,
+    "fuel": "Xăng",
+    "stockCode": "VT-3102",
+    "specs": {
+      "Phiên bản": "Z71 · 5,3 L EcoTec3",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 5,3 L EcoTec3 hút khí tự nhiên",
+      "Hộp số": "Hydra-Matic tự động 10 cấp",
+      "Dẫn động": "Hai cầu (4x4)",
+      "Màu minh họa": "Đỏ ánh đồng",
+      "Công suất": "265 kW",
+      "Mô-men": "519 Nm"
+    }
+  },
+  {
+    "id": 101,
+    "name": "Chevrolet Silverado 1500",
+    "price": 3170000000,
+    "image": "/images/cars/chevrolet-silverado-exterior.jpg",
+    "category": "Chevrolet",
+    "stock": 1,
+    "description": "Silverado ZR2 có giảm chấn Multimatic DSSV và khóa vi sai điện tử ở cả hai cầu. Cấu hình này dùng động cơ xăng 6,2 L tùy chọn.",
+    "photos": {
+      "rear": "/images/cars/chevrolet-silverado-rear.jpg",
+      "interior": "/images/cars/chevrolet-silverado-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 11090,
+    "fuel": "Xăng",
+    "stockCode": "VT-3103",
+    "specs": {
+      "Phiên bản": "ZR2 · 6,2 L EcoTec3",
+      "Dáng xe": "Bán tải",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 6,2 L EcoTec3 hút khí tự nhiên",
+      "Hộp số": "Tự động 10 cấp",
+      "Dẫn động": "Hai cầu (4x4)",
+      "Màu minh họa": "Xám thép",
+      "Công suất": "",
+      "Mô-men": "624 Nm"
+    }
+  },
+  {
+    "id": 102,
+    "name": "MINI Countryman S ALL4",
+    "price": 2120000000,
+    "image": "/images/cars/mini-countryman-exterior.jpg",
+    "category": "MINI",
+    "stock": 4,
+    "description": "Bản châu Âu dùng mô-tơ 48 V tích hợp vào hộp số để hỗ trợ động cơ xăng ở tốc độ thấp. Hệ ALL4 phân bổ lực kéo giữa hai cầu theo độ bám.",
+    "photos": {
+      "rear": "/images/cars/mini-countryman-rear.jpg",
+      "interior": "/images/cars/mini-countryman-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 10250,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-3202",
+    "specs": {
+      "Phiên bản": "U25 · Mild Hybrid 48 V",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "4 xi-lanh 2,0 L tăng áp · hỗ trợ 48 V",
+      "Hộp số": "Steptronic 7 cấp",
+      "Dẫn động": "Hai cầu ALL4",
+      "Màu minh họa": "Xanh lục nóc đen",
+      "Công suất": "218 PS / 160 kW",
+      "Mô-men": "360 Nm"
+    }
+  },
+  {
+    "id": 103,
+    "name": "MINI Aceman SE",
+    "price": 1710000000,
+    "image": "/images/cars/mini-aceman-exterior.jpg",
+    "category": "MINI",
+    "stock": 5,
+    "description": "Aceman SE là crossover điện nhỏ với màn hình trung tâm tròn và năm cửa. Bản SE có bộ pin dung lượng tổng 54,2 kWh.",
+    "photos": {
+      "rear": "/images/cars/mini-aceman-rear.jpg",
+      "interior": "/images/cars/mini-aceman-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 7260,
+    "fuel": "Điện",
+    "stockCode": "VT-3203",
+    "specs": {
+      "Phiên bản": "Điện · Pin 54,2 kWh",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Một mô-tơ điện · pin 54,2 kWh (tổng)",
+      "Hộp số": "Bộ giảm tốc một cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh petrol nóc trắng",
+      "Công suất": "218 PS / 160 kW",
+      "Mô-men": "330 Nm"
+    }
+  },
+  {
+    "id": 104,
+    "name": "Maserati Grecale Trofeo",
+    "price": 4980000000,
+    "image": "/images/cars/maserati-grecale-exterior.jpg",
+    "category": "Maserati",
+    "stock": 3,
+    "description": "Bản Trofeo đưa động cơ V6 Nettuno lên chiếc Grecale và có thêm chế độ lái Corsa. Trục truyền động carbon giúp giảm khối lượng của cụm truyền lực.",
+    "photos": {
+      "rear": "/images/cars/maserati-grecale-rear.jpg",
+      "interior": "/images/cars/maserati-grecale-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 8210,
+    "fuel": "Xăng",
+    "stockCode": "VT-3302",
+    "specs": {
+      "Phiên bản": "Nettuno · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V6 3,0 L Nettuno tăng áp kép",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu (AWD)",
+      "Màu minh họa": "Xám ánh kim",
+      "Công suất": "530 PS",
+      "Mô-men": "620 Nm"
+    }
+  },
+  {
+    "id": 105,
+    "name": "Maserati GranTurismo Trofeo",
+    "price": 9490000000,
+    "image": "/images/cars/maserati-granturismo-exterior.jpg",
+    "category": "Maserati",
+    "stock": 0,
+    "description": "GranTurismo Trofeo là coupé bốn chỗ cho hành trình dài. Bản Trofeo tăng công suất động cơ Nettuno lên 550 PS và truyền lực qua hệ dẫn động hai cầu.",
+    "photos": {
+      "rear": "/images/cars/maserati-granturismo-rear.jpg",
+      "interior": "/images/cars/maserati-granturismo-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 6910,
+    "fuel": "Xăng",
+    "stockCode": "VT-3303",
+    "specs": {
+      "Phiên bản": "Coupé · Nettuno",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V6 3,0 L Nettuno tăng áp kép",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu (AWD)",
+      "Màu minh họa": "Xanh lam đậm",
+      "Công suất": "550 PS / 404 kW",
+      "Mô-men": "650 Nm"
+    }
+  },
+  {
+    "id": 106,
+    "name": "BMW X5 M Competition",
+    "price": 7200000000,
+    "image": "/images/cars/bmw-x5-m-exterior.jpg",
+    "category": "BMW",
+    "stock": 2,
+    "description": "SUV hiệu năng cao với động cơ V8 4,4 L, hệ điện hỗ trợ 48 V và dẫn động M xDrive. Thiết kế nâng cấp dùng cụm đèn trước mảnh hơn và màn hình cong trong cabin.",
+    "photos": {
+      "rear": "/images/cars/bmw-x5-m-rear.jpg",
+      "interior": "/images/cars/bmw-x5-m-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 20210,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-0104",
+    "specs": {
+      "Phiên bản": "G05 · 48 V",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "V8 4,4 L tăng áp kép · Mild hybrid 48 V",
+      "Hộp số": "M Steptronic 8 cấp",
+      "Dẫn động": "M xDrive · Hai cầu",
+      "Màu minh họa": "Xám graphite",
+      "Công suất": "625 PS / 460 kW",
+      "Mô-men": "750 Nm"
+    }
+  },
+  {
+    "id": 107,
+    "name": "BMW M340i xDrive",
+    "price": 3140000000,
+    "image": "/images/cars/bmw-m340i-exterior.jpg",
+    "category": "BMW",
+    "stock": 1,
+    "description": "Bản sedan M Performance kết hợp động cơ sáu xi-lanh thẳng hàng, hệ điện hỗ trợ 48 V và dẫn động xDrive.",
+    "photos": {
+      "rear": "/images/cars/bmw-m340i-rear.jpg",
+      "interior": "/images/cars/bmw-m340i-interior.jpg"
+    },
+    "year": 2023,
+    "odo": 28010,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-0105",
+    "specs": {
+      "Phiên bản": "G20 LCI · Sedan",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "I6 3,0 L TwinScroll · Mild hybrid 48 V",
+      "Hộp số": "Steptronic 8 cấp",
+      "Dẫn động": "xDrive · Hai cầu",
+      "Màu minh họa": "Xanh dương ánh kim",
+      "Công suất": "374 PS / 275 kW",
+      "Mô-men": "500 Nm"
+    }
+  },
+  {
+    "id": 108,
+    "name": "BMW M4 Competition",
+    "price": 5050000000,
+    "image": "/images/cars/bmw-m4-silver-exterior.jpg",
+    "category": "BMW",
+    "stock": 4,
+    "description": "Coupé hai cửa với động cơ sáu xi-lanh thẳng hàng và hệ dẫn động M xDrive. Hộp số M Steptronic tám cấp kết hợp khả năng tăng tốc 0–100 km/h trong 3,5 giây.",
+    "photos": {
+      "rear": "/images/cars/bmw-m4-silver-rear.jpg",
+      "interior": "/images/cars/bmw-m4-silver-interior.jpg"
+    },
+    "year": 2022,
+    "odo": 25420,
+    "fuel": "Xăng",
+    "stockCode": "VT-0106",
+    "specs": {
+      "Phiên bản": "Coupé · M xDrive",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I6 3,0 L tăng áp kép",
+      "Hộp số": "M Steptronic 8 cấp",
+      "Dẫn động": "M xDrive · Hai cầu",
+      "Màu minh họa": "Bạc ánh kim",
+      "Công suất": "510 PS / 375 kW",
+      "Mô-men": "650 Nm"
+    }
+  },
+  {
+    "id": 109,
+    "name": "Porsche Taycan Turbo S",
+    "price": 6310000000,
+    "image": "/images/cars/porsche-taycan-turbo-s-exterior.jpg",
+    "category": "Porsche",
+    "stock": 5,
+    "description": "Sedan điện với kiến trúc 800 V và hộp số hai cấp ở cầu sau. Công suất, mô-men và thời gian tăng tốc hiển thị áp dụng khi kích hoạt Launch Control.",
+    "photos": {
+      "rear": "/images/cars/porsche-taycan-turbo-s-rear.jpg",
+      "interior": "/images/cars/porsche-taycan-turbo-s-interior.jpg"
+    },
+    "year": 2021,
+    "odo": 31470,
+    "fuel": "Điện",
+    "stockCode": "VT-0204",
+    "specs": {
+      "Phiên bản": "Performance Battery Plus",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin 93,4 kWh",
+      "Hộp số": "Một cấp trước, hai cấp sau",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xám băng",
+      "Công suất": "761 PS / 560 kW",
+      "Mô-men": "1050 Nm"
+    }
+  },
+  {
+    "id": 110,
+    "name": "Porsche Macan 4 Electric",
+    "price": 3540000000,
+    "image": "/images/cars/porsche-macan-4-exterior.jpg",
+    "category": "Porsche",
+    "stock": 3,
+    "description": "Kiến trúc điện 800 V hỗ trợ sạc nhanh DC. Công suất, mô-men và thời gian tăng tốc hiển thị khi dùng Launch Control.",
+    "photos": {
+      "rear": "/images/cars/porsche-macan-4-rear.jpg",
+      "interior": "/images/cars/porsche-macan-4-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 13760,
+    "fuel": "Điện",
+    "stockCode": "VT-0205",
+    "specs": {
+      "Phiên bản": "100 kWh · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện · Pin 100 kWh tổng",
+      "Hộp số": "Bộ giảm tốc một cấp mỗi cầu",
+      "Dẫn động": "Hai cầu · ePTM",
+      "Màu minh họa": "Xanh băng",
+      "Công suất": "408 PS / 300 kW",
+      "Mô-men": "650 Nm"
+    }
+  },
+  {
+    "id": 111,
+    "name": "Porsche 911 GT3",
+    "price": 15000000000,
+    "image": "/images/cars/porsche-911-gt3-exterior.jpg",
+    "category": "Porsche",
+    "stock": 0,
+    "description": "Động cơ boxer hút khí tự nhiên đạt 9.000 vòng/phút. Bản PDK đưa sức mạnh tới cầu sau, kết hợp cánh gió kiểu cổ thiên nga đặc trưng của 992 GT3.",
+    "photos": {
+      "rear": "/images/cars/porsche-911-gt3-rear.jpg",
+      "interior": "/images/cars/porsche-911-gt3-interior.jpg"
+    },
+    "year": 2022,
+    "odo": 12890,
+    "fuel": "Xăng",
+    "stockCode": "VT-0206",
+    "specs": {
+      "Phiên bản": "992 · PDK",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "Boxer 6 xi-lanh 4,0 L hút khí tự nhiên",
+      "Hộp số": "PDK 7 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Xanh ô liu ánh kim",
+      "Công suất": "510 PS / 375 kW",
+      "Mô-men": "470 Nm"
+    }
+  },
+  {
+    "id": 112,
+    "name": "Mercedes-AMG C 63 S E PERFORMANCE",
+    "price": 5170000000,
+    "image": "/images/cars/amg-c-63-exterior.jpg",
+    "category": "Mercedes-AMG",
+    "stock": 2,
+    "description": "Sedan hybrid sạc ngoài với động cơ tăng áp phía trước và mô-tơ điện cầu sau. Công suất và mô-men hiển thị là giá trị kết hợp của hệ truyền động.",
+    "photos": {
+      "rear": "/images/cars/amg-c-63-rear.jpg",
+      "interior": "/images/cars/amg-c-63-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 10610,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-0304",
+    "specs": {
+      "Phiên bản": "W206 · Sedan",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "I4 2,0 L tăng áp + mô-tơ điện cầu sau",
+      "Hộp số": "AMG SPEEDSHIFT MCT 9G",
+      "Dẫn động": "AMG Performance 4MATIC+",
+      "Màu minh họa": "Bạc ánh ngọc trai",
+      "Công suất": "680 PS / 500 kW",
+      "Mô-men": "1020 Nm"
+    }
+  },
+  {
+    "id": 113,
+    "name": "Mercedes-AMG G 63",
+    "price": 10170000000,
+    "image": "/images/cars/amg-g-63-exterior.jpg",
+    "category": "Mercedes-AMG",
+    "stock": 1,
+    "description": "Khung rời, ba khóa vi sai và dải số chậm hỗ trợ di chuyển trên địa hình khó. Máy phát kiêm bộ đề hỗ trợ động cơ V8.",
+    "photos": {
+      "rear": "/images/cars/amg-g-63-rear.jpg",
+      "interior": "/images/cars/amg-g-63-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 10860,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-0305",
+    "specs": {
+      "Phiên bản": "AMG · 48 V",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "V8 4,0 L tăng áp kép · Mild hybrid 48 V",
+      "Hộp số": "AMG SPEEDSHIFT TCT 9G",
+      "Dẫn động": "Hai cầu · Ba khóa vi sai",
+      "Màu minh họa": "Xanh lục đậm",
+      "Công suất": "585 PS / 430 kW",
+      "Mô-men": "850 Nm"
+    }
+  },
+  {
+    "id": 114,
+    "name": "Mercedes-AMG GT 63 4MATIC+",
+    "price": 12370000000,
+    "image": "/images/cars/amg-gt-63-exterior.jpg",
+    "category": "Mercedes-AMG",
+    "stock": 4,
+    "description": "GT Coupé thế hệ thứ hai kết hợp V8 biturbo, dẫn động hai cầu biến thiên và đánh lái bánh sau. Bản GT 63 đạt 100 km/h từ trạng thái đứng yên trong 3,2 giây.",
+    "photos": {
+      "rear": "/images/cars/amg-gt-63-rear.jpg",
+      "interior": "/images/cars/amg-gt-63-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 6840,
+    "fuel": "Xăng",
+    "stockCode": "VT-0306",
+    "specs": {
+      "Phiên bản": "C192 · Coupé",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 4,0 L biturbo",
+      "Hộp số": "AMG SPEEDSHIFT MCT 9G",
+      "Dẫn động": "AMG Performance 4MATIC+",
+      "Màu minh họa": "Vàng hổ phách satin",
+      "Công suất": "585 PS / 430 kW",
+      "Mô-men": "800 Nm"
+    }
+  },
+  {
+    "id": 115,
+    "name": "Audi RS 6 Avant performance",
+    "price": 5440000000,
+    "image": "/images/cars/audi-rs-6-exterior.jpg",
+    "category": "Audi",
+    "stock": 5,
+    "description": "Bản performance kết hợp thân wagon với hệ quattro toàn thời gian. Vi sai trung tâm tự khóa phân phối lực kéo giữa hai cầu.",
+    "photos": {
+      "rear": "/images/cars/audi-rs-6-rear.jpg",
+      "interior": "/images/cars/audi-rs-6-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 14690,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-0404",
+    "specs": {
+      "Phiên bản": "C8 · 4.0 TFSI",
+      "Dáng xe": "Wagon",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "V8 4,0 L tăng áp kép · Mild hybrid 48 V",
+      "Hộp số": "Tiptronic 8 cấp",
+      "Dẫn động": "Quattro · Hai cầu toàn thời gian",
+      "Màu minh họa": "Xanh xám ánh kim",
+      "Công suất": "630 PS / 463 kW",
+      "Mô-men": "850 Nm"
+    }
+  },
+  {
+    "id": 116,
+    "name": "Audi Q7 55 TFSI",
+    "price": 2950000000,
+    "image": "/images/cars/audi-q7-exterior.jpg",
+    "category": "Audi",
+    "stock": 3,
+    "description": "Cấu hình bảy chỗ dành cho thị trường Đức. Có thể gập các hàng ghế sau để mở rộng khoang hành lý.",
+    "photos": {
+      "rear": "/images/cars/audi-q7-rear.jpg",
+      "interior": "/images/cars/audi-q7-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 19850,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-0405",
+    "specs": {
+      "Phiên bản": "Quattro · 7 chỗ",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "V6 3,0 L TFSI · Mild hybrid 48 V",
+      "Hộp số": "Tiptronic 8 cấp",
+      "Dẫn động": "Quattro · Hai cầu toàn thời gian",
+      "Màu minh họa": "Bạc kim loại",
+      "Công suất": "340 PS / 250 kW",
+      "Mô-men": "500 Nm"
+    }
+  },
+  {
+    "id": 117,
+    "name": "Audi RS 5 Sportback",
+    "price": 4350000000,
+    "image": "/images/cars/audi-rs-5-exterior.jpg",
+    "category": "Audi",
+    "stock": 0,
+    "description": "Sportback năm cửa dùng động cơ V6 2,9 L tăng áp kép, hộp số tiptronic và hệ dẫn động quattro toàn thời gian.",
+    "photos": {
+      "rear": "/images/cars/audi-rs-5-rear.jpg",
+      "interior": "/images/cars/audi-rs-5-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 24250,
+    "fuel": "Xăng",
+    "stockCode": "VT-0406",
+    "specs": {
+      "Phiên bản": "B9.5 · Sportback",
+      "Dáng xe": "Sportback",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V6 2,9 L TFSI tăng áp kép",
+      "Hộp số": "Tiptronic 8 cấp",
+      "Dẫn động": "Quattro · Hai cầu",
+      "Màu minh họa": "Xám Daytona ánh kim",
+      "Công suất": "450 PS / 331 kW",
+      "Mô-men": "600 Nm"
+    }
+  },
+  {
+    "id": 118,
+    "name": "Ford Ranger Raptor",
+    "price": 1190000000,
+    "image": "/images/cars/ford-ranger-raptor-exterior.jpg",
+    "category": "Ford",
+    "stock": 2,
+    "description": "Bán tải cabin kép bản hiệu năng địa hình. Cấu hình demo dùng động cơ diesel 2,0 L từng phân phối tại Việt Nam.",
+    "photos": {
+      "rear": "/images/cars/ford-ranger-raptor-rear.jpg",
+      "interior": "/images/cars/ford-ranger-raptor-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 14180,
+    "fuel": "Dầu",
+    "stockCode": "VT-0605",
+    "specs": {
+      "Phiên bản": "2.0 Bi-Turbo · 4WD",
+      "Dáng xe": "Bán tải",
+      "Nhiên liệu": "Dầu",
+      "Động cơ": "I4 diesel 2,0 L tăng áp kép",
+      "Hộp số": "Tự động 10 cấp",
+      "Dẫn động": "Hai cầu 4WD, có khóa vi sai sau",
+      "Màu minh họa": "Xám xi măng",
+      "Công suất": "210 PS / 154.5 kW",
+      "Mô-men": "500 Nm"
+    }
+  },
+  {
+    "id": 119,
+    "name": "Ford Everest",
+    "price": 1300000000,
+    "image": "/images/cars/ford-everest-exterior.jpg",
+    "category": "Ford",
+    "stock": 1,
+    "description": "SUV ba hàng ghế. Bản Titanium+ 4×4 tại Việt Nam đi cùng máy dầu 2,0 L tăng áp kép và hộp số tự động 10 cấp.",
+    "photos": {
+      "rear": "/images/cars/ford-everest-rear.jpg",
+      "interior": "/images/cars/ford-everest-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 16580,
+    "fuel": "Dầu",
+    "stockCode": "VT-0606",
+    "specs": {
+      "Phiên bản": "Titanium+ · 2.0 AT 4×4",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Dầu",
+      "Động cơ": "I4 diesel 2,0 L tăng áp kép",
+      "Hộp số": "Tự động 10 cấp",
+      "Dẫn động": "Hai cầu 4×4",
+      "Màu minh họa": "Xám ánh kim",
+      "Công suất": "209.8 PS / 154.3 kW",
+      "Mô-men": "500 Nm"
+    }
+  },
+  {
+    "id": 120,
+    "name": "Toyota Corolla Cross Hybrid",
+    "price": 798000000,
+    "image": "/images/cars/toyota-corolla-cross-exterior.jpg",
+    "category": "Toyota",
+    "stock": 4,
+    "description": "SUV đô thị năm chỗ bản nâng cấp, dùng hệ hybrid tự sạc. Bản Việt Nam có gói hỗ trợ lái Toyota Safety Sense và camera toàn cảnh.",
+    "photos": {
+      "rear": "/images/cars/toyota-corolla-cross-rear.jpg",
+      "interior": "/images/cars/toyota-corolla-cross-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 9870,
+    "fuel": "Hybrid",
+    "stockCode": "VT-0705",
+    "specs": {
+      "Phiên bản": "1.8 HEV · Việt Nam",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 1,8 L 2ZR-FXE 72 kW + mô-tơ điện 53 kW",
+      "Hộp số": "Vô cấp e-CVT",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh dương ánh kim",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 121,
+    "name": "Toyota RAV4 Hybrid",
+    "price": 1650000000,
+    "image": "/images/cars/toyota-rav4-exterior.jpg",
+    "category": "Toyota",
+    "stock": 5,
+    "description": "SUV năm chỗ đời 2025 tại Mỹ. Bản XSE có hệ dẫn động cầu sau bằng mô-tơ điện và công suất kết hợp 219 hp.",
+    "photos": {
+      "rear": "/images/cars/toyota-rav4-rear.jpg",
+      "interior": "/images/cars/toyota-rav4-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 22930,
+    "fuel": "Hybrid",
+    "stockCode": "VT-0706",
+    "specs": {
+      "Phiên bản": "XSE · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 2,5 L Dynamic Force với mô-tơ điện",
+      "Hộp số": "Vô cấp e-CVT",
+      "Dẫn động": "Hai cầu điện tử AWD",
+      "Màu minh họa": "Trắng nóc đen",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 122,
+    "name": "Honda CR-V Hybrid",
+    "price": 1150000000,
+    "image": "/images/cars/honda-cr-v-exterior.jpg",
+    "category": "Honda",
+    "stock": 3,
+    "description": "Bản Sport Touring tại Mỹ có dẫn động hai cầu và mâm 19 inch. Hàng ghế sau gập để tăng chỗ để hành lý.",
+    "photos": {
+      "rear": "/images/cars/honda-cr-v-rear.jpg",
+      "interior": "/images/cars/honda-cr-v-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 19830,
+    "fuel": "Hybrid",
+    "stockCode": "VT-0804",
+    "specs": {
+      "Phiên bản": "Sport Touring · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 2,0 L Atkinson · Hybrid hai mô-tơ",
+      "Hộp số": "Truyền động hybrid trực tiếp",
+      "Dẫn động": "Real-Time AWD · Hai cầu",
+      "Màu minh họa": "Xám xanh",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 123,
+    "name": "Honda Accord Hybrid",
+    "price": 1380000000,
+    "image": "/images/cars/honda-accord-exterior.jpg",
+    "category": "Honda",
+    "stock": 0,
+    "description": "Bản Sport tại Mỹ dùng hệ hybrid hai mô-tơ. Lẫy trên vô-lăng cho phép điều chỉnh mức giảm tốc khi nhả ga.",
+    "photos": {
+      "rear": "/images/cars/honda-accord-rear.jpg",
+      "interior": "/images/cars/honda-accord-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 22150,
+    "fuel": "Hybrid",
+    "stockCode": "VT-0805",
+    "specs": {
+      "Phiên bản": "Sport · 2.0 HEV",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 2,0 L Atkinson · Hybrid hai mô-tơ",
+      "Hộp số": "Truyền động hybrid trực tiếp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh lam ánh kim",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 124,
+    "name": "Honda Civic Type R",
+    "price": 2220000000,
+    "image": "/images/cars/honda-civic-type-r-exterior.jpg",
+    "category": "Honda",
+    "stock": 2,
+    "description": "Hatchback hiệu năng với động cơ VTEC Turbo và hộp số sàn 6 cấp. Thông số theo cấu hình châu Âu.",
+    "photos": {
+      "rear": "/images/cars/honda-civic-type-r-rear.jpg",
+      "interior": "/images/cars/honda-civic-type-r-interior.jpg"
+    },
+    "year": 2023,
+    "odo": 26020,
+    "fuel": "Xăng",
+    "stockCode": "VT-0806",
+    "specs": {
+      "Phiên bản": "FL5 · 6MT",
+      "Dáng xe": "Hatchback",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 2,0 L VTEC Turbo",
+      "Hộp số": "Số sàn 6 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Trắng Championship",
+      "Công suất": "329 PS / 242 kW",
+      "Mô-men": "420 Nm"
+    }
+  },
+  {
+    "id": 125,
+    "name": "Mazda CX-5 2.5 Turbo",
+    "price": 966000000,
+    "image": "/images/cars/mazda-cx-5-exterior.jpg",
+    "category": "Mazda",
+    "stock": 1,
+    "description": "Bản Turbo Premium có sưởi hàng ghế sau. Công suất và mô-men hiển thị khi dùng xăng 93 AKI theo chuẩn Mỹ.",
+    "photos": {
+      "rear": "/images/cars/mazda-cx-5-rear.jpg",
+      "interior": "/images/cars/mazda-cx-5-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 19050,
+    "fuel": "Xăng",
+    "stockCode": "VT-0904",
+    "specs": {
+      "Phiên bản": "Turbo Premium · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 2,5 L Skyactiv-G tăng áp",
+      "Hộp số": "Skyactiv-Drive tự động 6 cấp",
+      "Dẫn động": "i-Activ AWD · Hai cầu",
+      "Màu minh họa": "Đỏ pha lê",
+      "Công suất": "",
+      "Mô-men": "434 Nm"
+    }
+  },
+  {
+    "id": 126,
+    "name": "Mazda 3 Sedan",
+    "price": 682000000,
+    "image": "/images/cars/mazda-3-exterior.jpg",
+    "category": "Mazda",
+    "stock": 4,
+    "description": "Sedan 2.5 S tại Mỹ dùng động cơ hút khí tự nhiên. Công suất công bố giữ nguyên với xăng thường hoặc xăng cao cấp.",
+    "photos": {
+      "rear": "/images/cars/mazda-3-rear.jpg",
+      "interior": "/images/cars/mazda-3-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 25630,
+    "fuel": "Xăng",
+    "stockCode": "VT-0905",
+    "specs": {
+      "Phiên bản": "2.5 S · FWD",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 2,5 L Skyactiv-G hút khí tự nhiên",
+      "Hộp số": "Skyactiv-Drive tự động 6 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xám máy",
+      "Công suất": "",
+      "Mô-men": "252 Nm"
+    }
+  },
+  {
+    "id": 127,
+    "name": "Mazda MX-5 RF",
+    "price": 1520000000,
+    "image": "/images/cars/mazda-mx-5-exterior.jpg",
+    "category": "Mazda",
+    "stock": 5,
+    "description": "Roadster hai chỗ có mui cứng thu gọn. Bản 2,0 L châu Âu dùng động cơ hút khí tự nhiên và dẫn động cầu sau.",
+    "photos": {
+      "rear": "/images/cars/mazda-mx-5-rear.jpg",
+      "interior": "/images/cars/mazda-mx-5-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 15730,
+    "fuel": "Xăng",
+    "stockCode": "VT-0906",
+    "specs": {
+      "Phiên bản": "ND3 · Skyactiv-G 2.0",
+      "Dáng xe": "Roadster",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 2,0 L Skyactiv-G hút khí tự nhiên",
+      "Hộp số": "Số sàn Skyactiv-MT 6 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Đỏ Soul Red",
+      "Công suất": "184 PS / 135 kW",
+      "Mô-men": "205 Nm"
+    }
+  },
+  {
+    "id": 128,
+    "name": "Hyundai Tucson Hybrid",
+    "price": 1030000000,
+    "image": "/images/cars/hyundai-tucson-exterior.jpg",
+    "category": "Hyundai",
+    "stock": 3,
+    "description": "Bản Blue tại Mỹ có dẫn động HTRAC tiêu chuẩn. Lẫy vô-lăng điều chỉnh mức phanh tái sinh trong chế độ Eco hoặc Smart.",
+    "photos": {
+      "rear": "/images/cars/hyundai-tucson-rear.jpg",
+      "interior": "/images/cars/hyundai-tucson-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 10880,
+    "fuel": "Hybrid",
+    "stockCode": "VT-1004",
+    "specs": {
+      "Phiên bản": "Blue · HTRAC AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 1,6 L tăng áp và mô-tơ điện",
+      "Hộp số": "Shiftronic tự động 6 cấp",
+      "Dẫn động": "HTRAC AWD · Hai cầu",
+      "Màu minh họa": "Xanh rêu ánh kim",
+      "Công suất": "",
+      "Mô-men": "367 Nm"
+    }
+  },
+  {
+    "id": 129,
+    "name": "Hyundai Santa Fe Hybrid",
+    "price": 1340000000,
+    "image": "/images/cars/hyundai-santa-fe-exterior.jpg",
+    "category": "Hyundai",
+    "stock": 0,
+    "description": "SUV ba hàng ghế dùng động cơ tăng áp 1,6 L kết hợp mô-tơ điện. Cấu hình minh họa là bản Limited tại Mỹ với tùy chọn HTRAC.",
+    "photos": {
+      "rear": "/images/cars/hyundai-santa-fe-rear.jpg",
+      "interior": "/images/cars/hyundai-santa-fe-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 8290,
+    "fuel": "Hybrid",
+    "stockCode": "VT-1005",
+    "specs": {
+      "Phiên bản": "Limited · HTRAC AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 1,6 L tăng áp và mô-tơ điện",
+      "Hộp số": "Shiftronic tự động 6 cấp",
+      "Dẫn động": "HTRAC AWD · Hai cầu",
+      "Màu minh họa": "Đồng nâu",
+      "Công suất": "",
+      "Mô-men": "367 Nm"
+    }
+  },
+  {
+    "id": 130,
+    "name": "Hyundai IONIQ 5 N",
+    "price": 2810000000,
+    "image": "/images/cars/hyundai-ioniq-5-exterior.jpg",
+    "category": "Hyundai",
+    "stock": 2,
+    "description": "Hai mô-tơ điện lấy năng lượng từ pin 84 kWh. Công suất, mô-men và thời gian tăng tốc hiển thị với chế độ N Grin Boost.",
+    "photos": {
+      "rear": "/images/cars/hyundai-ioniq-5-rear.jpg",
+      "interior": "/images/cars/hyundai-ioniq-5-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 7070,
+    "fuel": "Điện",
+    "stockCode": "VT-1006",
+    "specs": {
+      "Phiên bản": "84 kWh · N Grin Boost",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện · Pin 84 kWh",
+      "Hộp số": "Bộ giảm tốc một cấp",
+      "Dẫn động": "Hai cầu AWD",
+      "Màu minh họa": "Xanh Performance Blue",
+      "Công suất": "650 PS / 478 kW",
+      "Mô-men": "770 Nm"
+    }
+  },
+  {
+    "id": 131,
+    "name": "Kia Sportage Hybrid",
+    "price": 921000000,
+    "image": "/images/cars/kia-sportage-exterior.jpg",
+    "category": "Kia",
+    "stock": 1,
+    "description": "Bản EX tại Mỹ có dẫn động hai cầu tiêu chuẩn và thêm chế độ Snow cho đường trơn. Mô-tơ điện được tích hợp với hộp số.",
+    "photos": {
+      "rear": "/images/cars/kia-sportage-rear.jpg",
+      "interior": "/images/cars/kia-sportage-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 26380,
+    "fuel": "Hybrid",
+    "stockCode": "VT-1104",
+    "specs": {
+      "Phiên bản": "EX · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 1,6 L tăng áp và mô-tơ điện",
+      "Hộp số": "Tự động 6 cấp",
+      "Dẫn động": "Hai cầu AWD",
+      "Màu minh họa": "Xanh lục xám",
+      "Công suất": "",
+      "Mô-men": "350 Nm"
+    }
+  },
+  {
+    "id": 132,
+    "name": "Kia Carnival Hybrid",
+    "price": 1430000000,
+    "image": "/images/cars/kia-carnival-exterior.jpg",
+    "category": "Kia",
+    "stock": 4,
+    "description": "MPV ba hàng ghế với cửa trượt hai bên. Phiên bản Hybrid có ba mức phanh tái sinh để điều chỉnh độ giảm tốc.",
+    "photos": {
+      "rear": "/images/cars/kia-carnival-rear.jpg",
+      "interior": "/images/cars/kia-carnival-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 18860,
+    "fuel": "Hybrid",
+    "stockCode": "VT-1105",
+    "specs": {
+      "Phiên bản": "EX · 1.6 HEV",
+      "Dáng xe": "MPV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I4 1,6 L tăng áp và mô-tơ điện",
+      "Hộp số": "Tự động 6 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Bạc xám",
+      "Công suất": "",
+      "Mô-men": "367 Nm"
+    }
+  },
+  {
+    "id": 133,
+    "name": "Kia EV6 GT",
+    "price": 2520000000,
+    "image": "/images/cars/kia-ev6-exterior.jpg",
+    "category": "Kia",
+    "stock": 5,
+    "description": "Bản GT dùng hai mô-tơ điện và nền tảng E-GMP. Cấu hình minh họa là thế hệ pin 77,4 kWh.",
+    "photos": {
+      "rear": "/images/cars/kia-ev6-rear.jpg",
+      "interior": "/images/cars/kia-ev6-interior.jpg"
+    },
+    "year": 2023,
+    "odo": 12200,
+    "fuel": "Điện",
+    "stockCode": "VT-1106",
+    "specs": {
+      "Phiên bản": "77,4 kWh · AWD",
+      "Dáng xe": "Sportback",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện · Pin 77,4 kWh",
+      "Hộp số": "Bộ giảm tốc một cấp",
+      "Dẫn động": "Hai cầu AWD",
+      "Màu minh họa": "Xám graphite",
+      "Công suất": "585 PS / 430 kW",
+      "Mô-men": "740 Nm"
+    }
+  },
+  {
+    "id": 134,
+    "name": "Nissan Rogue",
+    "price": 1050000000,
+    "image": "/images/cars/nissan-rogue-exterior.jpg",
+    "category": "Nissan",
+    "stock": 3,
+    "description": "Động cơ VC-Turbo thay đổi tỷ số nén theo tải để cân bằng sức kéo và mức tiêu thụ nhiên liệu. Cấu hình minh họa là SV AWD tại Mỹ.",
+    "photos": {
+      "rear": "/images/cars/nissan-rogue-rear.jpg",
+      "interior": "/images/cars/nissan-rogue-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 24560,
+    "fuel": "Xăng",
+    "stockCode": "VT-1204",
+    "specs": {
+      "Phiên bản": "SV · VC-Turbo AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I3 1,5 L VC-Turbo",
+      "Hộp số": "Vô cấp Xtronic CVT",
+      "Dẫn động": "Hai cầu AWD",
+      "Màu minh họa": "Xanh lam ngọc",
+      "Công suất": "",
+      "Mô-men": "305 Nm"
+    }
+  },
+  {
+    "id": 135,
+    "name": "Nissan Ariya",
+    "price": 1350000000,
+    "image": "/images/cars/nissan-ariya-exterior.jpg",
+    "category": "Nissan",
+    "stock": 0,
+    "description": "Bản Evolve+ dẫn động cầu trước dùng pin 91 kWh tổng, trong đó 87 kWh là dung lượng hữu dụng. Pin làm mát bằng chất lỏng đặt dưới sàn.",
+    "photos": {
+      "rear": "/images/cars/nissan-ariya-rear.jpg",
+      "interior": "/images/cars/nissan-ariya-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 17320,
+    "fuel": "Điện",
+    "stockCode": "VT-1205",
+    "specs": {
+      "Phiên bản": "Evolve+ · FWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Một mô-tơ điện · Pin 87 kWh hữu dụng",
+      "Hộp số": "Bộ giảm tốc một cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Đồng nóc đen",
+      "Công suất": "178 kW",
+      "Mô-men": "300 Nm"
+    }
+  },
+  {
+    "id": 136,
+    "name": "Nissan Z Performance",
+    "price": 2760000000,
+    "image": "/images/cars/nissan-z-exterior.jpg",
+    "category": "Nissan",
+    "stock": 2,
+    "description": "Coupé hai chỗ lấy cảm hứng từ dòng Z cổ điển. Bản Performance kết hợp V6 tăng áp kép, số sàn và cầu sau.",
+    "photos": {
+      "rear": "/images/cars/nissan-z-rear.jpg",
+      "interior": "/images/cars/nissan-z-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 18750,
+    "fuel": "Xăng",
+    "stockCode": "VT-1206",
+    "specs": {
+      "Phiên bản": "RZ34 · 6MT",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V6 3,0 L tăng áp kép VR30DDTT",
+      "Hộp số": "Số sàn 6 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Vàng ánh kim",
+      "Công suất": "298 kW",
+      "Mô-men": "475 Nm"
+    }
+  },
+  {
+    "id": 137,
+    "name": "Mitsubishi Xpander Cross",
+    "price": 568000000,
+    "image": "/images/cars/mitsubishi-xpander-cross-exterior.jpg",
+    "category": "Mitsubishi",
+    "stock": 1,
+    "description": "MPV bảy chỗ với thiết kế ốp gầm và vòm bánh kiểu SUV. Bản Việt Nam có hệ thống hỗ trợ kiểm soát vào cua AYC.",
+    "photos": {
+      "rear": "/images/cars/mitsubishi-xpander-cross-rear.jpg",
+      "interior": "/images/cars/mitsubishi-xpander-cross-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 30140,
+    "fuel": "Xăng",
+    "stockCode": "VT-1305",
+    "specs": {
+      "Phiên bản": "1.5 MIVEC · 4AT",
+      "Dáng xe": "MPV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 1,5 L MIVEC",
+      "Hộp số": "Tự động 4 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Đồng cam",
+      "Công suất": "104 PS",
+      "Mô-men": "141 Nm"
+    }
+  },
+  {
+    "id": 138,
+    "name": "Mitsubishi Triton",
+    "price": 821000000,
+    "image": "/images/cars/mitsubishi-triton-exterior.jpg",
+    "category": "Mitsubishi",
+    "stock": 4,
+    "description": "Bán tải cabin kép. Bản Athlete tại Việt Nam kết hợp hệ dẫn động Super Select 4WD-II với các chế độ lái địa hình.",
+    "photos": {
+      "rear": "/images/cars/mitsubishi-triton-rear.jpg",
+      "interior": "/images/cars/mitsubishi-triton-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 19920,
+    "fuel": "Dầu",
+    "stockCode": "VT-1306",
+    "specs": {
+      "Phiên bản": "Athlete · 4WD AT",
+      "Dáng xe": "Bán tải",
+      "Nhiên liệu": "Dầu",
+      "Động cơ": "I4 diesel 2,4 L MIVEC tăng áp kép",
+      "Hộp số": "Tự động 6 cấp",
+      "Dẫn động": "Super Select 4WD-II",
+      "Màu minh họa": "Cam ánh kim",
+      "Công suất": "204 PS",
+      "Mô-men": "470 Nm"
+    }
+  },
+  {
+    "id": 139,
+    "name": "Subaru Forester Sport",
+    "price": 1090000000,
+    "image": "/images/cars/subaru-forester-exterior.jpg",
+    "category": "Subaru",
+    "stock": 5,
+    "description": "Bản Sport máy xăng tại Mỹ có mâm 19 inch. X-MODE hai chế độ hỗ trợ khi đi qua tuyết sâu hoặc bùn.",
+    "photos": {
+      "rear": "/images/cars/subaru-forester-rear.jpg",
+      "interior": "/images/cars/subaru-forester-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 23080,
+    "fuel": "Xăng",
+    "stockCode": "VT-1404",
+    "specs": {
+      "Phiên bản": "2.5 Boxer · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "Boxer 4 xi-lanh 2,5 L hút khí tự nhiên",
+      "Hộp số": "Vô cấp Lineartronic CVT",
+      "Dẫn động": "Hai cầu Symmetrical AWD",
+      "Màu minh họa": "Xanh xám",
+      "Công suất": "",
+      "Mô-men": "241 Nm"
+    }
+  },
+  {
+    "id": 140,
+    "name": "Subaru Outback Wilderness",
+    "price": 1740000000,
+    "image": "/images/cars/subaru-outback-exterior.jpg",
+    "category": "Subaru",
+    "stock": 3,
+    "description": "Wilderness có khoảng sáng gầm 241 mm và lốp địa hình. Tỷ số truyền cuối ngắn hơn giúp xe leo dốc ở tốc độ thấp.",
+    "photos": {
+      "rear": "/images/cars/subaru-outback-rear.jpg",
+      "interior": "/images/cars/subaru-outback-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 19460,
+    "fuel": "Xăng",
+    "stockCode": "VT-1405",
+    "specs": {
+      "Phiên bản": "2.4 Turbo · AWD",
+      "Dáng xe": "Wagon",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "Boxer 4 xi-lanh 2,4 L tăng áp",
+      "Hộp số": "Vô cấp Lineartronic CVT",
+      "Dẫn động": "Hai cầu Symmetrical AWD",
+      "Màu minh họa": "Xanh geyser",
+      "Công suất": "",
+      "Mô-men": "376 Nm"
+    }
+  },
+  {
+    "id": 141,
+    "name": "Subaru WRX",
+    "price": 1930000000,
+    "image": "/images/cars/subaru-wrx-exterior.jpg",
+    "category": "Subaru",
+    "stock": 0,
+    "description": "Sedan thể thao có động cơ boxer tăng áp, số sàn và dẫn động hai cầu. Thông số theo cấu hình Úc.",
+    "photos": {
+      "rear": "/images/cars/subaru-wrx-rear.jpg",
+      "interior": "/images/cars/subaru-wrx-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 20450,
+    "fuel": "Xăng",
+    "stockCode": "VT-1406",
+    "specs": {
+      "Phiên bản": "VB · 2.4 Turbo",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "Boxer 4 xi-lanh 2,4 L tăng áp",
+      "Hộp số": "Số sàn 6 cấp",
+      "Dẫn động": "Hai cầu Symmetrical AWD",
+      "Màu minh họa": "Xanh WR Blue",
+      "Công suất": "202 kW",
+      "Mô-men": "350 Nm"
+    }
+  },
+  {
+    "id": 142,
+    "name": "Suzuki Swift Hybrid",
+    "price": 484000000,
+    "image": "/images/cars/suzuki-swift-exterior.jpg",
+    "category": "Suzuki",
+    "stock": 2,
+    "description": "Hatchback năm chỗ, chiều dài dưới 3,9 m. Bản Motion số sàn tại Anh có bán kính quay đầu nhỏ, tiện di chuyển trong phố.",
+    "photos": {
+      "rear": "/images/cars/suzuki-swift-rear.jpg",
+      "interior": "/images/cars/suzuki-swift-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 15250,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-1504",
+    "specs": {
+      "Phiên bản": "Motion · 5MT",
+      "Dáng xe": "Hatchback",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "I3 1,2 L · Mild hybrid",
+      "Hộp số": "Số sàn 5 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Vàng chanh ánh kim",
+      "Công suất": "82 PS / 61 kW",
+      "Mô-men": "112 Nm"
+    }
+  },
+  {
+    "id": 143,
+    "name": "Suzuki XL7 Hybrid",
+    "price": 552000000,
+    "image": "/images/cars/suzuki-xl7-exterior.jpg",
+    "category": "Suzuki",
+    "stock": 1,
+    "description": "MPV bảy chỗ có hệ Smart Hybrid hỗ trợ động cơ xăng. Hàng ghế thứ ba gập để tăng chỗ cho hành lý.",
+    "photos": {
+      "rear": "/images/cars/suzuki-xl7-rear.jpg",
+      "interior": "/images/cars/suzuki-xl7-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 14000,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-1505",
+    "specs": {
+      "Phiên bản": "1.5 SHVS · 4AT",
+      "Dáng xe": "MPV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "I4 1,5 L K15B · Mild hybrid SHVS",
+      "Hộp số": "Tự động 4 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Trắng nóc đen",
+      "Công suất": "",
+      "Mô-men": "138 Nm"
+    }
+  },
+  {
+    "id": 144,
+    "name": "Suzuki Jimny",
+    "price": 757000000,
+    "image": "/images/cars/suzuki-jimny-exterior.jpg",
+    "category": "Suzuki",
+    "stock": 4,
+    "description": "SUV địa hình cỡ nhỏ với khung rời, hộp số sàn và dẫn động hai cầu bán thời gian.",
+    "photos": {
+      "rear": "/images/cars/suzuki-jimny-rear.jpg",
+      "interior": "/images/cars/suzuki-jimny-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 14640,
+    "fuel": "Xăng",
+    "stockCode": "VT-1506",
+    "specs": {
+      "Phiên bản": "JB74 · 3 cửa",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 1,5 L VVT hút khí tự nhiên",
+      "Hộp số": "Số sàn 5 cấp",
+      "Dẫn động": "Hai cầu bán thời gian (4WD)",
+      "Màu minh họa": "Xanh ô liu phối mui đen",
+      "Công suất": "75 kW",
+      "Mô-men": "130 Nm"
+    }
+  },
+  {
+    "id": 145,
+    "name": "Volkswagen Tiguan",
+    "price": 1390000000,
+    "image": "/images/cars/volkswagen-tiguan-exterior.jpg",
+    "category": "Volkswagen",
+    "stock": 5,
+    "description": "SUV năm chỗ cấu hình Mỹ, trang bị hệ dẫn động 4MOTION và màn hình trung tâm 15 inch trên bản SEL R-Line.",
+    "photos": {
+      "rear": "/images/cars/volkswagen-tiguan-rear.jpg",
+      "interior": "/images/cars/volkswagen-tiguan-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 17920,
+    "fuel": "Xăng",
+    "stockCode": "VT-1604",
+    "specs": {
+      "Phiên bản": "SEL R-Line · 4MOTION",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 2,0 L TSI tăng áp",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu (4MOTION)",
+      "Màu minh họa": "Xám ánh bạc",
+      "Công suất": "",
+      "Mô-men": "300 Nm"
+    }
+  },
+  {
+    "id": 146,
+    "name": "Volkswagen ID.4",
+    "price": 1170000000,
+    "image": "/images/cars/volkswagen-id-4-exterior.jpg",
+    "category": "Volkswagen",
+    "stock": 3,
+    "description": "SUV điện cấu hình Canada. Bản Pro dẫn động cầu sau có pin 77 kWh khả dụng và hỗ trợ sạc nhanh DC tới 175 kW.",
+    "photos": {
+      "rear": "/images/cars/volkswagen-id-4-rear.jpg",
+      "interior": "/images/cars/volkswagen-id-4-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 16930,
+    "fuel": "Điện",
+    "stockCode": "VT-1605",
+    "specs": {
+      "Phiên bản": "Pro · RWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Mô-tơ điện, pin 82 kWh (danh định)",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Xanh lam băng",
+      "Công suất": "210 kW",
+      "Mô-men": "545 Nm"
+    }
+  },
+  {
+    "id": 147,
+    "name": "Volkswagen Golf R",
+    "price": 2120000000,
+    "image": "/images/cars/volkswagen-golf-r-exterior.jpg",
+    "category": "Volkswagen",
+    "stock": 0,
+    "description": "Hatchback hiệu năng dùng động cơ TSI 2,0 L và dẫn động 4MOTION. Đây là cấu hình Mk8 320 PS trước bản nâng cấp.",
+    "photos": {
+      "rear": "/images/cars/volkswagen-golf-r-rear.jpg",
+      "interior": "/images/cars/volkswagen-golf-r-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 15360,
+    "fuel": "Xăng",
+    "stockCode": "VT-1606",
+    "specs": {
+      "Phiên bản": "Mk8 · 4MOTION",
+      "Dáng xe": "Hatchback",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 2,0 L TSI tăng áp",
+      "Hộp số": "DSG 7 cấp",
+      "Dẫn động": "4MOTION · Hai cầu",
+      "Màu minh họa": "Xanh Lapiz",
+      "Công suất": "320 PS / 235 kW",
+      "Mô-men": "420 Nm"
+    }
+  },
+  {
+    "id": 148,
+    "name": "Volvo XC60",
+    "price": 2460000000,
+    "image": "/images/cars/volvo-xc60-exterior.jpg",
+    "category": "Volvo",
+    "stock": 2,
+    "description": "SUV hai hàng ghế với hệ T8 sạc ngoài. Có thể chạy điện cho các chuyến đi ngắn và dùng động cơ xăng khi cần đi xa hơn.",
+    "photos": {
+      "rear": "/images/cars/volvo-xc60-rear.jpg",
+      "interior": "/images/cars/volvo-xc60-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 15210,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-1704",
+    "specs": {
+      "Phiên bản": "T8 AWD Plug-in Hybrid",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "I4 2,0 L xăng tăng áp và mô-tơ điện",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xanh lục khói",
+      "Công suất": "455 PS / 335 kW",
+      "Mô-men": "709 Nm"
+    }
+  },
+  {
+    "id": 149,
+    "name": "Volvo XC90",
+    "price": 3160000000,
+    "image": "/images/cars/volvo-xc90-exterior.jpg",
+    "category": "Volvo",
+    "stock": 1,
+    "description": "SUV bảy chỗ dành cho gia đình cần ba hàng ghế. Hệ T8 sạc ngoài cho phép chọn chạy thuần điện khi điều kiện phù hợp.",
+    "photos": {
+      "rear": "/images/cars/volvo-xc90-rear.jpg",
+      "interior": "/images/cars/volvo-xc90-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 15430,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-1705",
+    "specs": {
+      "Phiên bản": "T8 AWD Plug-in Hybrid",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "I4 2,0 L xăng tăng áp và mô-tơ điện",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xám sáng",
+      "Công suất": "455 PS / 335 kW",
+      "Mô-men": "709 Nm"
+    }
+  },
+  {
+    "id": 150,
+    "name": "Volvo EX30",
+    "price": 1370000000,
+    "image": "/images/cars/volvo-ex30-exterior.jpg",
+    "category": "Volvo",
+    "stock": 4,
+    "description": "SUV điện nhỏ gọn với hai mô-tơ và dẫn động hai cầu. Thông số là của bản Twin Motor Performance.",
+    "photos": {
+      "rear": "/images/cars/volvo-ex30-rear.jpg",
+      "interior": "/images/cars/volvo-ex30-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 10520,
+    "fuel": "Điện",
+    "stockCode": "VT-1706",
+    "specs": {
+      "Phiên bản": "Twin Motor Performance",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin 69 kWh",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xanh mây",
+      "Công suất": "428 PS / 315 kW",
+      "Mô-men": "543 Nm"
+    }
+  },
+  {
+    "id": 151,
+    "name": "Land Rover Range Rover Sport",
+    "price": 6240000000,
+    "image": "/images/cars/land-rover-range-rover-sport-exterior.jpg",
+    "category": "Land Rover",
+    "stock": 5,
+    "description": "SUV thể thao với động cơ sáu xi-lanh thẳng hàng và dẫn động hai cầu. Thời gian tăng tốc hãng công bố được đo với chế độ Dynamic Launch.",
+    "photos": {
+      "rear": "/images/cars/land-rover-range-rover-sport-rear.jpg",
+      "interior": "/images/cars/land-rover-range-rover-sport-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 14030,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-1804",
+    "specs": {
+      "Phiên bản": "P400 · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "I6 3,0 L xăng · Mild hybrid",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Đỏ burgundy",
+      "Công suất": "400 PS / 294 kW",
+      "Mô-men": "550 Nm"
+    }
+  },
+  {
+    "id": 152,
+    "name": "Land Rover Discovery",
+    "price": 3700000000,
+    "image": "/images/cars/land-rover-discovery-exterior.jpg",
+    "category": "Land Rover",
+    "stock": 3,
+    "description": "SUV ba hàng ghế với bản P360 xăng mild hybrid. Có thể linh hoạt giữa cấu hình chở người và chở hành lý cho các chuyến đi dài.",
+    "photos": {
+      "rear": "/images/cars/land-rover-discovery-rear.jpg",
+      "interior": "/images/cars/land-rover-discovery-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 20880,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-1805",
+    "specs": {
+      "Phiên bản": "P360 · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "I6 3,0 L xăng · Mild hybrid",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xanh lục ánh kim",
+      "Công suất": "360 PS / 265 kW",
+      "Mô-men": "500 Nm"
+    }
+  },
+  {
+    "id": 153,
+    "name": "Land Rover Defender 110 P400",
+    "price": 5230000000,
+    "image": "/images/cars/land-rover-defender-exterior.jpg",
+    "category": "Land Rover",
+    "stock": 0,
+    "description": "SUV năm cửa kết hợp động cơ sáu xi-lanh thẳng hàng, hệ mild hybrid và dẫn động hai cầu.",
+    "photos": {
+      "rear": "/images/cars/land-rover-defender-rear.jpg",
+      "interior": "/images/cars/land-rover-defender-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 16130,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-1806",
+    "specs": {
+      "Phiên bản": "L663 · 110",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "I6 3,0 L xăng · Mild hybrid",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xanh Pangea",
+      "Công suất": "400 PS / 294 kW",
+      "Mô-men": "550 Nm"
+    }
+  },
+  {
+    "id": 154,
+    "name": "Peugeot 3008",
+    "price": 1100000000,
+    "image": "/images/cars/peugeot-3008-exterior.jpg",
+    "category": "Peugeot",
+    "stock": 2,
+    "description": "SUV năm chỗ với đuôi fastback. Hệ hybrid tự nạp khi vận hành, phù hợp cho người dùng chưa có chỗ cắm sạc tại nhà.",
+    "photos": {
+      "rear": "/images/cars/peugeot-3008-rear.jpg",
+      "interior": "/images/cars/peugeot-3008-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 18130,
+    "fuel": "Hybrid",
+    "stockCode": "VT-1904",
+    "specs": {
+      "Phiên bản": "Hybrid 145 · e-DCS6",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I3 1,2 L xăng tăng áp và mô-tơ điện",
+      "Hộp số": "Ly hợp kép e-DCS6 6 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh lam đậm",
+      "Công suất": "145 PS / 107 kW",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 155,
+    "name": "Peugeot 5008",
+    "price": 1180000000,
+    "image": "/images/cars/peugeot-5008-exterior.jpg",
+    "category": "Peugeot",
+    "stock": 1,
+    "description": "SUV bảy chỗ với hàng ghế thứ ba có thể gập để mở rộng khoang hành lý. Bản Hybrid 145 tự nạp pin khi vận hành.",
+    "photos": {
+      "rear": "/images/cars/peugeot-5008-rear.jpg",
+      "interior": "/images/cars/peugeot-5008-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 20020,
+    "fuel": "Hybrid",
+    "stockCode": "VT-1905",
+    "specs": {
+      "Phiên bản": "Hybrid 145 · e-DCS6",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid",
+      "Động cơ": "I3 1,2 L xăng tăng áp và mô-tơ điện",
+      "Hộp số": "Ly hợp kép e-DCS6 6 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xám ngọc trai",
+      "Công suất": "145 PS / 107 kW",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 156,
+    "name": "Peugeot 408 GT",
+    "price": 1110000000,
+    "image": "/images/cars/peugeot-408-exterior.jpg",
+    "category": "Peugeot",
+    "stock": 4,
+    "description": "Fastback gầm cao với hệ hybrid sạc ngoài, hộp số e-EAT8 và dẫn động cầu trước. Thông số theo bản châu Âu.",
+    "photos": {
+      "rear": "/images/cars/peugeot-408-rear.jpg",
+      "interior": "/images/cars/peugeot-408-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 25050,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-1906",
+    "specs": {
+      "Phiên bản": "Plug-in Hybrid 225",
+      "Dáng xe": "Sportback",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "Xăng 1,6 L PureTech và mô-tơ điện",
+      "Hộp số": "e-EAT8 tự động 8 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh Obsession",
+      "Công suất": "225 PS / 165 kW",
+      "Mô-men": "360 Nm"
+    }
+  },
+  {
+    "id": 157,
+    "name": "MG MG4 EV",
+    "price": 817000000,
+    "image": "/images/cars/mg-4-exterior.jpg",
+    "category": "MG",
+    "stock": 5,
+    "description": "Hatchback điện năm cửa. Bản XPOWER dùng hai mô-tơ và bộ phân bổ mô-men xoắn để cải thiện độ bám khi tăng tốc.",
+    "photos": {
+      "rear": "/images/cars/mg-4-rear.jpg",
+      "interior": "/images/cars/mg-4-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 7750,
+    "fuel": "Điện",
+    "stockCode": "VT-2004",
+    "specs": {
+      "Phiên bản": "XPOWER · AWD",
+      "Dáng xe": "Hatchback",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin 64 kWh",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xanh lục mờ",
+      "Công suất": "435 PS / 320 kW",
+      "Mô-men": "600 Nm"
+    }
+  },
+  {
+    "id": 158,
+    "name": "MG HS",
+    "price": 681000000,
+    "image": "/images/cars/mg-hs-exterior.jpg",
+    "category": "MG",
+    "stock": 3,
+    "description": "SUV xăng hai hàng ghế. Bản Trophy tại Anh có camera 360° và hộp số ly hợp kép bảy cấp.",
+    "photos": {
+      "rear": "/images/cars/mg-hs-rear.jpg",
+      "interior": "/images/cars/mg-hs-interior.jpg"
+    },
+    "year": 2026,
+    "odo": 13240,
+    "fuel": "Xăng",
+    "stockCode": "VT-2005",
+    "specs": {
+      "Phiên bản": "Trophy · 1.5T DCT",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 1,5 L xăng tăng áp",
+      "Hộp số": "Ly hợp kép DCT 7 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Đỏ ruby",
+      "Công suất": "169 PS / 125 kW",
+      "Mô-men": "275 Nm"
+    }
+  },
+  {
+    "id": 159,
+    "name": "MG Cyberster GT",
+    "price": 2610000000,
+    "image": "/images/cars/mg-cyberster-exterior.jpg",
+    "category": "MG",
+    "stock": 0,
+    "description": "Roadster điện hai chỗ với mui mềm. Bản GT dùng hai mô-tơ điện và dẫn động hai cầu.",
+    "photos": {
+      "rear": "/images/cars/mg-cyberster-rear.jpg",
+      "interior": "/images/cars/mg-cyberster-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 5230,
+    "fuel": "Điện",
+    "stockCode": "VT-2006",
+    "specs": {
+      "Phiên bản": "77 kWh · AWD",
+      "Dáng xe": "Roadster",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin 77 kWh",
+      "Hộp số": "Tự động 1 cấp",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Đỏ rượu vang",
+      "Công suất": "510 PS / 375 kW",
+      "Mô-men": "725 Nm"
+    }
+  },
+  {
+    "id": 160,
+    "name": "VinFast VF 6",
+    "price": 643000000,
+    "image": "/images/cars/vinfast-vf-6-exterior.jpg",
+    "category": "VinFast",
+    "stock": 2,
+    "description": "SUV điện cỡ nhỏ dành cho di chuyển hằng ngày. Bản Plus ở Việt Nam có điều hòa tự động hai vùng và ba chế độ lái.",
+    "photos": {
+      "rear": "/images/cars/vinfast-vf-6-rear.jpg",
+      "interior": "/images/cars/vinfast-vf-6-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 17020,
+    "fuel": "Điện",
+    "stockCode": "VT-2104",
+    "specs": {
+      "Phiên bản": "Plus · FWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Mô-tơ điện, pin 59,6 kWh khả dụng",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh bạc hà",
+      "Công suất": "150 kW",
+      "Mô-men": "310 Nm"
+    }
+  },
+  {
+    "id": 161,
+    "name": "VinFast VF 7",
+    "price": 833000000,
+    "image": "/images/cars/vinfast-vf-7-exterior.jpg",
+    "category": "VinFast",
+    "stock": 1,
+    "description": "SUV điện với tùy chọn dẫn động hai cầu của bản Plus tại Việt Nam. Cấu hình này có hai mô-tơ và pin 75,6 kWh khả dụng.",
+    "photos": {
+      "rear": "/images/cars/vinfast-vf-7-rear.jpg",
+      "interior": "/images/cars/vinfast-vf-7-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 11270,
+    "fuel": "Điện",
+    "stockCode": "VT-2105",
+    "specs": {
+      "Phiên bản": "Plus · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin 75,6 kWh khả dụng",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu toàn thời gian",
+      "Màu minh họa": "Xám chì",
+      "Công suất": "260 kW",
+      "Mô-men": "500 Nm"
+    }
+  },
+  {
+    "id": 162,
+    "name": "VinFast VF 8 Plus",
+    "price": 1060000000,
+    "image": "/images/cars/vinfast-vf-8-exterior.jpg",
+    "category": "VinFast",
+    "stock": 4,
+    "description": "SUV điện hai hàng ghế dùng hai mô-tơ. Thông số theo tài liệu VF 8 Plus của VinFast Việt Nam.",
+    "photos": {
+      "rear": "/images/cars/vinfast-vf-8-rear.jpg",
+      "interior": "/images/cars/vinfast-vf-8-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 10460,
+    "fuel": "Điện",
+    "stockCode": "VT-2106",
+    "specs": {
+      "Phiên bản": "Plus · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin 87,7 kWh khả dụng",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu toàn thời gian",
+      "Màu minh họa": "Trắng ngọc trai",
+      "Công suất": "300 kW",
+      "Mô-men": "620 Nm"
+    }
+  },
+  {
+    "id": 163,
+    "name": "BYD ATTO 3",
+    "price": 771000000,
+    "image": "/images/cars/byd-atto-3-exterior.jpg",
+    "category": "BYD",
+    "stock": 5,
+    "description": "SUV điện năm chỗ với pin Blade LFP 60,48 kWh. Bản Premium tại Việt Nam có camera 360° để quan sát khi đỗ xe.",
+    "photos": {
+      "rear": "/images/cars/byd-atto-3-rear.jpg",
+      "interior": "/images/cars/byd-atto-3-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 17510,
+    "fuel": "Điện",
+    "stockCode": "VT-2204",
+    "specs": {
+      "Phiên bản": "Premium · 60,48 kWh",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Mô-tơ điện đồng bộ, pin Blade 60,48 kWh",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh lam nhạt",
+      "Công suất": "150 kW",
+      "Mô-men": "310 Nm"
+    }
+  },
+  {
+    "id": 164,
+    "name": "BYD DOLPHIN",
+    "price": 576000000,
+    "image": "/images/cars/byd-dolphin-exterior.jpg",
+    "category": "BYD",
+    "stock": 3,
+    "description": "Hatchback điện cỡ nhỏ nhập khẩu Thái Lan cho thị trường Việt Nam. Hàng ghế sau gập 60/40 để chừa chỗ cho đồ dài.",
+    "photos": {
+      "rear": "/images/cars/byd-dolphin-rear.jpg",
+      "interior": "/images/cars/byd-dolphin-interior.jpg"
+    },
+    "year": 2026,
+    "odo": 17240,
+    "fuel": "Điện",
+    "stockCode": "VT-2205",
+    "specs": {
+      "Phiên bản": "50,25 kWh · FWD",
+      "Dáng xe": "Hatchback",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Mô-tơ điện đồng bộ, pin Blade 50,25 kWh",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Hồng nhạt nóc trắng",
+      "Công suất": "70 kW",
+      "Mô-men": "180 Nm"
+    }
+  },
+  {
+    "id": 165,
+    "name": "BYD SEAL",
+    "price": 1310000000,
+    "image": "/images/cars/byd-seal-exterior.jpg",
+    "category": "BYD",
+    "stock": 0,
+    "description": "Sedan điện bản Excellence kết hợp hai mô-tơ và pin Blade 82,5 kWh. Thông số theo cấu hình châu Âu.",
+    "photos": {
+      "rear": "/images/cars/byd-seal-rear.jpg",
+      "interior": "/images/cars/byd-seal-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 14900,
+    "fuel": "Điện",
+    "stockCode": "VT-2206",
+    "specs": {
+      "Phiên bản": "Excellence · AWD",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, pin Blade 82,5 kWh",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xám titan",
+      "Công suất": "530 PS / 390 kW",
+      "Mô-men": "670 Nm"
+    }
+  },
+  {
+    "id": 166,
+    "name": "Tesla Model Y",
+    "price": 1820000000,
+    "image": "/images/cars/tesla-model-y-exterior.jpg",
+    "category": "Tesla",
+    "stock": 2,
+    "description": "SUV điện bản nâng cấp với khoang hành lý trước và sau. Bản Premium Long Range dùng hai mô-tơ, theo cấu hình hãng công bố tại châu Âu.",
+    "photos": {
+      "rear": "/images/cars/tesla-model-y-rear.jpg",
+      "interior": "/images/cars/tesla-model-y-interior.jpg"
+    },
+    "year": 2026,
+    "odo": 10680,
+    "fuel": "Điện",
+    "stockCode": "VT-2304",
+    "specs": {
+      "Phiên bản": "Premium Long Range · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện",
+      "Hộp số": "Tự động 1 cấp",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Đỏ mica",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 167,
+    "name": "Tesla Model S",
+    "price": 3070000000,
+    "image": "/images/cars/tesla-model-s-exterior.jpg",
+    "category": "Tesla",
+    "stock": 1,
+    "description": "Sedan điện hiệu năng cao với ba mô-tơ và phân bổ mô-men xoắn chủ động. Thông số tăng tốc 0–100 km/h theo phép đo hãng công bố tại Canada.",
+    "photos": {
+      "rear": "/images/cars/tesla-model-s-rear.jpg",
+      "interior": "/images/cars/tesla-model-s-interior.jpg"
+    },
+    "year": 2026,
+    "odo": 11810,
+    "fuel": "Điện",
+    "stockCode": "VT-2305",
+    "specs": {
+      "Phiên bản": "Plaid · Tri Motor",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Ba mô-tơ điện",
+      "Hộp số": "Tự động 1 cấp",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xám đậm",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 168,
+    "name": "Tesla Model 3 Performance",
+    "price": 2360000000,
+    "image": "/images/cars/tesla-model-3-exterior.jpg",
+    "category": "Tesla",
+    "stock": 4,
+    "description": "Bản Performance thế hệ Highland dùng hai mô-tơ và bộ truyền động 4DU. Trang chi tiết dùng thông tin từ công bố năm 2024.",
+    "photos": {
+      "rear": "/images/cars/tesla-model-3-rear.jpg",
+      "interior": "/images/cars/tesla-model-3-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 15310,
+    "fuel": "Điện",
+    "stockCode": "VT-2306",
+    "specs": {
+      "Phiên bản": "Highland · AWD",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện, bộ truyền động Performance 4DU",
+      "Hộp số": "Tự động 1 cấp",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Đỏ Ultra Red",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 169,
+    "name": "Jeep Grand Cherokee",
+    "price": 5510000000,
+    "image": "/images/cars/jeep-grand-cherokee-exterior.jpg",
+    "category": "Jeep",
+    "stock": 5,
+    "description": "SUV plug-in hybrid bản Trailhawk với hộp phân phối hai cấp và lốp địa hình. Chế độ chạy điện hữu ích cho các chuyến đi ngắn khi pin đủ.",
+    "photos": {
+      "rear": "/images/cars/jeep-grand-cherokee-rear.jpg",
+      "interior": "/images/cars/jeep-grand-cherokee-interior.jpg"
+    },
+    "year": 2023,
+    "odo": 22950,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2404",
+    "specs": {
+      "Phiên bản": "Trailhawk 4xe",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "I4 2,0 L xăng tăng áp và hai mô-tơ điện",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu (4WD)",
+      "Màu minh họa": "Xám ánh kim",
+      "Công suất": "280 kW",
+      "Mô-men": "637 Nm"
+    }
+  },
+  {
+    "id": 170,
+    "name": "Jeep Gladiator",
+    "price": 3400000000,
+    "image": "/images/cars/jeep-gladiator-exterior.jpg",
+    "category": "Jeep",
+    "stock": 3,
+    "description": "Bán tải cabin kép với thùng hàng riêng. Bản Rubicon có hộp phân phối Rock-Trac và dải số chậm dành cho đường địa hình.",
+    "photos": {
+      "rear": "/images/cars/jeep-gladiator-rear.jpg",
+      "interior": "/images/cars/jeep-gladiator-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 11960,
+    "fuel": "Xăng",
+    "stockCode": "VT-2405",
+    "specs": {
+      "Phiên bản": "Rubicon · 3.6 V6",
+      "Dáng xe": "Bán tải",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V6 3,6 L Pentastar",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu (Rock-Trac 4WD)",
+      "Màu minh họa": "Xanh lục quân đội",
+      "Công suất": "209 kW",
+      "Mô-men": "353 Nm"
+    }
+  },
+  {
+    "id": 171,
+    "name": "Jeep Wrangler Rubicon 4xe",
+    "price": 3590000000,
+    "image": "/images/cars/jeep-wrangler-exterior.jpg",
+    "category": "Jeep",
+    "stock": 0,
+    "description": "Wrangler bản Rubicon 4xe kết hợp hệ hybrid sạc ngoài và hệ dẫn động Rock-Trac. Thông số theo bản MY24 châu Âu.",
+    "photos": {
+      "rear": "/images/cars/jeep-wrangler-rear.jpg",
+      "interior": "/images/cars/jeep-wrangler-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 23980,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2406",
+    "specs": {
+      "Phiên bản": "JL · PHEV",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "Xăng I4 2,0 L tăng áp và hai mô-tơ điện",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "4×4 Rock-Trac",
+      "Màu minh họa": "Xám Anvil",
+      "Công suất": "380 PS / 280 kW",
+      "Mô-men": "637 Nm"
+    }
+  },
+  {
+    "id": 172,
+    "name": "Ferrari Roma",
+    "price": 14140000000,
+    "image": "/images/cars/ferrari-roma-exterior.jpg",
+    "category": "Ferrari",
+    "stock": 2,
+    "description": "Roma đặt động cơ V8 sau trục bánh trước và dùng hộp số ly hợp kép cùng dòng với SF90 Stradale. Dáng coupé 2+ với ca-pô dài phù hợp với vai trò một chiếc grand tourer.",
+    "photos": {
+      "rear": "/images/cars/ferrari-roma-rear.jpg",
+      "interior": "/images/cars/ferrari-roma-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 9980,
+    "fuel": "Xăng",
+    "stockCode": "VT-2504",
+    "specs": {
+      "Phiên bản": "Coupé 2+ · V8",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 3,9 L tăng áp kép",
+      "Hộp số": "Ly hợp kép 8 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Bạc xám xanh",
+      "Công suất": "620 PS / 456 kW",
+      "Mô-men": "760 Nm"
+    }
+  },
+  {
+    "id": 173,
+    "name": "Ferrari Purosangue",
+    "price": 32570000000,
+    "image": "/images/cars/ferrari-purosangue-exterior.jpg",
+    "category": "Ferrari",
+    "stock": 1,
+    "description": "Purosangue có bốn ghế riêng và cửa sau bản lề ngược. Động cơ V12 hút khí tự nhiên kết hợp hệ treo chủ động để kiểm soát chuyển động thân xe.",
+    "photos": {
+      "rear": "/images/cars/ferrari-purosangue-rear.jpg",
+      "interior": "/images/cars/ferrari-purosangue-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 2770,
+    "fuel": "Xăng",
+    "stockCode": "VT-2505",
+    "specs": {
+      "Phiên bản": "V12 · 4RM-S evo",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V12 6,5 L hút khí tự nhiên",
+      "Hộp số": "F1 ly hợp kép 8 cấp",
+      "Dẫn động": "Hai cầu 4RM-S evo",
+      "Màu minh họa": "Đỏ rượu",
+      "Công suất": "725 PS",
+      "Mô-men": "716 Nm"
+    }
+  },
+  {
+    "id": 174,
+    "name": "Ferrari 296 GTB",
+    "price": 19210000000,
+    "image": "/images/cars/ferrari-296-gtb-exterior.jpg",
+    "category": "Ferrari",
+    "stock": 4,
+    "description": "Xe thể thao hai chỗ với V6 đặt giữa và hệ hybrid sạc ngoài. Công suất hệ thống hiển thị ở chế độ Qualify.",
+    "photos": {
+      "rear": "/images/cars/ferrari-296-gtb-rear.jpg",
+      "interior": "/images/cars/ferrari-296-gtb-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 7780,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2506",
+    "specs": {
+      "Phiên bản": "6 xi-lanh · PHEV",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "V6 3,0 L tăng áp kép và mô-tơ điện",
+      "Hộp số": "F1 DCT 8 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Đỏ Rosso Corsa",
+      "Công suất": "830 PS / 610 kW",
+      "Mô-men": "740 Nm"
+    }
+  },
+  {
+    "id": 175,
+    "name": "Lamborghini Urus SE",
+    "price": 20640000000,
+    "image": "/images/cars/lamborghini-urus-se-exterior.jpg",
+    "category": "Lamborghini",
+    "stock": 5,
+    "description": "Bản SE dùng mô-tơ điện tích hợp trước hộp số và ly hợp điều khiển điện tử để phân bổ lực kéo giữa hai cầu. Công suất và mô-men là số liệu kết hợp của hệ truyền động.",
+    "photos": {
+      "rear": "/images/cars/lamborghini-urus-se-rear.jpg",
+      "interior": "/images/cars/lamborghini-urus-se-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 4650,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2604",
+    "specs": {
+      "Phiên bản": "V8 · Plug-in Hybrid",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "V8 4,0 L tăng áp kép + mô-tơ điện",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu biến thiên",
+      "Màu minh họa": "Vàng mật ong",
+      "Công suất": "800 PS / 588 kW",
+      "Mô-men": "950 Nm"
+    }
+  },
+  {
+    "id": 176,
+    "name": "Lamborghini Temerario",
+    "price": 21050000000,
+    "image": "/images/cars/lamborghini-temerario-exterior.jpg",
+    "category": "Lamborghini",
+    "stock": 3,
+    "description": "Động cơ V8 có thể đạt 10.000 vòng/phút. Hai mô-tơ điện ở cầu trước hỗ trợ phân bổ lực kéo theo từng bánh, còn mô-tơ thứ ba phối hợp với động cơ xăng.",
+    "photos": {
+      "rear": "/images/cars/lamborghini-temerario-rear.jpg",
+      "interior": "/images/cars/lamborghini-temerario-interior.jpg"
+    },
+    "year": 2026,
+    "odo": 4520,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2605",
+    "specs": {
+      "Phiên bản": "Coupé · HPEV",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "V8 4,0 L tăng áp kép + ba mô-tơ điện",
+      "Hộp số": "Ly hợp kép 8 cấp",
+      "Dẫn động": "Hai cầu điện hóa",
+      "Màu minh họa": "Xanh ngọc lam",
+      "Công suất": "920 PS / 676.7 kW",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 177,
+    "name": "Lamborghini Revuelto",
+    "price": 32800000000,
+    "image": "/images/cars/lamborghini-revuelto-exterior.jpg",
+    "category": "Lamborghini",
+    "stock": 0,
+    "description": "Coupé động cơ đặt giữa với V12 hút khí tự nhiên, ba mô-tơ điện và dẫn động hai cầu.",
+    "photos": {
+      "rear": "/images/cars/lamborghini-revuelto-rear.jpg",
+      "interior": "/images/cars/lamborghini-revuelto-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 6860,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2606",
+    "specs": {
+      "Phiên bản": "V12 · HPEV",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "V12 6,5 L hút khí tự nhiên và ba mô-tơ điện",
+      "Hộp số": "Ly hợp kép 8 cấp",
+      "Dẫn động": "Hai cầu AWD",
+      "Màu minh họa": "Cam ánh kim",
+      "Công suất": "1015 PS / 747 kW",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 178,
+    "name": "McLaren Artura",
+    "price": 13220000000,
+    "image": "/images/cars/mclaren-artura-exterior.jpg",
+    "category": "McLaren",
+    "stock": 2,
+    "description": "Artura Coupé bản nâng cấp dùng khung carbon MCLA và động cơ V6 đặt giữa. Mô-tơ điện vừa hỗ trợ tăng tốc, vừa đảm nhiệm chuyển động lùi.",
+    "photos": {
+      "rear": "/images/cars/mclaren-artura-rear.jpg",
+      "interior": "/images/cars/mclaren-artura-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 8670,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2704",
+    "specs": {
+      "Phiên bản": "Coupé · Bản nâng cấp 700 PS",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "V6 3,0 L tăng áp kép + mô-tơ điện",
+      "Hộp số": "SSG 8 cấp · lùi bằng điện",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Cam quýt ánh kim",
+      "Công suất": "700 PS / 515 kW",
+      "Mô-men": "720 Nm"
+    }
+  },
+  {
+    "id": 179,
+    "name": "McLaren GTS",
+    "price": 11890000000,
+    "image": "/images/cars/mclaren-gts-exterior.jpg",
+    "category": "McLaren",
+    "stock": 1,
+    "description": "GTS dùng khung liền khối carbon MonoCell II-T và giảm chấn thích ứng với các chế độ Comfort, Sport và Track. Khoang hành lý được bố trí cả trước và sau cabin.",
+    "photos": {
+      "rear": "/images/cars/mclaren-gts-rear.jpg",
+      "interior": "/images/cars/mclaren-gts-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 5250,
+    "fuel": "Xăng",
+    "stockCode": "VT-2705",
+    "specs": {
+      "Phiên bản": "Grand Tourer · V8",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 4,0 L tăng áp kép",
+      "Hộp số": "SSG 7 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Bạc ánh xanh",
+      "Công suất": "635 PS",
+      "Mô-men": "630 Nm"
+    }
+  },
+  {
+    "id": 180,
+    "name": "McLaren 750S",
+    "price": 26800000000,
+    "image": "/images/cars/mclaren-750s-exterior.jpg",
+    "category": "McLaren",
+    "stock": 4,
+    "description": "Coupé động cơ đặt giữa với V8 4,0 L tăng áp kép, truyền động cầu sau và kết cấu sợi carbon.",
+    "photos": {
+      "rear": "/images/cars/mclaren-750s-rear.jpg",
+      "interior": "/images/cars/mclaren-750s-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 8030,
+    "fuel": "Xăng",
+    "stockCode": "VT-2706",
+    "specs": {
+      "Phiên bản": "Coupé · V8",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 4,0 L tăng áp kép",
+      "Hộp số": "SSG 7 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Xanh lam ngọc",
+      "Công suất": "750 PS / 552 kW",
+      "Mô-men": "800 Nm"
+    }
+  },
+  {
+    "id": 181,
+    "name": "Aston Martin Vantage",
+    "price": 13790000000,
+    "image": "/images/cars/aston-martin-vantage-exterior.jpg",
+    "category": "Aston Martin",
+    "stock": 5,
+    "description": "Vantage đời 2025 có hai ghế, động cơ đặt trước và bộ vi sai điện tử ở cầu sau. Cách bố trí hộp số ở cầu sau giúp cân bằng trọng lượng giữa hai trục.",
+    "photos": {
+      "rear": "/images/cars/aston-martin-vantage-rear.jpg",
+      "interior": "/images/cars/aston-martin-vantage-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 4860,
+    "fuel": "Xăng",
+    "stockCode": "VT-2804",
+    "specs": {
+      "Phiên bản": "Coupé · V8",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 4,0 L tăng áp kép",
+      "Hộp số": "ZF tự động 8 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Xanh đua ánh kim",
+      "Công suất": "665 PS",
+      "Mô-men": "800 Nm"
+    }
+  },
+  {
+    "id": 182,
+    "name": "Aston Martin DBX707",
+    "price": 19990000000,
+    "image": "/images/cars/aston-martin-dbx707-exterior.jpg",
+    "category": "Aston Martin",
+    "stock": 3,
+    "description": "DBX707 đời mới có bảng táp-lô được thiết kế lại và hệ thông tin giải trí của Aston Martin. Hệ dẫn động có thể đưa toàn bộ mô-men về cầu sau khi điều kiện vận hành phù hợp.",
+    "photos": {
+      "rear": "/images/cars/aston-martin-dbx707-rear.jpg",
+      "interior": "/images/cars/aston-martin-dbx707-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 11040,
+    "fuel": "Xăng",
+    "stockCode": "VT-2805",
+    "specs": {
+      "Phiên bản": "V8 · Nội thất cập nhật",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 4,0 L tăng áp kép",
+      "Hộp số": "Tự động 9 cấp · ly hợp ướt",
+      "Dẫn động": "Hai cầu chủ động",
+      "Màu minh họa": "Đồng ánh kim",
+      "Công suất": "707 PS / 520 kW",
+      "Mô-men": "900 Nm"
+    }
+  },
+  {
+    "id": 183,
+    "name": "Aston Martin DB12",
+    "price": 19870000000,
+    "image": "/images/cars/aston-martin-db12-exterior.jpg",
+    "category": "Aston Martin",
+    "stock": 0,
+    "description": "Grand tourer động cơ trước với V8 tăng áp kép, hộp số tự động và dẫn động cầu sau.",
+    "photos": {
+      "rear": "/images/cars/aston-martin-db12-rear.jpg",
+      "interior": "/images/cars/aston-martin-db12-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 5510,
+    "fuel": "Xăng",
+    "stockCode": "VT-2806",
+    "specs": {
+      "Phiên bản": "Coupé · V8",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 4,0 L tăng áp kép",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Xanh British Racing",
+      "Công suất": "680 PS / 500 kW",
+      "Mô-men": "800 Nm"
+    }
+  },
+  {
+    "id": 184,
+    "name": "Bentley Bentayga EWB",
+    "price": 17570000000,
+    "image": "/images/cars/bentley-bentayga-exterior.jpg",
+    "category": "Bentley",
+    "stock": 2,
+    "description": "Bản EWB Azure kéo dài chiều dài cơ sở để tăng không gian hàng ghế sau. Hệ thống đánh lái cả hai cầu giúp xe xoay xở dễ hơn ở tốc độ thấp.",
+    "photos": {
+      "rear": "/images/cars/bentley-bentayga-rear.jpg",
+      "interior": "/images/cars/bentley-bentayga-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 8610,
+    "fuel": "Xăng",
+    "stockCode": "VT-2904",
+    "specs": {
+      "Phiên bản": "Azure · V8",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 4,0 L tăng áp kép",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu toàn thời gian",
+      "Màu minh họa": "Xanh lam đậm",
+      "Công suất": "550 PS / 404 kW",
+      "Mô-men": "770 Nm"
+    }
+  },
+  {
+    "id": 185,
+    "name": "Bentley Flying Spur Speed",
+    "price": 18670000000,
+    "image": "/images/cars/bentley-flying-spur-exterior.jpg",
+    "category": "Bentley",
+    "stock": 1,
+    "description": "Flying Spur Speed kết hợp hệ truyền động plug-in hybrid với đánh lái bốn bánh và công nghệ chống nghiêng Bentley Dynamic Ride. Số liệu công suất và mô-men là mức kết hợp của hệ thống.",
+    "photos": {
+      "rear": "/images/cars/bentley-flying-spur-rear.jpg",
+      "interior": "/images/cars/bentley-flying-spur-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 9820,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2905",
+    "specs": {
+      "Phiên bản": "Ultra Performance Hybrid",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "V8 4,0 L tăng áp kép + mô-tơ điện",
+      "Hộp số": "Ly hợp kép 8 cấp",
+      "Dẫn động": "Hai cầu chủ động",
+      "Màu minh họa": "Xám khói",
+      "Công suất": "782 PS / 575 kW",
+      "Mô-men": "1000 Nm"
+    }
+  },
+  {
+    "id": 186,
+    "name": "Bentley Continental GT Speed",
+    "price": 25830000000,
+    "image": "/images/cars/bentley-continental-gt-exterior.jpg",
+    "category": "Bentley",
+    "stock": 4,
+    "description": "Grand tourer thế hệ thứ tư dùng V8 tăng áp kép kết hợp mô-tơ điện. Công suất và mô-men là giá trị của cả hệ thống.",
+    "photos": {
+      "rear": "/images/cars/bentley-continental-gt-rear.jpg",
+      "interior": "/images/cars/bentley-continental-gt-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 4530,
+    "fuel": "Hybrid sạc điện",
+    "stockCode": "VT-2906",
+    "specs": {
+      "Phiên bản": "Thế hệ 4 · Ultra Performance Hybrid",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Hybrid sạc điện",
+      "Động cơ": "V8 4,0 L tăng áp kép và mô-tơ điện",
+      "Hộp số": "Ly hợp kép 8 cấp",
+      "Dẫn động": "Hai cầu chủ động",
+      "Màu minh họa": "Bạc champagne",
+      "Công suất": "782 PS / 575 kW",
+      "Mô-men": "1000 Nm"
+    }
+  },
+  {
+    "id": 187,
+    "name": "Rolls-Royce Ghost",
+    "price": 36810000000,
+    "image": "/images/cars/rolls-royce-ghost-exterior.jpg",
+    "category": "Rolls-Royce",
+    "stock": 5,
+    "description": "Ghost Series II giữ hệ treo Planar và dùng camera đọc mặt đường để chuẩn bị cho các thay đổi phía trước. Bảng điều khiển cập nhật tích hợp phần mềm SPIRIT.",
+    "photos": {
+      "rear": "/images/cars/rolls-royce-ghost-rear.jpg",
+      "interior": "/images/cars/rolls-royce-ghost-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 4380,
+    "fuel": "Xăng",
+    "stockCode": "VT-3004",
+    "specs": {
+      "Phiên bản": "Series II · V12",
+      "Dáng xe": "Sedan",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V12 6,75 L tăng áp kép",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu (AWD)",
+      "Màu minh họa": "Bạc ngọc trai",
+      "Công suất": "571 PS / 420 kW",
+      "Mô-men": "850 Nm"
+    }
+  },
+  {
+    "id": 188,
+    "name": "Rolls-Royce Cullinan",
+    "price": 39320000000,
+    "image": "/images/cars/rolls-royce-cullinan-exterior.jpg",
+    "category": "Rolls-Royce",
+    "stock": 3,
+    "description": "Cullinan Series II nhận diện bằng dải đèn ban ngày kéo dọc và lưới tản nhiệt Pantheon phát sáng. Cabin có mặt kính trải ngang táp-lô và giao diện SPIRIT.",
+    "photos": {
+      "rear": "/images/cars/rolls-royce-cullinan-rear.jpg",
+      "interior": "/images/cars/rolls-royce-cullinan-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 8380,
+    "fuel": "Xăng",
+    "stockCode": "VT-3005",
+    "specs": {
+      "Phiên bản": "Series II · V12",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V12 6,75 L tăng áp kép",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu (AWD)",
+      "Màu minh họa": "Xanh lục tối",
+      "Công suất": "571 PS / 420 kW",
+      "Mô-men": "850 Nm"
+    }
+  },
+  {
+    "id": 189,
+    "name": "Rolls-Royce Spectre",
+    "price": 43100000000,
+    "image": "/images/cars/rolls-royce-spectre-exterior.jpg",
+    "category": "Rolls-Royce",
+    "stock": 0,
+    "description": "Coupé thuần điện hai cửa với dẫn động hai cầu. Lưới tản nhiệt Pantheon và các cửa mở ngược là dấu hiệu nhận biết.",
+    "photos": {
+      "rear": "/images/cars/rolls-royce-spectre-rear.jpg",
+      "interior": "/images/cars/rolls-royce-spectre-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 2990,
+    "fuel": "Điện",
+    "stockCode": "VT-3006",
+    "specs": {
+      "Phiên bản": "Coupé điện · AWD",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Hai mô-tơ điện",
+      "Hộp số": "Tự động",
+      "Dẫn động": "Hai cầu",
+      "Màu minh họa": "Xanh đêm phối nắp ca-pô bạc",
+      "Công suất": "584 PS / 430 kW",
+      "Mô-men": "900 Nm"
+    }
+  },
+  {
+    "id": 190,
+    "name": "Chevrolet Tahoe",
+    "price": 3240000000,
+    "image": "/images/cars/chevrolet-tahoe-exterior.jpg",
+    "category": "Chevrolet",
+    "stock": 2,
+    "description": "Tahoe Z71 dùng cản trước tạo góc tới lớn hơn và khung gầm phù hợp đường xấu. Cấu hình minh họa ghép động cơ EcoTec3 5,3 L với hộp số tự động 10 cấp.",
+    "photos": {
+      "rear": "/images/cars/chevrolet-tahoe-rear.jpg",
+      "interior": "/images/cars/chevrolet-tahoe-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 13840,
+    "fuel": "Xăng",
+    "stockCode": "VT-3104",
+    "specs": {
+      "Phiên bản": "Z71 · 5,3 L EcoTec3",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 5,3 L EcoTec3 hút khí tự nhiên",
+      "Hộp số": "Hydra-Matic tự động 10 cấp",
+      "Dẫn động": "Hai cầu (4x4)",
+      "Màu minh họa": "Đỏ ánh đồng",
+      "Công suất": "265 kW",
+      "Mô-men": "519 Nm"
+    }
+  },
+  {
+    "id": 191,
+    "name": "Chevrolet Silverado 1500",
+    "price": 3080000000,
+    "image": "/images/cars/chevrolet-silverado-exterior.jpg",
+    "category": "Chevrolet",
+    "stock": 1,
+    "description": "Silverado ZR2 có giảm chấn Multimatic DSSV và khóa vi sai điện tử ở cả hai cầu. Cấu hình này dùng động cơ xăng 6,2 L tùy chọn.",
+    "photos": {
+      "rear": "/images/cars/chevrolet-silverado-rear.jpg",
+      "interior": "/images/cars/chevrolet-silverado-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 15580,
+    "fuel": "Xăng",
+    "stockCode": "VT-3105",
+    "specs": {
+      "Phiên bản": "ZR2 · 6,2 L EcoTec3",
+      "Dáng xe": "Bán tải",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 6,2 L EcoTec3 hút khí tự nhiên",
+      "Hộp số": "Tự động 10 cấp",
+      "Dẫn động": "Hai cầu (4x4)",
+      "Màu minh họa": "Xám thép",
+      "Công suất": "",
+      "Mô-men": "624 Nm"
+    }
+  },
+  {
+    "id": 192,
+    "name": "Chevrolet Corvette Stingray",
+    "price": 5660000000,
+    "image": "/images/cars/chevrolet-corvette-exterior.jpg",
+    "category": "Chevrolet",
+    "stock": 4,
+    "description": "Corvette C8 với V8 đặt giữa và hộp số ly hợp kép. Công suất hiển thị thuộc cấu hình có gói Z51.",
+    "photos": {
+      "rear": "/images/cars/chevrolet-corvette-rear.jpg",
+      "interior": "/images/cars/chevrolet-corvette-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 12430,
+    "fuel": "Xăng",
+    "stockCode": "VT-3106",
+    "specs": {
+      "Phiên bản": "C8 · Gói Z51",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V8 6,2 L LT2 hút khí tự nhiên",
+      "Hộp số": "Ly hợp kép 8 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Xanh Rapid Blue",
+      "Công suất": "",
+      "Mô-men": ""
+    }
+  },
+  {
+    "id": 193,
+    "name": "MINI Countryman S ALL4",
+    "price": 2000000000,
+    "image": "/images/cars/mini-countryman-exterior.jpg",
+    "category": "MINI",
+    "stock": 5,
+    "description": "Bản châu Âu dùng mô-tơ 48 V tích hợp vào hộp số để hỗ trợ động cơ xăng ở tốc độ thấp. Hệ ALL4 phân bổ lực kéo giữa hai cầu theo độ bám.",
+    "photos": {
+      "rear": "/images/cars/mini-countryman-rear.jpg",
+      "interior": "/images/cars/mini-countryman-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 18430,
+    "fuel": "Mild hybrid",
+    "stockCode": "VT-3204",
+    "specs": {
+      "Phiên bản": "U25 · Mild Hybrid 48 V",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Mild hybrid",
+      "Động cơ": "4 xi-lanh 2,0 L tăng áp · hỗ trợ 48 V",
+      "Hộp số": "Steptronic 7 cấp",
+      "Dẫn động": "Hai cầu ALL4",
+      "Màu minh họa": "Xanh lục nóc đen",
+      "Công suất": "218 PS / 160 kW",
+      "Mô-men": "360 Nm"
+    }
+  },
+  {
+    "id": 194,
+    "name": "MINI Aceman SE",
+    "price": 1730000000,
+    "image": "/images/cars/mini-aceman-exterior.jpg",
+    "category": "MINI",
+    "stock": 3,
+    "description": "Aceman SE là crossover điện nhỏ với màn hình trung tâm tròn và năm cửa. Bản SE có bộ pin dung lượng tổng 54,2 kWh.",
+    "photos": {
+      "rear": "/images/cars/mini-aceman-rear.jpg",
+      "interior": "/images/cars/mini-aceman-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 4270,
+    "fuel": "Điện",
+    "stockCode": "VT-3205",
+    "specs": {
+      "Phiên bản": "Điện · Pin 54,2 kWh",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Điện",
+      "Động cơ": "Một mô-tơ điện · pin 54,2 kWh (tổng)",
+      "Hộp số": "Bộ giảm tốc một cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh petrol nóc trắng",
+      "Công suất": "218 PS / 160 kW",
+      "Mô-men": "330 Nm"
+    }
+  },
+  {
+    "id": 195,
+    "name": "MINI Cooper S",
+    "price": 2300000000,
+    "image": "/images/cars/mini-cooper-exterior.jpg",
+    "category": "MINI",
+    "stock": 0,
+    "description": "Hatchback ba cửa dùng động cơ TwinPower Turbo 2,0 L và dẫn động cầu trước.",
+    "photos": {
+      "rear": "/images/cars/mini-cooper-rear.jpg",
+      "interior": "/images/cars/mini-cooper-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 14060,
+    "fuel": "Xăng",
+    "stockCode": "VT-3206",
+    "specs": {
+      "Phiên bản": "F66 · 3 cửa",
+      "Dáng xe": "Hatchback",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "I4 2,0 L TwinPower Turbo",
+      "Hộp số": "Steptronic 7 cấp",
+      "Dẫn động": "Cầu trước",
+      "Màu minh họa": "Xanh bạc hà phối mui trắng",
+      "Công suất": "204 PS / 150 kW",
+      "Mô-men": "300 Nm"
+    }
+  },
+  {
+    "id": 196,
+    "name": "Maserati Grecale Trofeo",
+    "price": 4790000000,
+    "image": "/images/cars/maserati-grecale-exterior.jpg",
+    "category": "Maserati",
+    "stock": 2,
+    "description": "Bản Trofeo đưa động cơ V6 Nettuno lên chiếc Grecale và có thêm chế độ lái Corsa. Trục truyền động carbon giúp giảm khối lượng của cụm truyền lực.",
+    "photos": {
+      "rear": "/images/cars/maserati-grecale-rear.jpg",
+      "interior": "/images/cars/maserati-grecale-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 12700,
+    "fuel": "Xăng",
+    "stockCode": "VT-3304",
+    "specs": {
+      "Phiên bản": "Nettuno · AWD",
+      "Dáng xe": "SUV",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V6 3,0 L Nettuno tăng áp kép",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu (AWD)",
+      "Màu minh họa": "Xám ánh kim",
+      "Công suất": "530 PS",
+      "Mô-men": "620 Nm"
+    }
+  },
+  {
+    "id": 197,
+    "name": "Maserati GranTurismo Trofeo",
+    "price": 9480000000,
+    "image": "/images/cars/maserati-granturismo-exterior.jpg",
+    "category": "Maserati",
+    "stock": 1,
+    "description": "GranTurismo Trofeo là coupé bốn chỗ cho hành trình dài. Bản Trofeo tăng công suất động cơ Nettuno lên 550 PS và truyền lực qua hệ dẫn động hai cầu.",
+    "photos": {
+      "rear": "/images/cars/maserati-granturismo-rear.jpg",
+      "interior": "/images/cars/maserati-granturismo-interior.jpg"
+    },
+    "year": 2025,
+    "odo": 5410,
+    "fuel": "Xăng",
+    "stockCode": "VT-3305",
+    "specs": {
+      "Phiên bản": "Coupé · Nettuno",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V6 3,0 L Nettuno tăng áp kép",
+      "Hộp số": "Tự động 8 cấp",
+      "Dẫn động": "Hai cầu (AWD)",
+      "Màu minh họa": "Xanh lam đậm",
+      "Công suất": "550 PS / 404 kW",
+      "Mô-men": "650 Nm"
+    }
+  },
+  {
+    "id": 198,
+    "name": "Maserati MC20",
+    "price": 13310000000,
+    "image": "/images/cars/maserati-mc20-exterior.jpg",
+    "category": "Maserati",
+    "stock": 4,
+    "description": "Coupé động cơ đặt giữa với V6 Nettuno tăng áp kép. Maserati công bố khả năng tăng tốc 0–100 km/h dưới 2,9 giây.",
+    "photos": {
+      "rear": "/images/cars/maserati-mc20-rear.jpg",
+      "interior": "/images/cars/maserati-mc20-interior.jpg"
+    },
+    "year": 2024,
+    "odo": 6750,
+    "fuel": "Xăng",
+    "stockCode": "VT-3306",
+    "specs": {
+      "Phiên bản": "Coupé · Nettuno",
+      "Dáng xe": "Coupé",
+      "Nhiên liệu": "Xăng",
+      "Động cơ": "V6 3,0 L Nettuno tăng áp kép",
+      "Hộp số": "Ly hợp kép 8 cấp",
+      "Dẫn động": "Cầu sau",
+      "Màu minh họa": "Trắng ánh ngọc trai",
+      "Công suất": "630 PS",
+      "Mô-men": "730 Nm"
+    }
+  }
+]

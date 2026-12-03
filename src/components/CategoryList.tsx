@@ -1,11 +1,11 @@
-import { products } from '../data/products'
+
 import { useCarousel } from '../hooks/useCarousel'
 import type { CSSProperties } from 'react'
 
-type Props = { selected: string; onSelect: (brand: string) => void }
+type Props = { categories: string[]; selected: string; onSelect: (brand: string) => void }
 
-export default function CategoryList({ selected, onSelect }: Props) {
-  const categories = [...new Set(products.map(product => product.category))]
+export default function CategoryList({ categories, selected, onSelect }: Props) {
+
   const { size, pages, page, track, onScroll, step } = useCarousel(categories, 'brand')
 
   return (

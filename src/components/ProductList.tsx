@@ -3,9 +3,9 @@ import type { CSSProperties } from 'react'
 import ProductCard from './ProductCard'
 import { useCarousel } from '../hooks/useCarousel'
 
-type Props = { title: string; items: Product[]; id?: string; onAdd: (product: Product) => void }
+type Props = { title: string; items: Product[]; id?: string }
 
-export default function ProductList({ title, items, id, onAdd }: Props) {
+export default function ProductList({ title, items, id }: Props) {
   const { size, pages, page, track, onScroll, step } = useCarousel(items, 'product')
   return (
     <section className="container" id={id} aria-label={title}>
@@ -21,7 +21,7 @@ export default function ProductList({ title, items, id, onAdd }: Props) {
           }}>
             {pages.map((group, index) => (
               <div className="product-grid lab-page" key={group[0].id} role="group" aria-label={`Trang ${index + 1}`} inert={index !== page}>
-                {group.map(product => <ProductCard key={product.id} product={product} onAdd={onAdd} />)}
+                {group.map(product => <ProductCard key={product.id} product={product} />)}
               </div>
             ))}
           </div>

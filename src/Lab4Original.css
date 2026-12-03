@@ -1,0 +1,213 @@
+.brand-wheel { position: relative; width: 100%; aspect-ratio: 1; filter: drop-shadow(0 .65rem 1.25rem #000b); }
+.brand-wheel-tire {
+  position: absolute; inset: 0; overflow: hidden; border-radius: 50%;
+  background:
+    radial-gradient(circle closest-side,transparent 77%,#8c90934a 80%,#050506 82%,transparent 83% 93%,#0008 95%,#7c7e8052 98%,#080809 100%),
+    linear-gradient(140deg,#393b3e,#151619 44%,#08090a 73%,#25272b);
+  box-shadow: inset 0 0 0 1px #91949859;
+}
+.brand-wheel-tire::before {
+  content: ""; position: absolute; inset: 0; border-radius: inherit;
+  background: repeating-conic-gradient(from 5deg,#070708c9 0 2deg,transparent 3deg 8deg,#aaaab148 8deg 9deg,transparent 9deg 10deg);
+  mask-image: radial-gradient(circle closest-side,transparent 84%,#000 86% 95%,transparent 98%);
+}
+.brand-wheel-rim {
+  position: absolute; inset: 13%; overflow: hidden; border-radius: 50%;
+  background: conic-gradient(from 205deg,#adb3bb,#f7f9fb 17%,#9fa9b2 43%,#575e69 59%,#e3e8eb 84%,#adb3bb);
+  box-shadow: 0 0 0 1px #060708, inset 0 0 0 1px #eef1f4a8;
+}
+.brand-wheel-rim::before {
+  content: ""; position: absolute; inset: 4.8%; border-radius: inherit;
+  background:
+    radial-gradient(circle closest-side,#2a2c30 0 48%,transparent 49%),
+    repeating-conic-gradient(#060708a1 0 1.6deg,transparent 2deg 8deg),
+    radial-gradient(circle closest-side,#626b73,#383f49 77%,#121315 100%);
+  box-shadow: inset 0 0 .42rem #000e;
+}
+.brand-wheel-spoke {
+  position: absolute; inset: 4% 30% 42%;
+  transform: rotate(var(--spoke-angle,0turn)); transform-origin: 50% 85.2%;
+  clip-path: polygon(3% 0,22% 0,50% 51%,78% 0,97% 0,66% 66%,60% 95%,40% 95%,34% 66%);
+  background: linear-gradient(77deg,#737c86,#ebf1f6 19% 26%,#939ca5 35%,#555c66 48%,#c6cdd3 57%,#f4f7f9 77%,#8a949f);
+}
+.brand-wheel-spoke:nth-child(2) { --spoke-angle: .2turn; }
+.brand-wheel-spoke:nth-child(3) { --spoke-angle: .4turn; }
+.brand-wheel-spoke:nth-child(4) { --spoke-angle: .6turn; }
+.brand-wheel-spoke:nth-child(5) { --spoke-angle: .8turn; }
+.brand-wheel-cap {
+  position: absolute; inset: 36.5%;
+  border: 1px solid #c9cfd6; border-radius: 50%;
+  background: linear-gradient(155deg,#3e4147,#121316 62%);
+  box-shadow: 0 0 0 1px #0b0c0d, 0 .1rem .3rem #000b, inset 0 1px #ffffff38;
+}
+.brand-wheel-cap img { position: absolute; inset: 0; margin: auto; width: 85%; height: 85%; object-fit: contain; }
+@keyframes brand-wheel-spin {
+  from { transform: rotate(0); }
+  to { transform: rotate(1turn); }
+}
+.showroom-frame {
+  --panel-notch-size: calc(var(--corner-button-size) + .46rem);
+  --panel-notch-radius: .92rem;
+  --panel-notch-lip: .32rem;
+  --panel-radius: clamp(.8rem,1.4vw,1.16rem);
+  position: relative; isolation: isolate; width: 100%; height: 100%; min-width: 0; min-height: 0;
+  padding: 1px; filter: drop-shadow(0 .8rem 1.4rem #000a);
+}
+.showroom-frame::before, .frame-panel {
+  --notch-curve: var(--panel-notch-radius);
+  --notch-lip: var(--panel-notch-lip);
+  --notch-lip-mask: radial-gradient(circle at left bottom,#000 calc(var(--notch-lip) - .65px),transparent var(--notch-lip));
+  mask:
+    linear-gradient(#000 0 0) left / calc(100% - var(--panel-notch-size) - var(--notch-lip)) 100% no-repeat,
+    linear-gradient(#000 0 0) left bottom / calc(100% - var(--panel-notch-size)) calc(100% - var(--notch-lip)) no-repeat,
+    var(--notch-lip-mask) right var(--panel-notch-size) top 0 / var(--notch-lip) var(--notch-lip) no-repeat,
+    linear-gradient(#000 0 0) left bottom / calc(100% - var(--notch-lip)) calc(100% - var(--panel-notch-size)) no-repeat,
+    linear-gradient(#000 0 0) bottom / 100% calc(100% - var(--panel-notch-size) - var(--notch-lip)) no-repeat,
+    var(--notch-lip-mask) right 0 top var(--panel-notch-size) / var(--notch-lip) var(--notch-lip) no-repeat,
+    radial-gradient(circle at top right,transparent calc(var(--notch-curve) - .65px),#000 var(--notch-curve))
+      right calc(var(--panel-notch-size) - var(--notch-curve)) top calc(var(--panel-notch-size) - var(--notch-curve))
+      / calc(var(--notch-curve) + 1px) calc(var(--notch-curve) + 1px) no-repeat;
+}
+.showroom-frame::before {
+  content: ""; position: absolute; z-index: -1; inset: 0; pointer-events: none;
+  border-radius: var(--panel-radius) 0 var(--panel-radius) var(--panel-radius);
+  background: var(--edge-bright);
+}
+.frame-panel {
+  --panel-inset: clamp(.9rem,2.2vw,1.85rem);
+  --notch-curve: calc(var(--panel-notch-radius) + 1px);
+  --notch-lip: calc(var(--panel-notch-lip) - 1px);
+  --inner-radius: calc(var(--panel-radius) - 1px);
+  display: flex; flex-direction: column; width: 100%; height: 100%;
+  min-height: 0; overflow: hidden;
+  border-radius: var(--inner-radius) 0 var(--inner-radius) var(--inner-radius);
+  background: radial-gradient(80% 65% at 12% 0%,var(--panel),transparent 80%), var(--panel-deep);
+}
+.frame-toolbar {
+  display: flex; flex: none; min-height: var(--panel-notch-size);
+  padding-inline-end: calc(var(--panel-notch-size) + .7rem);
+  background: var(--metal-grain), var(--chrome);
+  box-shadow: inset 0 1px var(--surface-sheen);
+}
+.frame-toolbar .frame-breadcrumb {
+  align-content: center; min-width: min(100%,clamp(12rem,27.4vw,29rem)); max-width: 100%;
+  padding: .48rem clamp(1.45rem,3vw,2.8rem) .48rem var(--panel-inset);
+  border-radius: 0 0 var(--panel-notch-size) 0;
+  overflow-wrap: anywhere;
+}
+@keyframes panel-unfold {
+  from { clip-path: inset(50% 0); animation-timing-function: cubic-bezier(.44,0,.22,1); }
+  58%, to { clip-path: inset(0); }
+}
+@keyframes panel-close-roll {
+  from, 58% {
+    visibility: hidden;
+    transform: translateX(calc(var(--panel-gutter) + var(--corner-button-size) + .4rem)) rotate(.75turn);
+    animation-timing-function: cubic-bezier(.22,.68,.25,1);
+  }
+  to { visibility: visible; transform: translateX(0) rotate(0); }
+}
+/* Điều chỉnh cho các trang Lab 4 */
+.showroom-scene {
+  --panel: #1d1e20;
+  --panel-deep: #151617;
+  --chrome: linear-gradient(110deg, #242527, #151617);
+  --edge-bright: #737478;
+  --corner-button-size: 42px;
+  --panel-gutter: clamp(12px, 3vw, 50px);
+  --surface-sheen: #ffffff20;
+  overflow-x: clip;
+  background:
+    linear-gradient(#10111280, #101112db),
+    url('/images/backgrounds/catalog-showroom.jpg') center / cover;
+}
+
+.showroom-frame {
+  width: min(100%, 1440px);
+  height: auto;
+}
+
+.frame-panel {
+  height: auto;
+  min-height: 65vh;
+  border: 0;
+  clip-path: none;
+}
+
+.showroom-frame::before,
+.frame-panel {
+  animation: panel-unfold .86s linear both;
+}
+
+.frame-close {
+  animation: panel-close-roll .86s linear both;
+}
+
+.closing .frame-close {
+  animation: close-roll .25s reverse both;
+}
+
+.closing .frame-panel,
+.showroom-frame.closing::before {
+  animation: frame-fold .3s .25s ease both;
+}
+
+@keyframes frame-fold {
+  from { clip-path: inset(0); }
+  to { clip-path: inset(50% 0); }
+}
+
+.frame-breadcrumb {
+  background: var(--accent);
+  color: white;
+}
+
+.original-wheel {
+  width: 110px;
+}
+
+.original-wheel .brand-wheel-tire {
+  animation: brand-wheel-spin .8s linear infinite;
+}
+
+.vehicle-gallery-grid:not(.has-previews) {
+  grid-template-columns: 1fr;
+}
+
+.gallery-previews button img {
+  transition: transform .3s ease;
+}
+
+.gallery-previews button:hover img {
+  transform: scale(1.04);
+}
+
+@media (min-width: 768px) {
+  .catalog-view .product-card:has(~ .product-card:hover)
+    .product-image {
+    transform: perspective(900px) rotateY(19deg) scale(.94);
+  }
+
+  .catalog-view .product-card:hover ~ .product-card
+    .product-image {
+    transform: perspective(900px) rotateY(-17deg) scale(.94);
+  }
+
+  .catalog-view .product-card:hover .product-image {
+    transform: perspective(900px) rotateY(0) scale(1.05);
+    border-color: var(--accent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .showroom-frame::before,
+  .frame-panel,
+  .frame-close {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+  }
+
+  .original-wheel .brand-wheel-tire {
+    animation: none;
+  }
+}

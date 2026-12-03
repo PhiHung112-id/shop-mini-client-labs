@@ -1,17 +1,120 @@
-type Props = { cartCount: number; onCartClick: () => void }
+import { useLayoutEffect, useRef, useState } from 'react'
+import { Link, NavLink, useLocation } from 'react-router'
+import { useCart } from '../hooks/useCart'
+import Menu from './Menu'
 
-export default function Header({ cartCount, onCartClick }: Props) {
-  return <header className="header"><div className="container header-inner">
-    <a className="logo" href="#top"><span>///</span> ĐƯỜNG ĐUA</a>
-    <nav className="nav" aria-label="Điều hướng"><a href="#top">Trang chủ</a><a href="#products">Sản phẩm</a><a href="#about">Giới thiệu</a></nav>
-    <button type="button" className="cart-link" onClick={onCartClick} aria-label={`Giỏ hàng (${cartCount})`}>
-      <svg className="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-        <path d="M2.5 3.5h3l2.4 11.2a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 2-1.7L22 7H6.3" />
-        <circle cx="10" cy="20" r="1.25" />
-        <circle cx="19" cy="20" r="1.25" />
-      </svg>
-      <span className="cart-label" aria-hidden="true">Giỏ hàng</span>
-      <span className="cart-count" aria-hidden="true">{cartCount}</span>
-    </button>
-  </div></header>
+export default function Header() {
+  const { count } = useCart()
+  const { pathname } = useLocation()
+  const [showMenu, setShowMenu] = useState(false)
+  const [hover, setHover] = useState<number | null>(null)
+
+  const nav = useRef<HTMLElement>(null)
+  const rail = useRef<HTMLSpanElement>(null)
+
+  const inCatalog = pathname.startsWith('/products')
+    || pathname.startsWith('/category/')
+    || pathname === '/search'
+
+  const active = pathname === '/' ? 0
+    : inCatalog ? 1
+    : pathname === '/about' ? 2 : -1
+
+  const target = hover ?? active
+
+  // Di chuyển thanh nền đỏ theo mục menu.
+  useLayoutEffect(() => {
+    const n = nav.current
+    const h = rail.current
+
+    if (!n || !h) return
+
+    function move() {
+      if (!n || !h) return
+
+      const item = n.querySelectorAll('a')[target]
+
+      if (!item || !n.clientWidth) {
+        h.style.opacity = '0'
+        return
+      }
+
+      const nr = n.getBoundingClientRect()
+      const br = item.getBoundingClientRect()
+
+      h.style.left = `${br.left - nr.left}px`
+      h.style.width = `${br.width}px`
+      h.style.opacity = '1'
+    }
+
+    move()
+
+    const observer = new ResizeObserver(move)
+    observer.observe(n)
+
+    return () => observer.disconnect()
+  }, [target])
+
+  return (
+    <>
+      <header className="site-header">
+        <Link className="wordmark" to="/">
+          <span className="mark"><i /><i /><i /></span>
+          <span>ĐƯỜNG ĐUA</span>
+        </Link>
+
+        <nav className="primary-nav" ref={nav}
+          aria-label="Điều hướng chính"
+          onMouseLeave={() => setHover(null)}
+          onBlur={e => {
+            if (!e.currentTarget.contains(e.relatedTarget)) {
+              setHover(null)
+            }
+          }}>
+
+          <span className="primary-nav-highlight dd-nav-slider"
+            ref={rail} aria-hidden="true" />
+
+          <NavLink to="/" end
+            className="primary-nav-page"
+            onMouseEnter={() => setHover(0)}
+            onFocus={() => setHover(0)}>
+            <span>Trang chủ</span>
+          </NavLink>
+
+          <NavLink to="/products"
+            onMouseEnter={() => setHover(1)}
+            onFocus={() => setHover(1)}>
+            <span>Kho xe</span>
+          </NavLink>
+
+          <NavLink to="/about"
+            onMouseEnter={() => setHover(2)}
+            onFocus={() => setHover(2)}>
+            <span>Giới thiệu</span>
+          </NavLink>
+        </nav>
+
+        <div className="header-actions">
+          <a className="header-phone" href="tel:19000000">
+            <img className="phone-icon"
+              src="/images/icons/phone.svg" alt="" />
+            <span className="header-phone-number">1900.0000</span>
+          </a>
+
+          <button className="button icon-button menu-button"
+            aria-label="Mở menu"
+            aria-haspopup="dialog"
+            onClick={() => setShowMenu(true)}>
+            <span className="menu-glyph" aria-hidden="true" />
+          </button>
+        </div>
+      </header>
+
+      {showMenu && (
+        <Menu count={count}
+          onClose={() => setShowMenu(false)} />
+      )}
+    </>
+  )
 }
