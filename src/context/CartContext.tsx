@@ -8,7 +8,7 @@ import {
 import { CartContext } from './cart-context'
 import type { CartContextValue } from './cart-context'
 
-const STORAGE_KEY = 'shopmini-cart'
+const STORAGE_KEY = 'shopmini-cart-api'
 
 function loadCart(): CartItem[] {
   try {

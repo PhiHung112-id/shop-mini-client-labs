@@ -43,7 +43,7 @@ export default function CarGallery({ product }: { product: Product }) {
       </div>
 
       <figcaption className="vehicle-gallery-caption">
-        <span className="photo-note">Ảnh minh họa theo mẫu xe</span>
+        <span className="photo-note">Bộ ảnh xe</span>
         <button className="button button-link"
           onClick={() => dialog.current?.showModal()}>
           Bộ ảnh ({photos.length})

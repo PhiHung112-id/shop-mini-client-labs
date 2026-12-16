@@ -1,16 +1,20 @@
+import { api } from './api'
 import type { Product } from '../data/products'
+import type { Category, ProductQuery, ProductPage } from '../types/api'
+import { placeholder, productPhotos } from '../utils/images'
 
-const DATA_URL = '/data/products.json'
-
-export async function getProducts(): Promise<Product[]> {
-  const res = await fetch(DATA_URL)
-  if (!res.ok) {
-    throw new Error('Không tải được sản phẩm.')
-  }
-  return res.json()
+function withPhotos(p: Product): Product {
+  return { ...p, image: p.image || placeholder, photos: productPhotos(p.image) }
 }
 
-export async function getProductById(id: number) {
-  const products = await getProducts()
-  return products.find(p => p.id === id)
+export async function getProducts(query: ProductQuery = {}, signal?: AbortSignal): Promise<ProductPage> {
+  const { data } = await api.get<ProductPage>('/products', { params: query, signal })
+  return { ...data, items: data.items.map(withPhotos) }
+}
+export async function getProductById(id: number): Promise<Product> {
+  const { data } = await api.get<Product>(`/products/${id}`)
+  return withPhotos(data)
+}
+export async function getCategories(): Promise<Category[]> {
+  return (await api.get<Category[]>('/categories')).data
 }

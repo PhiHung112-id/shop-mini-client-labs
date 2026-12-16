@@ -86,7 +86,7 @@ export default function Menu({ count, onClose }: Props) {
             <footer className="menu-contact">
               <address className="menu-address">
                 <span className="menu-contact-label">
-                  Địa chỉ mẫu
+                  Địa chỉ tham khảo
                 </span>
                 <strong>28 Nguyễn Cơ Thạch</strong>
                 <span>Phường An Khánh, TP. Hồ Chí Minh</span>

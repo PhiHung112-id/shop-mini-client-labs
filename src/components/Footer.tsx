@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="footer-start">
-        <span>Showroom demo</span>
+        <span>Showroom Đường Đua</span>
       </div>
 
       <div className="footer-copy">

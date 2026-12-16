@@ -105,8 +105,7 @@ export default function CartPage() {
                 <button className="button button-outline"
                   onClick={clear}>Xóa hết</button>
 
-                <button className="button button-primary"
-                  disabled>Đặt hàng</button>
+                <Link to="/checkout" className="button button-primary">Đặt hàng</Link>
               </div>
 
               <small>Chỉ phục vụ bài thực hành.</small>

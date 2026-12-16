@@ -1,10 +1,6 @@
-import { useState } from 'react'
-import { Link, useNavigate } from 'react-router'
+import { Link } from 'react-router'
 
 export default function Banner() {
-  const [keyword, setKeyword] = useState('')
-  const navigate = useNavigate()
-
   return (
     <>
       <div className="hero-photos" aria-hidden="true">
@@ -25,27 +21,7 @@ export default function Banner() {
             <span className="hero-line">đường bạn đi.</span>
           </h1>
 
-          <form className="hero-search" onSubmit={e => {
-            e.preventDefault()
-            navigate(keyword.trim()
-              ? `/search?q=${encodeURIComponent(keyword.trim())}`
-              : '/products')
-          }}>
-            <label className="search-field">
-              <span className="search-icon" />
-              <input type="search"
-                aria-label="Tìm xe"
-                placeholder="Nhập hãng hoặc mẫu xe"
-                value={keyword}
-                onChange={e => setKeyword(e.target.value)} />
-            </label>
-
-            <button className="button button-primary">
-              <span>Tìm xe</span>
-            </button>
-          </form>
-
-          <Link className="hero-buy-link" to="/products">Mua ngay →</Link>
+          <Link className="button button-primary hero-buy-link" to="/products">Khám phá kho xe →</Link>
         </div>
       </section>
     </>

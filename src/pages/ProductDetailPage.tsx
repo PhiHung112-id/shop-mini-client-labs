@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams, useNavigate, useLocation } from 'react-router'
 import type { Product } from '../data/products'
-import { getProducts } from '../services/productService'
+import { getProducts, getProductById } from '../services/productService'
 import { shortPrice } from '../utils/format'
 import { useCart } from '../hooks/useCart'
 import PageFrame from '../components/PageFrame'
 import CarGallery from '../components/CarGallery'
 import ProductList from '../components/ProductList'
 import WheelLoader from '../components/WheelLoader'
+import { getErrorMessage } from '../services/api'
 
 export default function ProductDetailPage() {
   const { id } = useParams()
@@ -19,19 +20,24 @@ function ProductDetail({ id }: { id: number }) {
   const location = useLocation()
   const { items, add } = useCart()
 
-  const [products, setProducts] = useState<Product[]>([])
+  const [product, setProduct] = useState<Product | null>(null)
+  const [similar, setSimilar] = useState<Product[]>([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState('')
   const [quantity, setQuantity] = useState(1)
 
   useEffect(() => {
-    getProducts()
-      .then(setProducts)
-      .catch((err: Error) => setError(err.message))
-      .finally(() => setLoading(false))
-  }, [])
-
-  const product = products.find(p => p.id === id)
+    let active = true
+    getProductById(id).then(p => {
+      if (!active) return
+      setProduct(p)
+      if (p.categoryId) getProducts({ categoryId: p.categoryId, limit: 4 })
+        .then(v => { if (active) setSimilar(v.items.filter(x => x.id !== id).slice(0, 3)) })
+        .catch(() => { if (active) setSimilar([]) })
+    }).catch(err => { if (active) setError(getErrorMessage(err)) })
+      .finally(() => { if (active) setLoading(false) })
+    return () => { active = false }
+  }, [id])
 
   if (loading) return <WheelLoader />
   if (error) return <p className="container status error">{error}</p>
@@ -50,9 +56,6 @@ function ProductDetail({ id }: { id: number }) {
 
   const available = product.stock - current
 
-  const similar = products.filter(p =>
-    p.category === product.category && p.id !== product.id
-  ).slice(0, 3)
 
   return (
     <PageFrame title={product.name} category={product.category}
@@ -61,14 +64,14 @@ function ProductDetail({ id }: { id: number }) {
       <header className="vehicle-heading">
         <div>
           <p className="vehicle-stock-code">
-            {product.year} · {product.stockCode}
+            {product.category}
           </p>
           <h1>{product.name}</h1>
         </div>
 
         <div className="vehicle-status">
           <p className="stock-state">
-            {product.stock > 0 ? 'Có sẵn trong kho demo' : 'Hết hàng'}
+            {product.stock > 0 ? 'Có sẵn trong kho' : 'Hết hàng'}
           </p>
           <p>Còn lại: {product.stock} xe</p>
         </div>
@@ -79,7 +82,7 @@ function ProductDetail({ id }: { id: number }) {
       <div className="vehicle-pricebar">
         <div className="price-block">
           <strong>{shortPrice(product.price)}</strong>
-          <span>Giá minh họa</span>
+          <span>Giá bán</span>
         </div>
 
         <div className="vehicle-price-actions">
@@ -107,7 +110,7 @@ function ProductDetail({ id }: { id: number }) {
         <section>
           <h2>Cấu hình</h2>
           <dl className="spec-list">
-            {Object.entries(product.specs || {})
+            {Object.entries({ "Hãng xe": product.category, "Tồn kho": String(product.stock) })
               .filter(([, value]) => value)
               .map(([label, value]) => (
                 <div key={label}>

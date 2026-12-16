@@ -17,9 +17,7 @@ export default function ProductCard({ product }: { product: Product }) {
       <Link className="product-image" to={`/products/${product.id}`}>
         <img className="front-image" src={product.image}
           alt={product.name} loading="lazy" />
-        <img className="rear-image"
-          src={product.image.replace('-exterior.jpg', '-rear.jpg')}
-          alt="" loading="lazy" />
+        {product.photos?.rear && <img className="rear-image" src={product.photos.rear} alt="" loading="lazy" /> }
       </Link>
       <div className="product-body">
         <span className="product-category">{product.category}</span>

@@ -1,4 +1,3 @@
-
 import { Routes, Route, useLocation } from 'react-router'
 import Layout from './components/Layout'
 import HomePage from './pages/HomePage'
@@ -9,6 +8,9 @@ import AboutPage from './pages/AboutPage'
 import NotFoundPage from './pages/NotFoundPage'
 import './OriginalShowroom.css'
 import './Lab4Showroom.css'
+import './Lab7.css'
+import CheckoutPage from './pages/CheckoutPage'
+import OrderSuccessPage from './pages/OrderSuccessPage'
 
 export default function App() {
   const location = useLocation()
@@ -27,6 +29,8 @@ export default function App() {
           <Route path="search" element={<CatalogPage key="search" search />} />
           <Route path="category/:name" element={<CatalogPage key="category" />} />
           <Route path="products/:id" element={<ProductDetailPage />} />
+          <Route path="checkout" element={<CheckoutPage />} />
+          <Route path="orders/:id" element={<OrderSuccessPage />} />
           <Route path="about" element={<AboutPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>

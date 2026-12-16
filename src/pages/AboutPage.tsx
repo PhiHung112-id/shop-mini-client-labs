@@ -10,7 +10,7 @@ export default function AboutPage() {
             <h1>Về chúng tôi</h1>
             <p>Đường Đua – Showroom xe đã qua sử dụng.</p>
           </div>
-          <span className="showroom-note">Thông tin demo</span>
+          <span className="showroom-note">Thông tin showroom</span>
         </header>
 
         <div className="showroom-feature about-intro">
@@ -25,7 +25,7 @@ export default function AboutPage() {
               Đường Đua giới thiệu các dòng sedan, SUV
               và xe hiệu năng cao từ nhiều hãng xe.
               Khách hàng có thể tìm kiếm, xem cấu hình,
-              hình ảnh và giá minh họa của từng mẫu xe.
+              hình ảnh và giá của từng mẫu xe.
             </p>
 
             <p>
@@ -54,7 +54,7 @@ export default function AboutPage() {
 
           <section>
             <h2>Giỏ xe</h2>
-            <p>Chọn xe và quản lý danh sách mua sắm demo.</p>
+            <p>Chọn xe và quản lý danh sách xe đã chọn.</p>
           </section>
         </div>
       </div>
