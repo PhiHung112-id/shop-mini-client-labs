@@ -2,9 +2,11 @@ import { useLayoutEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router'
 import { useCart } from '../hooks/useCart'
 import Menu from './Menu'
+import { useAuth } from '../hooks/useAuth'
 
 export default function Header() {
   const { count } = useCart()
+  const { user, logout } = useAuth()
   const { pathname } = useLocation()
   const [showMenu, setShowMenu] = useState(false)
   const [hover, setHover] = useState<number | null>(null)
@@ -96,6 +98,11 @@ export default function Header() {
         </nav>
 
         <div className="header-actions">
+          {user ? <div className="header-account">
+            <Link to="/my-orders" className="hello">Chào, {user.fullName}</Link>
+            {user.role === 'admin' && <Link to="/admin/products">Quản trị</Link>}
+            <button className="button button-outline" onClick={logout}>Đăng xuất</button>
+          </div> : <Link className="button button-outline" to="/login">Đăng nhập</Link>}
           <a className="header-phone" href="tel:19000000">
             <img className="phone-icon"
               src="/images/icons/phone.svg" alt="" />

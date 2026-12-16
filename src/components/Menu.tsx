@@ -1,3 +1,4 @@
+import { useAuth } from '../hooks/useAuth'
 import { useEffect, useRef } from 'react'
 import { NavLink, useLocation } from 'react-router'
 
@@ -9,6 +10,7 @@ type Props = {
 export default function Menu({ count, onClose }: Props) {
   const ref = useRef<HTMLDialogElement>(null)
   const location = useLocation()
+  const { user, logout } = useAuth()
 
   useEffect(() => {
     const dialog = ref.current
@@ -70,6 +72,20 @@ export default function Menu({ count, onClose }: Props) {
                 </NavLink>
               </div>
 
+              <div className="menu-link-group">
+                {user ? <>
+                  <NavLink to="/my-orders" className="button menu-link" onClick={onClose}>Đơn của tôi</NavLink>
+                  <NavLink to="/password" className="button menu-link" onClick={onClose}>Đổi mật khẩu</NavLink>
+                  {user.role === 'admin' && <>
+                    <NavLink to="/admin/products" className="button menu-link" onClick={onClose}>Quản trị sản phẩm</NavLink>
+                    <NavLink to="/admin/orders" className="button menu-link" onClick={onClose}>Quản trị đơn hàng</NavLink>
+                  </>}
+                  <button className="button menu-link" onClick={() => { logout(); onClose() }}>Đăng xuất</button>
+                </> : <>
+                  <NavLink to="/login" className="button menu-link" onClick={onClose}>Đăng nhập</NavLink>
+                  <NavLink to="/register" className="button menu-link" onClick={onClose}>Đăng ký</NavLink>
+                </>}
+              </div>
               <div className="menu-divider">
                 <span className="mark"><i /><i /><i /></span>
               </div>

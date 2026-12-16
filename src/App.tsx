@@ -9,6 +9,14 @@ import NotFoundPage from './pages/NotFoundPage'
 import './OriginalShowroom.css'
 import './Lab4Showroom.css'
 import './Lab7.css'
+import './Lab8.css'
+import LoginPage from './pages/LoginPage'
+import RegisterPage from './pages/RegisterPage'
+import MyOrdersPage from './pages/MyOrdersPage'
+import PasswordPage from './pages/PasswordPage'
+import AdminProductsPage from './pages/admin/AdminProductsPage'
+import AdminOrdersPage from './pages/admin/AdminOrdersPage'
+import ProtectedRoute from './components/ProtectedRoute'
 import CheckoutPage from './pages/CheckoutPage'
 import OrderSuccessPage from './pages/OrderSuccessPage'
 
@@ -29,8 +37,14 @@ export default function App() {
           <Route path="search" element={<CatalogPage key="search" search />} />
           <Route path="category/:name" element={<CatalogPage key="category" />} />
           <Route path="products/:id" element={<ProductDetailPage />} />
-          <Route path="checkout" element={<CheckoutPage />} />
-          <Route path="orders/:id" element={<OrderSuccessPage />} />
+          <Route path="checkout" element={<ProtectedRoute><CheckoutPage /></ProtectedRoute>} />
+          <Route path="orders/:id" element={<ProtectedRoute><OrderSuccessPage /></ProtectedRoute>} />
+          <Route path="login" element={<LoginPage />} />
+          <Route path="register" element={<RegisterPage />} />
+          <Route path="my-orders" element={<ProtectedRoute><MyOrdersPage /></ProtectedRoute>} />
+          <Route path="password" element={<ProtectedRoute><PasswordPage /></ProtectedRoute>} />
+          <Route path="admin/products" element={<ProtectedRoute role="admin"><AdminProductsPage /></ProtectedRoute>} />
+          <Route path="admin/orders" element={<ProtectedRoute role="admin"><AdminOrdersPage /></ProtectedRoute>} />
           <Route path="about" element={<AboutPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>

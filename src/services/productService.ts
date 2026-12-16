@@ -18,3 +18,8 @@ export async function getProductById(id: number): Promise<Product> {
 export async function getCategories(): Promise<Category[]> {
   return (await api.get<Category[]>('/categories')).data
 }
+
+export type ProductInput = { name: string; price: number; stock: number; categoryId: number; image: string; description: string }
+export async function createProduct(input: ProductInput) { return (await api.post<Product>('/products', input)).data }
+export async function updateProduct(id: number, input: ProductInput) { return (await api.put<Product>(`/products/${id}`, input)).data }
+export async function deleteProduct(id: number) { await api.delete(`/products/${id}`) }
